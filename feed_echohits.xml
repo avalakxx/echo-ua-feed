@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-27 16:31">
+<yml_catalog date="2026-11-27 16:41">
 <shop>
 <name>Echo Hits</name>
 <company>Echo Hits</company>
@@ -19,112 +19,23 @@
   <category id="153623236" parentId="153143973">Soundtrack</category>
 </categories>
 <offers>
-  <offer id="radiohead-the-bends-634904078027" available="true">
-    <name>Radiohead – The Bends (CD, Reissue)</name>
-    <name_ua>Radiohead – The Bends (CD, Reissue)</name_ua>
+  <offer id="gojira-fortitude-075678644511" available="true">
+    <name>Gojira – Fortitude (LP, Vinyl)</name>
+    <name_ua>Gojira – Fortitude (LP, Vinyl)</name_ua>
     <categoryId>153227710</categoryId>
     <price>199</price>
     <currencyId>UAH</currencyId>
-    <barcode>634904078027</barcode>
-    <picture>https://balka-book.com/files/2023/05_04/14_59/u_files_store_21_282.jpg</picture>
-    <picture>https://balka-book.com/files/2023/05_04/14_59/u_files_store_21_283.jpg</picture>
-    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>The Bends — второй студийный альбом Radiohead, вышедший в 1995 году. Именно с ним группа вышла за рамки дебютного звучания и заговорила собственным голосом: с большими песнями, открытыми эмоциями и мелодиями, которые надолго остаются в голове. Это издание 2020 года выпущено на лейбле XL Recordings.</p><p>Музыкально это гитарный рок с нервом и меланхолией. Резкие, плотные риффы соседствуют с лиричными балладами, а вокал Тома Йорка ведёт через весь альбом от напряжения к пронзительному катарсису. Пластинка для тех, кто любит, когда рок звучит искренне и без прикрас.</p><p>Формат CD — это удобство и чистое цифровое звучание: вставил диск и слушаешь альбом от первой до последней композиции. Достойное дополнение к коллекции рок-классики и хороший выбор, чтобы открыть для себя Radiohead или вернуться к любимым песням.</p><p>Треклист:<br>1 - Planet Telex<br>2 - The Bends<br>3 - High And Dry<br>4 - Fake Plastic Trees<br>5 - Bones<br>6 - (Nice Dream)<br>7 - Just<br>8 - My Iron Lung<br>9 - Bullet Proof..I Wish I Was<br>10 - Black Star<br>11 - Sulk<br>12 - Street Spirit (Fade Out)</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>The Bends — другий студійний альбом Radiohead, що вийшов у 1995 році. Саме з ним гурт вийшов за межі дебютного звучання й заговорив своїм голосом: з великими піснями, відкритими емоціями та мелодіями, які залишаються в голові надовго. Це видання 2020 року випущене під лейблом XL Recordings.</p><p>Музично це гітарний рок із нервом і меланхолією. Різкі, щільні рифи тут сусідять із ліричними баладами, а вокал Тома Йорка веде крізь альбом від напруги до щемкого катарсису. Платівка для тих, хто любить, коли рок звучить щиро й без прикрас.</p><p>Формат CD — це зручність і чисте цифрове звучання: вставив диск і слухаєш альбом від першої до останньої композиції. Гарне доповнення до колекції рок-класики й хороший вибір, щоб відкрити для себе Radiohead або повернутися до улюблених пісень.</p><p>Треклист:<br>1 - Planet Telex<br>2 - The Bends<br>3 - High And Dry<br>4 - Fake Plastic Trees<br>5 - Bones<br>6 - (Nice Dream)<br>7 - Just<br>8 - My Iron Lung<br>9 - Bullet Proof..I Wish I Was<br>10 - Black Star<br>11 - Sulk<br>12 - Street Spirit (Fade Out)</p>]]></description_ua>
-    <keywords>Radiohead – The Bends, Radiohead The Bends, Radiohead, The Bends, The Bends Radiohead, Radiohead The Bends на cd, Radiohead на cd, cd Radiohead The Bends, Radiohead The Bends cd, диск Radiohead The Bends, Radiohead The Bends диск, компакт-диск Radiohead The Bends, Radiohead The Bends компакт-диск, cd, диск, компакт-диск, Рейдіохед, Рейдіохед cd, Рейдіохед диск, radiohead, the bends, xl recordings</keywords>
-    <keywords_ua>Radiohead – The Bends, Radiohead The Bends, Radiohead, The Bends, The Bends Radiohead, Radiohead The Bends на cd, Radiohead на cd, cd Radiohead The Bends, Radiohead The Bends cd, диск Radiohead The Bends, Radiohead The Bends диск, компакт-диск Radiohead The Bends, Radiohead The Bends компакт-диск, cd, диск, компакт-диск, Рейдіохед, Рейдіохед cd, Рейдіохед диск, radiohead, the bends, xl recordings</keywords_ua>
-    <param name="Виробник">Radiohead</param>
-    <param name="Лейбл">XL Recordings</param>
-    <param name="Рік видання">2020</param>
-    <param name="Носій інформації">CD</param>
-    <param name="Жанр">Rock</param>
-    <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">1</param>
-    <param name="Упаковка">Jewel Case</param>
-    <dimensions>
-      <weight unit="kg">0.5</weight>
-      <width unit="cm">33.0</width>
-      <height unit="cm">3.0</height>
-      <length unit="cm">33.0</length>
-    </dimensions>
-  </offer>
-  <offer id="interpol-our-love-to-admire-191401150422" available="true">
-    <name>Interpol – Our Love To Admire (CD, Reissue)</name>
-    <name_ua>Interpol – Our Love To Admire (CD, Reissue)</name_ua>
-    <categoryId>153227710</categoryId>
-    <price>199</price>
-    <currencyId>UAH</currencyId>
-    <barcode>191401150422</barcode>
-    <picture>https://balka-book.com/files/2023/12_15/18_01/u_files_store_21_138.jpg</picture>
-    <picture>https://balka-book.com/files/2023/12_15/18_01/u_files_store_21_139.jpg</picture>
-    <picture>https://balka-book.com/files/2023/12_15/18_01/u_files_store_21_140.jpg</picture>
-    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Our Love To Admire – альбом американской группы Interpol, изданный лейблом Matador. Это CD-издание 2020 года для тех, кто любит слушать музыку на физическом носителе и собирает любимых исполнителей в полноценной дисковой коллекции.</p><p>Interpol работают в рамках рока с оттенком new wave. Это сдержанная, собранная подача, где важен каждый штрих: холодная элегантность, выразительный ритм и плотная атмосфера, которую лучше всего чувствуешь при вечернем прослушивании от начала до конца.</p><p>Фирменный CD от Matador – надёжный вариант для домашней стереосистемы, авто или просто для полки с любимой музыкой. Диск удобен в хранении, а формат даёт чистый цифровой звук без лишних хлопот. Добавьте Interpol в свою подборку.</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Our Love To Admire – альбом американського гурту Interpol, виданий лейблом Matador. Це CD-видання 2020 року для тих, хто любить слухати музику на фізичному носії й збирає улюблених виконавців у повноцінній дисковій колекції.</p><p>Interpol працюють у межах року з відтінком new wave. Це стримана, зібрана подача, де важить кожен штрих: холодна елегантність, виразний ритм і густа атмосфера, яку найкраще відчуваєш у вечірньому прослуховуванні від початку до кінця.</p><p>Фірмовий CD від Matador – надійний варіант для домашньої стереосистеми, авто чи просто для полиці з улюбленою музикою. Диск зручний у зберіганні, а формат дає чистий цифровий звук без зайвих клопотів. Додайте Interpol до своєї добірки.</p>]]></description_ua>
-    <keywords>Interpol – Our Love To Admire, Interpol Our Love To Admire, Interpol, Our Love To Admire, Our Love To Admire Interpol, Interpol Our Love To Admire на cd, Interpol на cd, cd Interpol Our Love To Admire, Interpol Our Love To Admire cd, диск Interpol Our Love To Admire, Interpol Our Love To Admire диск, компакт-диск Interpol Our Love To Admire, Interpol Our Love To Admire компакт-диск, cd, диск, компакт-диск, Інтерпол, Інтерпол cd, Інтерпол диск, interpol, our love to admire, matador</keywords>
-    <keywords_ua>Interpol – Our Love To Admire, Interpol Our Love To Admire, Interpol, Our Love To Admire, Our Love To Admire Interpol, Interpol Our Love To Admire на cd, Interpol на cd, cd Interpol Our Love To Admire, Interpol Our Love To Admire cd, диск Interpol Our Love To Admire, Interpol Our Love To Admire диск, компакт-диск Interpol Our Love To Admire, Interpol Our Love To Admire компакт-диск, cd, диск, компакт-диск, Інтерпол, Інтерпол cd, Інтерпол диск, interpol, our love to admire, matador</keywords_ua>
-    <param name="Виробник">Interpol</param>
-    <param name="Лейбл">Matador</param>
-    <param name="Рік видання">2020</param>
-    <param name="Носій інформації">CD</param>
-    <param name="Жанр">Rock</param>
-    <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">1</param>
-    <param name="Упаковка">Jewel Case</param>
-    <dimensions>
-      <weight unit="kg">0.5</weight>
-      <width unit="cm">33.0</width>
-      <height unit="cm">3.0</height>
-      <length unit="cm">33.0</length>
-    </dimensions>
-  </offer>
-  <offer id="portico-quartet-memory-streams-5050580716377" available="true">
-    <name>Portico Quartet – Memory Streams (CD)</name>
-    <name_ua>Portico Quartet – Memory Streams (CD)</name_ua>
-    <categoryId>153389497</categoryId>
-    <price>199</price>
-    <currencyId>UAH</currencyId>
-    <barcode>5050580716377</barcode>
-    <picture>https://balka-book.com/files/2024/11_01/11_06/u_files_store_21_5.jpg</picture>
-    <picture>https://balka-book.com/files/2024/11_01/11_06/u_files_store_21_6.jpg</picture>
-    <picture>https://balka-book.com/files/2024/11_01/11_06/u_files_store_21_7.jpg</picture>
-    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Memory Streams от Portico Quartet - релиз 2019 года, вышедший на лейбле Gondwana Records. Это компакт-диск для тех, кто любит слушать альбом от первой до последней минуты и ценит физический носитель с обложкой и буклетом.</p><p>Стиль релиза - современный джаз (Contemporary Jazz). Такая музыка хорошо звучит и фоном дома или на работе, и в вечернем сете, когда хочется погрузиться в неё полностью.</p><p>CD - это удобный формат без лишних хлопот: чистое цифровое звучание, быстрый старт и стабильное воспроизведение на любом проигрывателе. Диск станет хорошим дополнением к коллекции джаза и современной инструментальной музыки.</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Memory Streams від Portico Quartet - реліз 2019 року, який вийшов на лейблі Gondwana Records. Це компакт-диск для тих, хто любить слухати альбом від першої до останньої хвилини й цінує фізичний носій з обкладинкою та буклетом.</p><p>Стиль релізу - сучасний джаз (Contemporary Jazz). Така музика добре звучить і у фоновому режимі вдома чи на роботі, і у вечірньому сеті, коли хочеться зануритися в неї повністю.</p><p>CD - це зручний формат без зайвих клопотів: чисте цифрове звучання, швидкий старт і стабільне відтворення на будь-якому програвачі. Диск стане гарним доповненням до колекції джазу й сучасної інструментальної музики.</p>]]></description_ua>
-    <keywords>Portico Quartet – Memory Streams, Portico Quartet Memory Streams, Portico Quartet, Memory Streams, Memory Streams Portico Quartet, Portico Quartet Memory Streams на cd, Portico Quartet на cd, cd Portico Quartet Memory Streams, Portico Quartet Memory Streams cd, диск Portico Quartet Memory Streams, Portico Quartet Memory Streams диск, компакт-диск Portico Quartet Memory Streams, Portico Quartet Memory Streams компакт-диск, cd, диск, компакт-диск, Портіко Квартет, Портіко Квартет cd, Портіко Квартет диск, portico quartet, memory streams, gondwana records</keywords>
-    <keywords_ua>Portico Quartet – Memory Streams, Portico Quartet Memory Streams, Portico Quartet, Memory Streams, Memory Streams Portico Quartet, Portico Quartet Memory Streams на cd, Portico Quartet на cd, cd Portico Quartet Memory Streams, Portico Quartet Memory Streams cd, диск Portico Quartet Memory Streams, Portico Quartet Memory Streams диск, компакт-диск Portico Quartet Memory Streams, Portico Quartet Memory Streams компакт-диск, cd, диск, компакт-диск, Портіко Квартет, Портіко Квартет cd, Портіко Квартет диск, portico quartet, memory streams, gondwana records</keywords_ua>
-    <param name="Виробник">Portico Quartet</param>
-    <param name="Лейбл">Gondwana Records</param>
-    <param name="Рік видання">2019</param>
-    <param name="Носій інформації">CD</param>
-    <param name="Жанр">Jazz</param>
-    <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">1</param>
-    <param name="Упаковка">Jewel Case</param>
-    <dimensions>
-      <weight unit="kg">0.5</weight>
-      <width unit="cm">33.0</width>
-      <height unit="cm">3.0</height>
-      <length unit="cm">33.0</length>
-    </dimensions>
-  </offer>
-  <offer id="nick-cave-the-bad-seeds-henry-s-dream-5414939710711" available="true">
-    <name>Nick Cave &amp; The Bad Seeds – Henry's Dream (LP, Vinyl, Reissue, Remastered)</name>
-    <name_ua>Nick Cave &amp; The Bad Seeds – Henry's Dream (LP, Vinyl, Reissue, Remastered)</name_ua>
-    <categoryId>153227710</categoryId>
-    <price>199</price>
-    <currencyId>UAH</currencyId>
-    <barcode>5414939710711</barcode>
-    <picture>https://balka-book.com/files/2023/06_14/11_48/u_files_store_20_61.jpg</picture>
-    <picture>https://balka-book.com/files/2023/06_14/11_48/u_files_store_20_62.jpg</picture>
-    <picture>https://balka-book.com/files/2023/06_14/11_48/u_files_store_20_63.jpg</picture>
-    <picture>https://balka-book.com/files/2023/06_14/11_48/u_files_store_20_64.jpg</picture>
-    <picture>https://balka-book.com/files/2026/01_27/18_36/u_files_store_1_2719489.jpg</picture>
-    <picture>https://balka-book.com/files/2026/01_27/18_37/u_files_store_1_2719491.png</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Henry's Dream — альбом Nick Cave & The Bad Seeds, выпущенный на лейбле Mute. Это издание на виниле 2015 года. Эта группа давно стала знаком для всех, кто любит музыку с характером, тёмными историями и сильной подачей.</p><p>В программе девять композиций, среди которых Papa Won't Leave You, Henry, Straight To You, Christina The Astonishing и Jack The Ripper. Звучание тяготеет к альтернативному року: напряжённые настроения, драматичная атмосфера, выразительный вокал и сюжетные тексты. Пластинку хорошо слушать целиком, от первой до последней композиции, а не отдельными треками. Аналоговый формат добавляет ей глубины, а оформление красиво смотрится на полке рядом с другими альтернативными записями.</p><p>A1 - Papa Won't Leave You, Henry<br>A2 - I Had A Dream, Joe<br>A3 - Straight To You<br>A4 - Brother, My Cup Is Empty<br>A5 - Christina The Astonishing<br>B1 - When I First Came To Town<br>B2 - John Finn's Wife<br>B3 - Loom Of The Land<br>B4 - Jack The Ripper</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Henry's Dream — альбом Nick Cave & The Bad Seeds, виданий на лейблі Mute. Це видання на вінілі 2015 року. Цей гурт давно став знаком для всіх, хто любить музику з характером, темними історіями та сильною подачею.</p><p>У програмі дев'ять композицій, серед яких Papa Won't Leave You, Henry, Straight To You, Christina The Astonishing та Jack The Ripper. Звучання тяжіє до альтернативного року: напружені настрої, драматична атмосфера, виразний вокал і сюжетні тексти. Платівку добре слухати цілком, від першої до останньої композиції, а не окремими треками. Аналоговий формат додає їй глибини, а оформлення гарно виглядає на полиці поруч з іншими альтернативними записами.</p><p>A1 - Papa Won't Leave You, Henry<br>A2 - I Had A Dream, Joe<br>A3 - Straight To You<br>A4 - Brother, My Cup Is Empty<br>A5 - Christina The Astonishing<br>B1 - When I First Came To Town<br>B2 - John Finn's Wife<br>B3 - Loom Of The Land<br>B4 - Jack The Ripper</p>]]></description_ua>
-    <keywords>Nick Cave &amp; The Bad Seeds – Henry's Dream, Nick Cave &amp; The Bad Seeds Henry's Dream, Nick Cave &amp; The Bad Seeds, Henry's Dream, Henry's Dream Nick Cave &amp; The Bad Seeds, Nick Cave &amp; The Bad Seeds Henry's Dream на вінілі, Nick Cave &amp; The Bad Seeds на вінілі, вініл Nick Cave &amp; The Bad Seeds Henry's Dream, Nick Cave &amp; The Bad Seeds Henry's Dream вініл, платівка Nick Cave &amp; The Bad Seeds Henry's Dream, Nick Cave &amp; The Bad Seeds Henry's Dream платівка, вінілова платівка Nick Cave &amp; The Bad Seeds Henry's Dream, Nick Cave &amp; The Bad Seeds Henry's Dream вінілова платівка, вініл, платівка, вінілова платівка, Нік Кейв &amp; зе Бед Сідс, Нік Кейв &amp; зе Бед Сідс вініл, Нік Кейв &amp; зе Бед Сідс платівка, nick cave &amp; the bad seeds, henry's dream, mute</keywords>
-    <keywords_ua>Nick Cave &amp; The Bad Seeds – Henry's Dream, Nick Cave &amp; The Bad Seeds Henry's Dream, Nick Cave &amp; The Bad Seeds, Henry's Dream, Henry's Dream Nick Cave &amp; The Bad Seeds, Nick Cave &amp; The Bad Seeds Henry's Dream на вінілі, Nick Cave &amp; The Bad Seeds на вінілі, вініл Nick Cave &amp; The Bad Seeds Henry's Dream, Nick Cave &amp; The Bad Seeds Henry's Dream вініл, платівка Nick Cave &amp; The Bad Seeds Henry's Dream, Nick Cave &amp; The Bad Seeds Henry's Dream платівка, вінілова платівка Nick Cave &amp; The Bad Seeds Henry's Dream, Nick Cave &amp; The Bad Seeds Henry's Dream вінілова платівка, вініл, платівка, вінілова платівка, Нік Кейв &amp; зе Бед Сідс, Нік Кейв &amp; зе Бед Сідс вініл, Нік Кейв &amp; зе Бед Сідс платівка, nick cave &amp; the bad seeds, henry's dream, mute</keywords_ua>
-    <param name="Виробник">Nick Cave &amp; The Bad Seeds</param>
-    <param name="Лейбл">Mute</param>
-    <param name="Рік видання">2015</param>
+    <barcode>075678644511</barcode>
+    <picture>https://balka-book.com/files/2024/07_29/16_43/u_files_store_21_26.jpg</picture>
+    <picture>https://balka-book.com/files/2024/07_29/16_43/u_files_store_21_27.jpg</picture>
+    <picture>https://balka-book.com/files/2024/07_29/16_43/u_files_store_21_28.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Fortitude от Gojira, выпуск 2021 года на лейбле Roadrunner Records. Одиннадцать треков разделены на две стороны: пять на стороне A и шесть на стороне B. Пластинка открывается треком Born For One Thing, а в середине программы звучат Amazonia, Another World и заглавная Fortitude.</p><p>Стилевая база релиза: прогрессивный метал и технический дэт-метал. Это тяжёлые риффы, сложная ритмика и атмосферные passages, которые лучше раскрываются на большом звуке и при внимательном прослушивании. От Hold On до Into The Storm и финального Grind альбом держит напряжение от первой до последней композиции.</p><p>Винил даёт то, чего не хватает стримингу: деление на стороны, обложку в руках и ритуал, когда ты опускаешь иглу и слушаешь альбом целиком. Для поклонников Gojira и современного тяжёлого рока это хорошее дополнение к полке с виниловыми пластинками.</p><p>Треклист:<br>A1 - Born For One Thing<br>A2 - Amazonia<br>A3 - Another World<br>A4 - Hold On<br>A5 - New Found<br>B1 - Fortitude<br>B2 - The Chant<br>B3 - Sphinx<br>B4 - Into The Storm<br>B5 - The Trails<br>B6 - Grind</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Fortitude від Gojira, випуск 2021 року на лейблі Roadrunner Records. Одинадцять треків розділені на дві сторони: п'ять на стороні A і шість на стороні B. Платівка відкривається треком Born For One Thing, а в середині програми звучать Amazonia, Another World і заголовна Fortitude.</p><p>Стильова база релізу: прогресивний метал і технічний дез-метал. Це важкі рифи, складна ритміка та атмосферні passages, які краще розкриваються на великому звуці й за уважного прослуховування. Від Hold On до Into The Storm і фінального Grind альбом тримає напругу від першої до останньої композиції.</p><p>Вініл дає те, чого не вистачає стрімінгу: поділ на сторони, обкладинку в руках і ритуал, коли ти ставиш голку й слухаєш альбом цілком. Для шанувальників Gojira та сучасного важкого року це гарне доповнення до полиці з вінілом.</p><p>Треклист:<br>A1 - Born For One Thing<br>A2 - Amazonia<br>A3 - Another World<br>A4 - Hold On<br>A5 - New Found<br>B1 - Fortitude<br>B2 - The Chant<br>B3 - Sphinx<br>B4 - Into The Storm<br>B5 - The Trails<br>B6 - Grind</p>]]></description_ua>
+    <keywords>Gojira – Fortitude, Gojira Fortitude, Gojira, Fortitude, Fortitude Gojira, Gojira Fortitude на вінілі, Gojira на вінілі, вініл Gojira Fortitude, Gojira Fortitude вініл, платівка Gojira Fortitude, Gojira Fortitude платівка, вінілова платівка Gojira Fortitude, Gojira Fortitude вінілова платівка, вініл, платівка, вінілова платівка, Годжира, Годжира вініл, Годжира платівка, gojira, fortitude, roadranner records</keywords>
+    <keywords_ua>Gojira – Fortitude, Gojira Fortitude, Gojira, Fortitude, Fortitude Gojira, Gojira Fortitude на вінілі, Gojira на вінілі, вініл Gojira Fortitude, Gojira Fortitude вініл, платівка Gojira Fortitude, Gojira Fortitude платівка, вінілова платівка Gojira Fortitude, Gojira Fortitude вінілова платівка, вініл, платівка, вінілова платівка, Годжира, Годжира вініл, Годжира платівка, gojira, fortitude, roadranner records</keywords_ua>
+    <param name="Виробник">Gojira</param>
+    <param name="Лейбл">Roadranner Records</param>
+    <param name="Рік видання">2021</param>
     <param name="Носій інформації">Вінілова платівка</param>
     <param name="Жанр">Rock</param>
     <param name="Стан">Новий</param>
@@ -137,26 +48,57 @@
       <length unit="cm">33.0</length>
     </dimensions>
   </offer>
-  <offer id="imagine-dragons-reflections-602475625988" available="true">
-    <name>Imagine Dragons – Reflections (LP, Blue Swirl Vinyl)</name>
-    <name_ua>Imagine Dragons – Reflections (LP, Blue Swirl Vinyl)</name_ua>
+  <offer id="claude-debussy-impressions-the-sound-of-debussy-0190295707477" available="true">
+    <name>Claude Debussy – Impressions: The Sound Of Debussy (LP, Vinyl)</name>
+    <name_ua>Claude Debussy – Impressions: The Sound Of Debussy (LP, Vinyl)</name_ua>
+    <categoryId>153708511</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>0190295707477</barcode>
+    <picture>https://balka-book.com/files/2025/02_26/11_09/u_files_store_21_5.jpg</picture>
+    <picture>https://balka-book.com/files/2025/02_26/11_09/u_files_store_21_6.jpg</picture>
+    <picture>https://balka-book.com/files/2025/02_26/11_09/u_files_store_21_7.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Impressions: The Sound Of Debussy - сборник музыки Клода Дебюсси, выпущенный лейблом Warner Music в 2018 году на виниле. В него вошли самые известные и атмосферные произведения композитора: от фортепианных миниатюр вроде “Clair De Lune” и “La Fille Aux Cheveux De Lin” до оркестровых полотен «Prélude à l'après-midi d'un faune», «Nocturnes» и «La Mer». Это хороший выбор и для знакомства с Дебюсси, и для тех, кто давно любит его музыку.</p><p>Импрессионизм в классической музыке - это про настроение, свет и цвет звука. Здесь есть лунное сияние, снег, танец волн и летний зной. Сторона A собрана в основном из фортепианных пьес, сторона B - из более масштабных оркестровых произведений. Пластинка подойдёт для вечернего прослушивания, а выразительный звук винила добавит этой музыке глубины.</p><p>Треклист:<br>Сторона A<br>A1 - Suite Bergamasque: III. Clair De Lune<br>A2 - Arabesques: I<br>A3 - Pour Le Piano: III. Toccata<br>A4 - Preludes (First Book): VI. (... Des Pas Sur La Neige)<br>A5 - Preludes (First Book): VIII. (... La Fille Aux Cheveux De Lin)<br>A6 - Children's Corner: VI. Golliwogg's Cake-Walk<br>A7 - Estampes: II. La Soiree Dans Grenade<br><br>Сторона B<br>B1 - Prelude A L'Apres-midi D'un Faune<br>B2 - Petite Suite: I. En Bateau<br>B3 - Nocturnes: Fetes (Anime Et Tres Rythme – Modere Mais Toujours Tres Rythme)<br>B4 - La Mer: II. Jeux De Vagues</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Impressions: The Sound Of Debussy - збірка музики Клода Дебюссі, яку випустив лейбл Warner Music у 2018 році на вінілі. До неї увійшли найвідоміші та найатмосфернiші твори композитора: від фортепіанних мініатюр на кшталт “Clair De Lune” та “La Fille Aux Cheveux De Lin” до оркестрових полотен «Prélude à l'après-midi d'un faune», «Nocturnes» і «La Mer». Це добрий вибір і для знайомства з Дебюссі, і для тих, хто давно любить його музику.</p><p>Імпресіонізм у класичній музиці - це про настрій, світло й колір звуку. Тут є місячне сяйво, сніг, танок хвиль і літня спека. Сторона A зібрана здебільшого з фортепіанних п'єс, сторона B - з масштабніших оркестрових творів. Платівка підійде для вечірнього прослуховування, а виразний звук вінілу додасть цій музиці глибини.</p><p>Треклист:<br>Сторона A<br>A1 - Suite Bergamasque: III. Clair De Lune<br>A2 - Arabesques: I<br>A3 - Pour Le Piano: III. Toccata<br>A4 - Preludes (First Book): VI. (... Des Pas Sur La Neige)<br>A5 - Preludes (First Book): VIII. (... La Fille Aux Cheveux De Lin)<br>A6 - Children's Corner: VI. Golliwogg's Cake-Walk<br>A7 - Estampes: II. La Soiree Dans Grenade<br><br>Сторона B<br>B1 - Prelude A L'Apres-midi D'un Faune<br>B2 - Petite Suite: I. En Bateau<br>B3 - Nocturnes: Fetes (Anime Et Tres Rythme – Modere Mais Toujours Tres Rythme)<br>B4 - La Mer: II. Jeux De Vagues</p>]]></description_ua>
+    <keywords>Claude Debussy – Impressions: The Sound Of Debussy, Claude Debussy Impressions: The Sound Of Debussy, Claude Debussy, Impressions: The Sound Of Debussy, Impressions: The Sound Of Debussy Claude Debussy, Claude Debussy Impressions: The Sound Of Debussy на вінілі, Claude Debussy на вінілі, вініл Claude Debussy Impressions: The Sound Of Debussy, Claude Debussy Impressions: The Sound Of Debussy вініл, платівка Claude Debussy Impressions: The Sound Of Debussy, Claude Debussy Impressions: The Sound Of Debussy платівка, вінілова платівка Claude Debussy Impressions: The Sound Of Debussy, Claude Debussy Impressions: The Sound Of Debussy вінілова платівка, вініл, платівка, вінілова платівка, Клод Дебюссі, Клод Дебюссі вініл, Клод Дебюссі платівка, claude debussy, impressions: the sound of debussy, warner music</keywords>
+    <keywords_ua>Claude Debussy – Impressions: The Sound Of Debussy, Claude Debussy Impressions: The Sound Of Debussy, Claude Debussy, Impressions: The Sound Of Debussy, Impressions: The Sound Of Debussy Claude Debussy, Claude Debussy Impressions: The Sound Of Debussy на вінілі, Claude Debussy на вінілі, вініл Claude Debussy Impressions: The Sound Of Debussy, Claude Debussy Impressions: The Sound Of Debussy вініл, платівка Claude Debussy Impressions: The Sound Of Debussy, Claude Debussy Impressions: The Sound Of Debussy платівка, вінілова платівка Claude Debussy Impressions: The Sound Of Debussy, Claude Debussy Impressions: The Sound Of Debussy вінілова платівка, вініл, платівка, вінілова платівка, Клод Дебюссі, Клод Дебюссі вініл, Клод Дебюссі платівка, claude debussy, impressions: the sound of debussy, warner music</keywords_ua>
+    <param name="Виробник">Claude Debussy</param>
+    <param name="Лейбл">Warner Music</param>
+    <param name="Рік видання">2018</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Classical / Impressionist</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="metallica-metallica-850007452001" available="true">
+    <name>Metallica – Metallica (2LP, Vinyl, Reissue, Remastered)</name>
+    <name_ua>Metallica – Metallica (2LP, Vinyl, Reissue, Remastered)</name_ua>
     <categoryId>153227710</categoryId>
     <price>199</price>
     <currencyId>UAH</currencyId>
-    <barcode>602475625988</barcode>
-    <picture>https://balka-book.com/files/2025/04_14/15_28/u_files_store_50_114.jpg</picture>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/imagine-dragons-reflections_back.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Imagine Dragons – Reflections: релиз 2025 года от Universal Music на виниле. Тринадцать треков распределены по двум сторонам: от «Woke» и «The Ghost Intervention» на стороне A до «Cowboy», «Mayday» и «The Journey» на стороне B. Для тех, кто знает Imagine Dragons по громким припевам и энергичным песням, это возможность услышать их в классическом аналоговом формате.</p><p>Жанр релиза – поп, с мелодичной подачей и выразительными припевами, к которым хочется возвращаться. Винил позволяет слушать альбом так, как он задуман: сторона A, пауза, чтобы перевернуть пластинку, и сторона B. Издание от Universal Music украсит подборку современного винила и хорошо будет смотреться на полке рядом с другими пластинками.</p><p>Треклист:<br>A1 - Woke<br>A2 - The Ghost Intervention<br>A3 - Monica<br>A4 - Black<br>A5 - Strange Ways<br>A6 - I Get Carried Away<br>A7 - A-Ok<br>B1 - Destroyed<br>B2 - Playin’ Me<br>B3 - My Car<br>B4 - Cowboy<br>B5 - Mayday<br>B6 - The Journey</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Imagine Dragons – Reflections: реліз 2025 року від Universal Music на вінілі. Тринадцять треків розкладені на дві сторони: від «Woke» і «The Ghost Intervention» на стороні A до «Cowboy», «Mayday» та «The Journey» на стороні B. Для тих, хто знає Imagine Dragons за гучними приспівами й енергійними піснями, це нагода почути їх у класичному аналоговому форматі.</p><p>Жанр релізу – поп, з мелодійною подачею та виразними приспівами, до яких хочеться повертатися. Вініл дає змогу слухати альбом так, як його задумано: сторона A, пауза, щоб перевернути платівку, і сторона B. Видання від Universal Music прикрасить добірку сучасного вінілу й добре виглядатиме на полиці поруч з іншими платівками.</p><p>Треклист:<br>A1 - Woke<br>A2 - The Ghost Intervention<br>A3 - Monica<br>A4 - Black<br>A5 - Strange Ways<br>A6 - I Get Carried Away<br>A7 - A-Ok<br>B1 - Destroyed<br>B2 - Playin’ Me<br>B3 - My Car<br>B4 - Cowboy<br>B5 - Mayday<br>B6 - The Journey</p>]]></description_ua>
-    <keywords>Imagine Dragons – Reflections, Imagine Dragons Reflections, Imagine Dragons, Reflections, Reflections Imagine Dragons, Imagine Dragons Reflections на вінілі, Imagine Dragons на вінілі, вініл Imagine Dragons Reflections, Imagine Dragons Reflections вініл, платівка Imagine Dragons Reflections, Imagine Dragons Reflections платівка, вінілова платівка Imagine Dragons Reflections, Imagine Dragons Reflections вінілова платівка, вініл, платівка, вінілова платівка, Імеджин Дрегонз, Імеджин Дрегонз вініл, Імеджин Дрегонз платівка, imagine dragons, reflections, universal music</keywords>
-    <keywords_ua>Imagine Dragons – Reflections, Imagine Dragons Reflections, Imagine Dragons, Reflections, Reflections Imagine Dragons, Imagine Dragons Reflections на вінілі, Imagine Dragons на вінілі, вініл Imagine Dragons Reflections, Imagine Dragons Reflections вініл, платівка Imagine Dragons Reflections, Imagine Dragons Reflections платівка, вінілова платівка Imagine Dragons Reflections, Imagine Dragons Reflections вінілова платівка, вініл, платівка, вінілова платівка, Імеджин Дрегонз, Імеджин Дрегонз вініл, Імеджин Дрегонз платівка, imagine dragons, reflections, universal music</keywords_ua>
-    <param name="Виробник">Imagine Dragons</param>
-    <param name="Лейбл">Universal Music</param>
+    <barcode>850007452001</barcode>
+    <picture>https://balka-book.com/files/2026/05_19/11_18/u_files_store_1_3117671.png</picture>
+    <picture>https://balka-book.com/files/2026/05_19/11_18/u_files_store_1_3117674.png</picture>
+    <picture>https://balka-book.com/files/2023/12_11/17_02/u_files_store_21_213.jpg</picture>
+    <picture>https://balka-book.com/files/2023/12_11/17_02/u_files_store_21_214.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Metallica — одно из самых известных имён в тяжёлой музыке, а этот альбом, названный так же, как группа, открывает «Enter Sandman». Издание 2025 года вышло на лейбле Blackened Recordings. Четыре стороны (A–D) вмещают 12 треков: от «Sad But True» и «Holier Than Thou» до «The Unforgiven», «Wherever I May Roam» и «Nothing Else Matters».</p><p>Стиль — трэш и хеви-метал: тяжёлые риффы, плотный ритм и соло, а рядом с ними более медленные, мелодичные композиции. Пластинку удобно слушать целым альбомом, переходя от одной стороны к другой. Это виниловая версия для тех, кто любит метал в классическом аналоговом звучании.</p><p>Треклист:<br>A1 - Enter Sandman<br>A2 - Sad But True<br>A3 - Holier Than Thou<br>B1 - The Unforgiven<br>B2 - Wherever I May Roam<br>B3 - Don't Tread On Me<br>C1 - Through The Never<br>C2 - Nothing Else Matters<br>C3 - Of Wolf And Man<br>D1 - The God That Failed<br>D2 - My Friend Of Misery<br>D3 - The Struggle Within</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Metallica — одна з найвідоміших назв у важкій музиці, а цей альбом із назвою, що збігається з іменем гурту, відкриває «Enter Sandman». Видання 2025 року вийшло на лейблі Blackened Recordings. Чотири сторони (A–D) вміщують 12 треків: від «Sad But True» і «Holier Than Thou» до «The Unforgiven», «Wherever I May Roam» та «Nothing Else Matters».</p><p>Стиль — треш і хеві-метал: важкі рифи, щільний ритм і соло, а поряд із ними повільніші, мелодійніші композиції. Платівку зручно слухати цілим альбомом, переходячи від однієї сторони до іншої. Це вінілова версія для тих, хто любить метал у класичному аналоговому звучанні.</p><p>Треклист:<br>A1 - Enter Sandman<br>A2 - Sad But True<br>A3 - Holier Than Thou<br>B1 - The Unforgiven<br>B2 - Wherever I May Roam<br>B3 - Don't Tread On Me<br>C1 - Through The Never<br>C2 - Nothing Else Matters<br>C3 - Of Wolf And Man<br>D1 - The God That Failed<br>D2 - My Friend Of Misery<br>D3 - The Struggle Within</p>]]></description_ua>
+    <keywords>Metallica – Metallica, Metallica Metallica, Metallica, Metallica Metallica на вінілі, Metallica на вінілі, вініл Metallica Metallica, Metallica Metallica вініл, платівка Metallica Metallica, Metallica Metallica платівка, вінілова платівка Metallica Metallica, Metallica Metallica вінілова платівка, вініл, платівка, вінілова платівка, Металліка, Металліка вініл, Металліка платівка, metallica, blackened recordings</keywords>
+    <keywords_ua>Metallica – Metallica, Metallica Metallica, Metallica, Metallica Metallica на вінілі, Metallica на вінілі, вініл Metallica Metallica, Metallica Metallica вініл, платівка Metallica Metallica, Metallica Metallica платівка, вінілова платівка Metallica Metallica, Metallica Metallica вінілова платівка, вініл, платівка, вінілова платівка, Металліка, Металліка вініл, Металліка платівка, metallica, blackened recordings</keywords_ua>
+    <param name="Виробник">Metallica</param>
+    <param name="Лейбл">Blackened Recordings</param>
     <param name="Рік видання">2025</param>
     <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Pop/Rock</param>
+    <param name="Жанр">Rock</param>
     <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">1</param>
+    <param name="К-сть носіїв">2</param>
     <param name="Упаковка">Конверт</param>
     <dimensions>
       <weight unit="kg">0.5</weight>
@@ -165,122 +107,263 @@
       <length unit="cm">33.0</length>
     </dimensions>
   </offer>
-  <offer id="eminem-the-marshall-mathers-lp-606949062910" available="true">
-    <name>Eminem – The Marshall Mathers LP (2LP, Vinyl, Reissue)</name>
-    <name_ua>Eminem – The Marshall Mathers LP (2LP, Vinyl, Reissue)</name_ua>
-    <categoryId>153279478</categoryId>
-    <price>199</price>
-    <currencyId>UAH</currencyId>
-    <barcode>606949062910</barcode>
-    <picture>https://balka-book.com/files/2023/08_30/12_54/u_files_store_21_4.jpg</picture>
-    <picture>https://balka-book.com/files/2025/09_30/13_24/u_files_store_1_2430112.jpg</picture>
-    <picture>https://balka-book.com/files/2025/09_30/13_25/u_files_store_1_2430114.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>The Marshall Mathers LP от Eminem – альбом, выпущенный лейблом Interscope в 2000 году, и одна из ключевых работ в истории хип-хопа. На пластинке собраны «Stan», «The Real Slim Shady», «The Way I Am», «Kill You» и «I'm Back». Эти треки давно стали визитной карточкой исполнителя.</p><p>Это хип-хоп без смягчений: резкие рифмы, чёрный юмор, личные истории и сценки-скиты между песнями («Paul», «Steve Berman», «Ken Kaniff»). Длинные «Stan» (6:44) и «Kim» (6:17) звучат как мини-фильмы, а «Marshall Mathers», «Remember Me?» и «Criminal» добавляют альбому драйва и характера.</p><p>Издание рассчитано на четыре стороны (A–D) и включает 18 позиций. Слушать альбом на виниле значит слышать его так, как он задуман: с переворотом сторон и тёплым аналоговым звучанием. Это хороший выбор и для коллекции хип-хопа, и для тех, кто хочет открыть для себя классику рубежа 2000-х в полноценном формате LP.</p><p>Треклист:<br>A1 - Public Service Announcement 2000<br>A2 - Kill You<br>A3 - Stan<br>A4 - Paul (Skit)<br>A5 - Who Knew<br>A6 - Steve Berman<br>B1 - The Way I Am<br>B2 - The Real Slim Shady<br>B3 - Remember Me?<br>B4 - I'm Back<br>C1 - Marshall Mathers<br>C2 - Ken Kaniff (Skit)<br>C3 - Drug Ballad<br>C4 - Amityville<br>C5 - Bitch Please II<br>D1 - Kim<br>D2 - Under The Influence<br>D3 - Criminal</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>The Marshall Mathers LP від Eminem – альбом, випущений лейблом Interscope у 2000 році, і одна з ключових робіт в історії хіп-хопу. На платівці зібрані «Stan», «The Real Slim Shady», «The Way I Am», «Kill You» та «I'm Back». Це треки, які давно стали візитівкою виконавця.</p><p>Це хіп-хоп без пом'якшень: різкі рими, чорний гумор, особисті історії та сценки-скіти між піснями («Paul», «Steve Berman», «Ken Kaniff»). Довгі «Stan» (6:44) і «Kim» (6:17) звучать як міні-фільми, а «Marshall Mathers», «Remember Me?» та «Criminal» додають альбому драйву й характеру.</p><p>Видання розраховане на чотири сторони (A–D) і містить 18 позицій. Слухати альбом на вінілі означає чути його так, як задумано: з перевертанням сторін і теплим аналоговим звучанням. Це добрий вибір і для колекції хіп-хопу, і для тих, хто хоче відкрити для себе класику рубежу 2000-х у повноцінному форматі LP.</p><p>Треклист:<br>A1 - Public Service Announcement 2000<br>A2 - Kill You<br>A3 - Stan<br>A4 - Paul (Skit)<br>A5 - Who Knew<br>A6 - Steve Berman<br>B1 - The Way I Am<br>B2 - The Real Slim Shady<br>B3 - Remember Me?<br>B4 - I'm Back<br>C1 - Marshall Mathers<br>C2 - Ken Kaniff (Skit)<br>C3 - Drug Ballad<br>C4 - Amityville<br>C5 - Bitch Please II<br>D1 - Kim<br>D2 - Under The Influence<br>D3 - Criminal</p>]]></description_ua>
-    <keywords>Eminem – The Marshall Mathers LP, Eminem The Marshall Mathers LP, Eminem, The Marshall Mathers LP, The Marshall Mathers LP Eminem, Eminem The Marshall Mathers LP на вінілі, Eminem на вінілі, вініл Eminem The Marshall Mathers LP, Eminem The Marshall Mathers LP вініл, платівка Eminem The Marshall Mathers LP, Eminem The Marshall Mathers LP платівка, вінілова платівка Eminem The Marshall Mathers LP, Eminem The Marshall Mathers LP вінілова платівка, вініл, платівка, вінілова платівка, Емінем, Емінем вініл, Емінем платівка, eminem, the marshall mathers lp, interscope</keywords>
-    <keywords_ua>Eminem – The Marshall Mathers LP, Eminem The Marshall Mathers LP, Eminem, The Marshall Mathers LP, The Marshall Mathers LP Eminem, Eminem The Marshall Mathers LP на вінілі, Eminem на вінілі, вініл Eminem The Marshall Mathers LP, Eminem The Marshall Mathers LP вініл, платівка Eminem The Marshall Mathers LP, Eminem The Marshall Mathers LP платівка, вінілова платівка Eminem The Marshall Mathers LP, Eminem The Marshall Mathers LP вінілова платівка, вініл, платівка, вінілова платівка, Емінем, Емінем вініл, Емінем платівка, eminem, the marshall mathers lp, interscope</keywords_ua>
-    <param name="Виробник">Eminem</param>
-    <param name="Лейбл">Interscope</param>
-    <param name="Рік видання">2000</param>
-    <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Hip Hop</param>
-    <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">1</param>
-    <param name="Упаковка">Конверт</param>
-    <dimensions>
-      <weight unit="kg">0.5</weight>
-      <width unit="cm">33.0</width>
-      <height unit="cm">3.0</height>
-      <length unit="cm">33.0</length>
-    </dimensions>
-  </offer>
-  <offer id="21083467" available="true">
-    <name>Rainbow – Long Live Rock 'N' Roll (LP, Vinyl, Reissue)</name>
-    <name_ua>Rainbow – Long Live Rock 'N' Roll (LP, Vinyl, Reissue)</name_ua>
+  <offer id="rammstein-rammstein-live-1996-2023-306169" available="true">
+    <name>Rammstein – Rammstein Live 1996-2023 (LP, Vinyl, Limited Edition, Picture Disc)</name>
+    <name_ua>Rammstein – Rammstein Live 1996-2023 (LP, Vinyl, Limited Edition, Picture Disc)</name_ua>
     <categoryId>153227710</categoryId>
     <price>199</price>
     <currencyId>UAH</currencyId>
-    <barcode>9772704961611</barcode>
-    <picture>https://i.discogs.com/yWOAUhwZa40hulWxlUKIK4nyV7sjPwbSTndnr9-hLSc/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDgz/NDY3LTE2ODUyODE4/NjUtNzkzNy5qcGVn.jpeg</picture>
-    <picture>https://i.discogs.com/U85_OQ99OQiSalISgpcjlqflpfAVQkJZKG0Nz81WVCo/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDgz/NDY3LTE2ODUyODE4/NjQtNjIzNi5qcGVn.jpeg</picture>
-    <picture>https://i.discogs.com/zptS02IdKwch6MDUMNZwYOjPENmuTNPDXItU0PqyKjQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDgz/NDY3LTE2ODUyODE4/NjQtNzE0MC5qcGVn.jpeg</picture>
-    <picture>https://i.discogs.com/nvEPoej-mvmk56S1DJiEOICEDsa5_qtaaGfg2iXp_0o/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDgz/NDY3LTE3ODkyMjY5/MTctNzg3NC5qcGVn.jpeg</picture>
-    <picture>https://i.discogs.com/RgKbi35XurjGJ0NNgXgCVKRg-Eb_gqaGmN34bCXk2Cw/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDgz/NDY3LTE3ODkyMjY5/MzYtMjM5OC5qcGVn.jpeg</picture>
-    <picture>https://i.discogs.com/v13mR0JzogKoaQQjrberlPv0tH5-294gWQ5PyXUNp3Q/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDgz/NDY3LTE3ODkyMjY5/NTQtNzE5My5qcGVn.jpeg</picture>
-    <picture>https://i.discogs.com/YjMPv40F-dRNqXo2VuhfLSo1ft9TkxBaYhv11oindPU/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDgz/NDY3LTE2ODUyODE4/NjMtNTA1NS5qcGVn.jpeg</picture>
-    <picture>https://i.discogs.com/PoOD7NC2MlFxe0MQjyho5rUIrNgJdsNC3zJKdTjBYDA/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDgz/NDY3LTE2ODUyODE4/NjMtOTAzNy5qcGVn.jpeg</picture>
-    <picture>https://i.discogs.com/n7ZOOfA0chTF4OTn-x0SijQWXf6u1yVIRKhunFV5Xno/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDgz/NDY3LTE2Mzc2MDU5/NDQtODQ0Ni5qcGVn.jpeg</picture>
-    <picture>https://i.discogs.com/VDCrQUPl2gUZHdEbSMxtpAZhbfxkCZ7XlqQ0KkS_XIw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDgz/NDY3LTE2Mzc2MDU5/NDUtNTY2OC5qcGVn.jpeg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Long Live Rock 'N' Roll — альбом Rainbow, записанный в классическом составе времён Ронни Джеймса Дио. За микрофоном Дио, на гитаре Ричи Блэкмор, за барабанами Кози Пауэлл, на басу Боб Дейсли, на клавишных Дэвид Стоун. Продюсировал запись Мартин Бёрч. Авторами песен значатся Блэкмор, Дио и Пауэлл. Это издание выпущено на лейбле Polydor в 2022 году в Италии.</p><p>Это Rock / Hard Rock с тяжёлыми риффами, драматичным вокалом и эпическим размахом. Открывает пластинку заглавный трек, дальше идут Lady Of The Lake, L. A. Connection и Gates Of Babylon. На стороне B звучат Kill The King, The Shed (Subtle), Sensitive To Light и Rainbow Eyes. Виниле этот материал смотрится лучше всего: его стоит слушать от начала до конца, переворачивая стороны.</p><p>Издание сделано с заботой. Пластинка идёт в раскладной обложке (gatefold) с чёрным бумажным конвертом и внутренним полиэтиленовым пакетом для диска. В комплекте второй внутренний конверт с напечатанными текстами песен и буклет с фотографиями и подробными заметками на итальянском языке. Мастеринг выполнил Greg Moore, лаковую матрицу резал Alex Nimmermann, а в подзвуковой зоне видна вытравленная информация. Пластинка выпущена по лицензии Universal Music Italia Srl в серии De Agostini Publishing.</p><p>Треклист:<br>Сторона A<br>A1 - Long Live Rock 'N' Roll<br>A2 - Lady Of The Lake<br>A3 - L. A. Connection<br>A4 - Gates Of Babylon<br>Сторона B<br>B1 - Kill The King<br>B2 - The Shed (Subtle)<br>B3 - Sensitive To Light<br>B4 - Rainbow Eyes</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Long Live Rock 'N' Roll — альбом Rainbow, записаний у класичному складі часів Ронні Джеймса Діо. За мікрофоном Діо, на гітарі Річі Блекмор, за барабанами Кози Пауелл, на басу Боб Дейслі, на клавішних Девід Стоун. Продюсував запис Мартін Бірч. Авторами пісень значяться Блекмор, Діо та Пауелл. Це видання випущене на лейблі Polydor у 2022 році в Італії.</p><p>Це Rock / Hard Rock з важкими рифами, драматичним вокалом і епічним розмахом. Відкриває платівку заголовний трек, далі йдуть Lady Of The Lake, L. A. Connection та Gates Of Babylon. На стороні B звучать Kill The King, The Shed (Subtle), Sensitive To Light і Rainbow Eyes. Вінілу цей матеріал личить найбільше: його варто слухати від початку до кінця, перегортаючи сторони.</p><p>Видання зроблено дбайливо. Платівка йде в розкладній обкладинці (gatefold) із чорним паперовим конвертом і внутрішнім поліетиленовим пакетом для диска. У комплекті другий внутрішній конверт з надрукованими текстами пісень і буклет із фотографіями та розлогими нотатками італійською мовою. Мастеринг виконав Greg Moore, лакову матрицю різав Alex Nimmermann, а в підзвідній зоні видно витравлену інформацію. Платівка видана за ліцензією Universal Music Italia Srl у серії De Agostini Publishing.</p><p>Треклист:<br>Сторона A<br>A1 - Long Live Rock 'N' Roll<br>A2 - Lady Of The Lake<br>A3 - L. A. Connection<br>A4 - Gates Of Babylon<br>Сторона B<br>B1 - Kill The King<br>B2 - The Shed (Subtle)<br>B3 - Sensitive To Light<br>B4 - Rainbow Eyes</p>]]></description_ua>
-    <keywords>Rainbow – Long Live Rock 'N' Roll, Rainbow Long Live Rock 'N' Roll, Rainbow, Long Live Rock 'N' Roll, Long Live Rock 'N' Roll Rainbow, Rainbow Long Live Rock 'N' Roll на вінілі, Rainbow на вінілі, вініл Rainbow Long Live Rock 'N' Roll, Rainbow Long Live Rock 'N' Roll вініл, платівка Rainbow Long Live Rock 'N' Roll, Rainbow Long Live Rock 'N' Roll платівка, вінілова платівка Rainbow Long Live Rock 'N' Roll, Rainbow Long Live Rock 'N' Roll вінілова платівка, вініл, платівка, вінілова платівка, Рейнбоу, Рейнбоу вініл, Рейнбоу платівка, rainbow, long live rock 'n' roll, polydor, Rock, Hard Rock</keywords>
-    <keywords_ua>Rainbow – Long Live Rock 'N' Roll, Rainbow Long Live Rock 'N' Roll, Rainbow, Long Live Rock 'N' Roll, Long Live Rock 'N' Roll Rainbow, Rainbow Long Live Rock 'N' Roll на вінілі, Rainbow на вінілі, вініл Rainbow Long Live Rock 'N' Roll, Rainbow Long Live Rock 'N' Roll вініл, платівка Rainbow Long Live Rock 'N' Roll, Rainbow Long Live Rock 'N' Roll платівка, вінілова платівка Rainbow Long Live Rock 'N' Roll, Rainbow Long Live Rock 'N' Roll вінілова платівка, вініл, платівка, вінілова платівка, Рейнбоу, Рейнбоу вініл, Рейнбоу платівка, rainbow, long live rock 'n' roll, polydor, Rock, Hard Rock</keywords_ua>
-    <param name="Виробник">Rainbow</param>
-    <param name="Лейбл">Polydor</param>
+    <picture>https://balka-book.com/files/2025/05_19/14_00/u_files_store_50_258.jpg</picture>
+    <picture>https://balka-book.com/files/2025/05_19/14_00/u_files_store_50_259.jpg</picture>
+    <picture>https://balka-book.com/files/2025/05_19/14_00/u_files_store_50_260.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Rammstein Live 1996-2023 — концертный релиз немецкой группы Rammstein, название которого охватывает почти три десятилетия сцены: с 1996 по 2023 год. Живые выступления этой группы давно стали отдельной историей, поэтому пластинка с live-материалом для поклонников — особый слушательский опыт.</p><p>По жанру релиз относится к року и хеви-металу: тяжёлые гитарные риффы, плотная ритм-секция и мощная энергетика, которую так ценят в живом звучании. Слушать такой материал на виниле — возможность почувствовать драйв концерта ближе к тому, как он задуман.</p><p>Издание 2024 года выпущено на виниле в формате Limited Edition Vinyl. Пластинка станет ярким дополнением к рок- и метал-коллекции и хорошим подарком для фанатов Rammstein. Состояние и комплектацию носителя уточняйте у менеджера перед заказом.</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Rammstein Live 1996-2023 — концертний реліз німецьких Rammstein, назва якого охоплює майже три десятиліття сцени: від 1996 до 2023 року. Це гурт, чиї живі виступи давно стали окремою історією, тож платівка з live-матеріалом для шанувальників групи є особливим слухацьким досвідом.</p><p>Жанрово реліз належить до року та хеві-металу: важкі гітарні рифи, щільна ритм-секція та потужна енергетика, яку так цінують у живому звучанні. Слухати такий матеріал на вінілі — це можливість відчути драйв концерту ближче до того, як його задумано.</p><p>Видання 2024 року випущене на вінілі у форматі Limited Edition Vinyl. Платівка стане яскравим доповненням до добірки рок- і метал-колекції та гарним подарунком для фанатів Rammstein. Стан і комплектацію носія уточнюйте в менеджера перед замовленням.</p>]]></description_ua>
+    <keywords>Rammstein – Rammstein Live 1996-2023, Rammstein Rammstein Live 1996-2023, Rammstein, Rammstein Live 1996-2023, Rammstein Live 1996-2023 Rammstein, Rammstein Rammstein Live 1996-2023 на вінілі, Rammstein на вінілі, вініл Rammstein Rammstein Live 1996-2023, Rammstein Rammstein Live 1996-2023 вініл, платівка Rammstein Rammstein Live 1996-2023, Rammstein Rammstein Live 1996-2023 платівка, вінілова платівка Rammstein Rammstein Live 1996-2023, Rammstein Rammstein Live 1996-2023 вінілова платівка, вініл, платівка, вінілова платівка, Рамштайн, Рамштайн вініл, Рамштайн платівка, rammstein, rammstein live 1996-2023, limited edition vinyl</keywords>
+    <keywords_ua>Rammstein – Rammstein Live 1996-2023, Rammstein Rammstein Live 1996-2023, Rammstein, Rammstein Live 1996-2023, Rammstein Live 1996-2023 Rammstein, Rammstein Rammstein Live 1996-2023 на вінілі, Rammstein на вінілі, вініл Rammstein Rammstein Live 1996-2023, Rammstein Rammstein Live 1996-2023 вініл, платівка Rammstein Rammstein Live 1996-2023, Rammstein Rammstein Live 1996-2023 платівка, вінілова платівка Rammstein Rammstein Live 1996-2023, Rammstein Rammstein Live 1996-2023 вінілова платівка, вініл, платівка, вінілова платівка, Рамштайн, Рамштайн вініл, Рамштайн платівка, rammstein, rammstein live 1996-2023, limited edition vinyl</keywords_ua>
+    <param name="Виробник">Rammstein</param>
+    <param name="Лейбл">Limited Edition Vinyl</param>
+    <param name="Рік видання">2024</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Rock / Heavy Metal</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="rammstein-raritaten-332878" available="true">
+    <name>Rammstein – Raritaten (2LP, Vinyl, Reissue, Remastered)</name>
+    <name_ua>Rammstein – Raritaten (2LP, Vinyl, Reissue, Remastered)</name_ua>
+    <categoryId>153227710</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <picture>https://balka-book.com/files/2026/02_09/13_38/u_files_store_21_56.jpg</picture>
+    <picture>https://balka-book.com/files/2026/02_09/13_38/u_files_store_21_57.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Rammstein – немецкая группа, чей тяжёлый, индустриальный звук узнаётся с первых тактов. В издании Raritaten от Universal Music (носитель 2023 года) собраны 23 трека на четырёх сторонах пластинки. Здесь есть и хорошо знакомые названия – «Das Modell», «Halleluja», «Mein Herz Brennt», «Los», «Mutter», – и альтернативные подачи: демоверсии, фортепианная и оркестровая аранжировки, версия в полном составе группы, вокодерный микс и инструментальная «Sonne».</p><p>В стиле соединяются альтернативный рок и индастриал: плотные гитарные риффы, механический ритм, электронные слои и резкий, театральный вокал на немецком. Виниловый формат хорошо подчёркивает масштаб этого звучания. Пластинку приятно слушать сторона за стороной, от A1 до D6, с паузами на переворот, как и задумано в аналоговом формате.</p><p>Треклист:<br>A1 - Feuerrader (Live Demo Ersion)<br>A2 - Wilder Wein (Demo Version)<br>A3 - Das Modell<br>A4 - Kokain<br>A5 - Sonne (instrumental)<br>B1 - Stripped<br>B2 - Halleluja<br>B3 - Mein Herz Brennt (Piano Version)<br>B4 - Los (Full Band Version)<br>B5 - Schwarzes Glass<br>B6 - Weisses Fleisch<br>C1 - Fuhre Mich<br>C2 - Donaukinder<br>C3 - Halt<br>C4 - Roter Sand (Orchester Version)<br>C5 - Buck Dich<br>C6 - Adios<br>D1 - Liese<br>D2 - Mein Land<br>D3 - Vergiss Uns Nicht<br>D4 - Gib Mir Deine Augen<br>D5 - Mutter (Vocoder Mix)<br>D6 - 5/4</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Rammstein – німецька група, чий важкий, індустріальний звук упізнається з перших тактів. У виданні Raritaten від Universal Music (носій 2023 року) зібрані 23 треки на чотирьох сторонах платівки. Тут є і добре знайомі назви – «Das Modell», «Halleluja», «Mein Herz Brennt», «Los», «Mutter», – і альтернативні подачі: демоверсії, фортепіанна й оркестрова aранжування, повногрупова версія, вокодерний міks та інструментальна «Sonne».</p><p>У стилі поєднуються альтернативний рок та індастріал: щільні гітарні riffи, механічний ритм, електронні шари й різкий, театральний вокал німецькою. Вініловий формат добре підкреслює масштаб цього звучання. Платівку приємно слухати сторона за стороною, від A1 до D6, з перервами на перегортання, як і задумано в аналоговому форматі.</p><p>Треклист:<br>A1 - Feuerrader (Live Demo Ersion)<br>A2 - Wilder Wein (Demo Version)<br>A3 - Das Modell<br>A4 - Kokain<br>A5 - Sonne (instrumental)<br>B1 - Stripped<br>B2 - Halleluja<br>B3 - Mein Herz Brennt (Piano Version)<br>B4 - Los (Full Band Version)<br>B5 - Schwarzes Glass<br>B6 - Weisses Fleisch<br>C1 - Fuhre Mich<br>C2 - Donaukinder<br>C3 - Halt<br>C4 - Roter Sand (Orchester Version)<br>C5 - Buck Dich<br>C6 - Adios<br>D1 - Liese<br>D2 - Mein Land<br>D3 - Vergiss Uns Nicht<br>D4 - Gib Mir Deine Augen<br>D5 - Mutter (Vocoder Mix)<br>D6 - 5/4</p>]]></description_ua>
+    <keywords>Rammstein – Raritaten, Rammstein Raritaten, Rammstein, Raritaten, Raritaten Rammstein, Rammstein Raritaten на вінілі, Rammstein на вінілі, вініл Rammstein Raritaten, Rammstein Raritaten вініл, платівка Rammstein Raritaten, Rammstein Raritaten платівка, вінілова платівка Rammstein Raritaten, Rammstein Raritaten вінілова платівка, вініл, платівка, вінілова платівка, Раммштайн, Раммштайн вініл, Раммштайн платівка, rammstein, raritaten, universal music</keywords>
+    <keywords_ua>Rammstein – Raritaten, Rammstein Raritaten, Rammstein, Raritaten, Raritaten Rammstein, Rammstein Raritaten на вінілі, Rammstein на вінілі, вініл Rammstein Raritaten, Rammstein Raritaten вініл, платівка Rammstein Raritaten, Rammstein Raritaten платівка, вінілова платівка Rammstein Raritaten, Rammstein Raritaten вінілова платівка, вініл, платівка, вінілова платівка, Раммштайн, Раммштайн вініл, Раммштайн платівка, rammstein, raritaten, universal music</keywords_ua>
+    <param name="Виробник">Rammstein</param>
+    <param name="Лейбл">Universal Music</param>
+    <param name="Рік видання">2023</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Rock / Industrial</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">2</param>
+    <param name="Упаковка">Конверт</param>
+    <param name="Особливості видання">Unofficial Release</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="tool-anima-261085" available="true">
+    <name>Tool – Anima (2LP, Vinyl, Gatefold)</name>
+    <name_ua>Tool – Anima (2LP, Vinyl, Gatefold)</name_ua>
+    <categoryId>153227710</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <picture>https://balka-book.com/files/2023/11_02/14_36/u_files_store_43_475.jpg</picture>
+    <picture>https://balka-book.com/files/2023/11_02/14_36/u_files_store_43_476.jpg</picture>
+    <picture>https://balka-book.com/files/2023/11_02/14_36/u_files_store_43_477.jpg</picture>
+    <picture>https://balka-book.com/files/2023/11_02/14_36/u_files_store_43_478.jpg</picture>
+    <picture>https://balka-book.com/files/2023/11_02/14_36/u_files_store_43_479.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Anima группы Tool в издании Zoo Entertainment 2020 года на виниле. Пластинка имеет четыре стороны (A–D) и 15 треков. Среди них «Stinkfist», «Eulogy», «Forty Six & 2», «Pushit», «Ænima» и «Third Eye». Для поклонников Tool это полноценный альбом в большом формате, который слушаешь от первой до последней стороны.</p><p>Это прогрессивный рок с тяжёлым металлическим звучанием: плотные риффы, сложная ритмика и нарастающая атмосфера. Короткие интерлюдии, такие как «Useful Idiot» (0:39) и «Intermission» (0:56), чередуются с длинными композициями. «Pushit» длится почти десять минут, а «Third Eye» больше тринадцати.</p><p>Винил подходит для этого материала: в больших композициях есть время развернуться, а переворот стороны делит прослушивание на четыре части. Пластинка станет хорошей частью коллекции поклонников прогрессивного рока и хеви-метала.</p><p>Треклист:<br>A1 - Stinkfist<br>A2 - Eulogy<br>A3 - H.<br>A4 - Useful Idiot<br>B1 - Forty Six & 2<br>B2 - Message To Harry Manback<br>B3 - Hooker With A Penis<br>B4 - Intermission<br>B5 - Jimmy<br>C1 - Die Eier Von Satan<br>C2 - Pushit<br>C3 - Cesaro Summability<br>C4 - Ænima<br>D1 - (-) Ions<br>D2 - Third Eye</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Anima від Tool у виданні Zoo Entertainment 2020 року на вінілі. Платівка має чотири сторони (A–D) і 15 треків. Серед них «Stinkfist», «Eulogy», «Forty Six & 2», «Pushit», «Ænima» і «Third Eye». Для шанувальників Tool це повноцінний альбом у великому форматі, який слухаєш від першої до останньої сторони.</p><p>Це прогресивний рок із важким металевим звучанням: густі рифи, складна ритміка й атмосфера, що наростає. Короткі інтерлюдії, як-от «Useful Idiot» (0:39) та «Intermission» (0:56), чергуються з довгими композиціями. «Pushit» триває майже десять хвилин, а «Third Eye» понад тринадцять.</p><p>Вініл підходить для цього матеріалу: у великих композиціях є час розгорнутися, а перегортання сторін ділить прослуховування на чотири частини. Platівка стане доброю частиною колекції прихильників прогресивного року та хеві-метал.</p><p>Треклист:<br>A1 - Stinkfist<br>A2 - Eulogy<br>A3 - H.<br>A4 - Useful Idiot<br>B1 - Forty Six & 2<br>B2 - Message To Harry Manback<br>B3 - Hooker With A Penis<br>B4 - Intermission<br>B5 - Jimmy<br>C1 - Die Eier Von Satan<br>C2 - Pushit<br>C3 - Cesaro Summability<br>C4 - Ænima<br>D1 - (-) Ions<br>D2 - Third Eye</p>]]></description_ua>
+    <keywords>Tool – Anima, Tool Anima, Tool, Anima, Anima Tool, Tool Anima на вінілі, Tool на вінілі, вініл Tool Anima, Tool Anima вініл, платівка Tool Anima, Tool Anima платівка, вінілова платівка Tool Anima, Tool Anima вінілова платівка, вініл, платівка, вінілова платівка, Тул, Тул вініл, Тул платівка, tool, anima, zoo entertainment</keywords>
+    <keywords_ua>Tool – Anima, Tool Anima, Tool, Anima, Anima Tool, Tool Anima на вінілі, Tool на вінілі, вініл Tool Anima, Tool Anima вініл, платівка Tool Anima, Tool Anima платівка, вінілова платівка Tool Anima, Tool Anima вінілова платівка, вініл, платівка, вінілова платівка, Тул, Тул вініл, Тул платівка, tool, anima, zoo entertainment</keywords_ua>
+    <param name="Виробник">Tool</param>
+    <param name="Лейбл">Zoo Entertainment</param>
+    <param name="Рік видання">2020</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">2</param>
+    <param name="Упаковка">Конверт</param>
+    <param name="Особливості видання">Unofficial Release</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="tool-10-000-days-308972" available="true">
+    <name>Tool – 10,000 Days (2LP, Blue Vinyl, Gatefold, Reissue)</name>
+    <name_ua>Tool – 10,000 Days (2LP, Blue Vinyl, Gatefold, Reissue)</name_ua>
+    <categoryId>153227710</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <picture>https://balka-book.com/files/2025/07_19/12_35/u_files_store_50_22.jpg</picture>
+    <picture>https://balka-book.com/files/2025/07_19/12_35/u_files_store_50_23.jpg</picture>
+    <picture>https://balka-book.com/files/2025/07_19/12_35/u_files_store_50_24.jpg</picture>
+    <picture>https://balka-book.com/files/2025/07_19/12_35/u_files_store_50_25.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Tool и их альбом 10,000 Days в виниловом издании 2023 года. Это музыка для внимательного, неспешного прослушивания: от «Vicarious» и «Jambi» до двухчастной сюиты «Wings For Marie» / «10,000 Days (Wings Pt 2)». Одиннадцатиминутные «Rosetta Stoned» и «10,000 Days» складываются в целую историю, которую лучше всего слушать именно на виниле, от начала до конца.</p><p>Стиль – прогрессивный рок: длинные композиции, плотная атмосфера и нестандартное построение песен. Треклист разложен на четыре стороны (A–D), поэтому каждая часть альбома звучит отдельно, с паузами, чтобы перевернуть пластинку. Для поклонников Tool это хороший вариант пополнить полку с виниловыми пластинками.</p><p>A1 - Vicarious<br>A2 - Jambi<br>B1 - Wings For Marie (Pt 1)<br>B2 - 10,000 Days (Wings Pt 2)<br>C1 - The Pot<br>C2 - Lipan Conjuring<br>C3 - Lost Keys (Blame Hoffmann)<br>C4 - Rosetta Stoned<br>D1 - Intension<br>D2 - Right In Two<br>D3 - Viginti Tres</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Tool і їхній альбом 10,000 Days у вініловому виданні 2023 року. Це музика для уважного, неспішного слухання: від «Vicarious» і «Jambi» до двочастинної сюїти «Wings For Marie» / «10,000 Days (Wings Pt 2)». Одинадцятихвилинні «Rosetta Stoned» і «10,000 Days» складаються в цілу історію, яку найкраще слухати саме на вінілі, від початку до кінця.</p><p>Стиль – прогресивний рок: довгі композиції, густа атмосфера і нестандартна побудова пісень. Треклист розкладено на чотири сторони (A–D), тож кожна частина альбому звучить окремо, з паузами для того, щоб перевернути платівку. Для шанувальників Tool це гарний варіант поповнити поличку з вінілом.</p><p>A1 - Vicarious<br>A2 - Jambi<br>B1 - Wings For Marie (Pt 1)<br>B2 - 10,000 Days (Wings Pt 2)<br>C1 - The Pot<br>C2 - Lipan Conjuring<br>C3 - Lost Keys (Blame Hoffmann)<br>C4 - Rosetta Stoned<br>D1 - Intension<br>D2 - Right In Two<br>D3 - Viginti Tres</p>]]></description_ua>
+    <keywords>Tool – 10,000 Days, Tool 10,000 Days, Tool, 10,000 Days, 10,000 Days Tool, Tool 10,000 Days на вінілі, Tool на вінілі, вініл Tool 10,000 Days, Tool 10,000 Days вініл, платівка Tool 10,000 Days, Tool 10,000 Days платівка, вінілова платівка Tool 10,000 Days, Tool 10,000 Days вінілова платівка, вініл, платівка, вінілова платівка, Тул, Тул вініл, Тул платівка, tool, 10,000 days, not on label</keywords>
+    <keywords_ua>Tool – 10,000 Days, Tool 10,000 Days, Tool, 10,000 Days, 10,000 Days Tool, Tool 10,000 Days на вінілі, Tool на вінілі, вініл Tool 10,000 Days, Tool 10,000 Days вініл, платівка Tool 10,000 Days, Tool 10,000 Days платівка, вінілова платівка Tool 10,000 Days, Tool 10,000 Days вінілова платівка, вініл, платівка, вінілова платівка, Тул, Тул вініл, Тул платівка, tool, 10,000 days, not on label</keywords_ua>
+    <param name="Виробник">Tool</param>
+    <param name="Лейбл">Not On Label</param>
+    <param name="Рік видання">2023</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">2</param>
+    <param name="Упаковка">Конверт</param>
+    <param name="Особливості видання">Unofficial Release</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="tool-10-000-days-308971" available="true">
+    <name>Tool – 10,000 Days (2LP, Red Vinyl, Gatefold, Reissue)</name>
+    <name_ua>Tool – 10,000 Days (2LP, Red Vinyl, Gatefold, Reissue)</name_ua>
+    <categoryId>153227710</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <picture>https://balka-book.com/files/2025/07_19/12_27/u_files_store_50_9.jpg</picture>
+    <picture>https://balka-book.com/files/2025/07_19/12_27/u_files_store_50_10.jpg</picture>
+    <picture>https://balka-book.com/files/2025/07_19/12_27/u_files_store_50_11.jpg</picture>
+    <picture>https://balka-book.com/files/2025/07_19/12_27/u_files_store_50_12.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Tool «10,000 Days» — масштабный прогрессивный рок на виниле, разложенный на четыре стороны (A–D). Одиннадцать треков, среди которых двухчастная композиция «Wings For Marie» / «10,000 Days (Wings Pt 2)» и 11-минутная «Rosetta Stoned». Этот альбом лучше слушать целиком, от первой до последней ноты.</p><p>Стиль — Prog Rock: длинные, многослойные композиции, которые постепенно разворачиваются, с коротким интерлюдийным треком «Lipan Conjuring» посреди третьей стороны. Хронометраж распределён так, что крупные вещи не теснятся: на каждой стороне хватает места для звучания. Издание 2024 года, лейбл не указан (Not On Label).</p><p>ТРЕКЛИСТ:<br>A1 - Vicarious<br>A2 - Jambi<br>B1 - Wings For Marie (Pt 1)<br>B2 - 10,000 Days (Wings Pt 2)<br>C1 - The Pot<br>C2 - Lipan Conjuring<br>C3 - Lost Keys (Blame Hoffmann)<br>C4 - Rosetta Stoned<br>D1 - Intension<br>D2 - Right In Two<br>D3 - Viginti Tres</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Tool «10,000 Days» — масштабний прогресивний рок на вінілі, розкладений на чотири сторони (A–D). Одинадцять треків, серед яких двочастинна композиція «Wings For Marie» / «10,000 Days (Wings Pt 2)» та 11-хвилинна «Rosetta Stoned». Цей альбом краще слухати цілком, від першої до останньої ноти.</p><p>Стиль — Prog Rock: довгі, багатошарові композиції, що поступово розгортаються, з коротким інтерлюдійним треком «Lipan Conjuring» посеред четвертої сторони. Хронометраж розподілений так, що великі речі не тісняться: на кожній стороні вистачає місця для звучання. Видання 2024 року, лейбл не вказано (Not On Label).</p><p>ТРЕКЛИСТ:<br>A1 - Vicarious<br>A2 - Jambi<br>B1 - Wings For Marie (Pt 1)<br>B2 - 10,000 Days (Wings Pt 2)<br>C1 - The Pot<br>C2 - Lipan Conjuring<br>C3 - Lost Keys (Blame Hoffmann)<br>C4 - Rosetta Stoned<br>D1 - Intension<br>D2 - Right In Two<br>D3 - Viginti Tres</p>]]></description_ua>
+    <keywords>Tool – 10,000 Days, Tool 10,000 Days, Tool, 10,000 Days, 10,000 Days Tool, Tool 10,000 Days на вінілі, Tool на вінілі, вініл Tool 10,000 Days, Tool 10,000 Days вініл, платівка Tool 10,000 Days, Tool 10,000 Days платівка, вінілова платівка Tool 10,000 Days, Tool 10,000 Days вінілова платівка, вініл, платівка, вінілова платівка, Тул, Тул вініл, Тул платівка, tool, 10,000 days, not on label</keywords>
+    <keywords_ua>Tool – 10,000 Days, Tool 10,000 Days, Tool, 10,000 Days, 10,000 Days Tool, Tool 10,000 Days на вінілі, Tool на вінілі, вініл Tool 10,000 Days, Tool 10,000 Days вініл, платівка Tool 10,000 Days, Tool 10,000 Days платівка, вінілова платівка Tool 10,000 Days, Tool 10,000 Days вінілова платівка, вініл, платівка, вінілова платівка, Тул, Тул вініл, Тул платівка, tool, 10,000 days, not on label</keywords_ua>
+    <param name="Виробник">Tool</param>
+    <param name="Лейбл">Not On Label</param>
+    <param name="Рік видання">2024</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Rock / Prog Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">2</param>
+    <param name="Упаковка">Конверт</param>
+    <param name="Особливості видання">Unofficial Release</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="tool-lateralus-261100" available="true">
+    <name>Tool – Lateralus (2LP, Red Vinyl)</name>
+    <name_ua>Tool – Lateralus (2LP, Red Vinyl)</name_ua>
+    <categoryId>153227710</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <picture>https://balka-book.com/files/2023/11_02/16_42/u_files_store_43_552.jpg</picture>
+    <picture>https://balka-book.com/files/2023/11_02/16_42/u_files_store_43_553.jpg</picture>
+    <picture>https://balka-book.com/files/2023/11_02/16_42/u_files_store_43_554.jpg</picture>
+    <picture>https://balka-book.com/files/2023/11_02/16_42/u_files_store_43_555.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Lateralus от Tool в виниловом издании 2022 года на лейбле Volcano. Альбом разложен на четыре стороны и включает 13 треков: от мощного The Grudge до загадочного Faaip De Oiad. Здесь есть и развёрнутые композиции, и короткие интерлюдии вроде Eon Blue Apocalypse и Mantra, которые объединяют материал в одну цельную историю.</p><p>Музыка балансирует между прогрессивным роком и хеви-металом. Она тяжёлая, плотная и атмосферная, с длинными треками-путешествиями: Lateralus длится более девяти минут, Reflection превышает одиннадцать. На виниле такой материал звучит так, как и задумано: сторона за стороной, без спешки, с паузой, чтобы перевернуть пластинку и погрузиться дальше. Для поклонников Tool и любителей глубокого, концептуального рока это достойное дополнение к коллекции.</p><p>A1 - The Grudge<br>A2 - Eon Blue Apocalypse<br>A3 - The Patient<br>A4 - Mantra<br>B1 - Schism<br>B2 - Parabol<br>B3 - Parabola<br>C1 - Ticks &amp; Leeches<br>C2 - Lateralus<br>C3 - Disposition<br>D1 - Reflection<br>D2 - Triad<br>D3 - Faaip De Oiad</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Lateralus від Tool у вінілевому виданні 2022 року на лейблі Volcano. Альбом розкладений на чотири сторони й містить 13 треків: від потужного The Grudge до загадкового Faaip De Oiad. Тут є і розгорнуті композиції, і короткі інтерлюдії на кшталт Eon Blue Apocalypse та Mantra, які поєднують матеріал в одну цілісну історію.</p><p>Музика балансує між прогресивним роком і хеві-металом. Вона важка, густа й атмосферна, з довгими трек-подорожами: Lateralus триває понад дев'ять хвилин, Reflection перевищує одинадцять. На вінілі такий матеріал слухається так, як і має: сторона за стороною, без поспіху, з паузою, щоб перевернути платівку й зануритися далі. Для шанувальників Tool і любителів глибокого, концептуального року це вдалий додаток до колекції.</p><p>A1 - The Grudge<br>A2 - Eon Blue Apocalypse<br>A3 - The Patient<br>A4 - Mantra<br>B1 - Schism<br>B2 - Parabol<br>B3 - Parabola<br>C1 - Ticks &amp; Leeches<br>C2 - Lateralus<br>C3 - Disposition<br>D1 - Reflection<br>D2 - Triad<br>D3 - Faaip De Oiad</p>]]></description_ua>
+    <keywords>Tool – Lateralus, Tool Lateralus, Tool, Lateralus, Lateralus Tool, Tool Lateralus на вінілі, Tool на вінілі, вініл Tool Lateralus, Tool Lateralus вініл, платівка Tool Lateralus, Tool Lateralus платівка, вінілова платівка Tool Lateralus, Tool Lateralus вінілова платівка, вініл, платівка, вінілова платівка, Тул, Тул вініл, Тул платівка, tool, lateralus, volcano</keywords>
+    <keywords_ua>Tool – Lateralus, Tool Lateralus, Tool, Lateralus, Lateralus Tool, Tool Lateralus на вінілі, Tool на вінілі, вініл Tool Lateralus, Tool Lateralus вініл, платівка Tool Lateralus, Tool Lateralus платівка, вінілова платівка Tool Lateralus, Tool Lateralus вінілова платівка, вініл, платівка, вінілова платівка, Тул, Тул вініл, Тул платівка, tool, lateralus, volcano</keywords_ua>
+    <param name="Виробник">Tool</param>
+    <param name="Лейбл">Volcano</param>
+    <param name="Рік видання">2022</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">2</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="tool-lateralus-261097" available="true">
+    <name>Tool – Lateralus (2LP, Blue Vinyl)</name>
+    <name_ua>Tool – Lateralus (2LP, Blue Vinyl)</name_ua>
+    <categoryId>153227710</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <picture>https://balka-book.com/files/2023/11_02/16_30/u_files_store_43_531.jpg</picture>
+    <picture>https://balka-book.com/files/2026/03_16/18_44/u_files_store_1_2821576.jpg</picture>
+    <picture>https://balka-book.com/files/2026/03_16/18_44/u_files_store_1_2821578.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Lateralus — альбом группы Tool, представленный в виниловом издании 2022 года от лейбла Volcano. Тринадцать треков разложены на четыре стороны (A–D), поэтому слушать этот материал на виниле можно так, как его и стоит слушать: без спешки, от первой до последней минуты.</p><p>Это прогрессивный рок с длинными композициями и неторопливым развитием. На пластинке есть крупные формы вроде «Reflection» (11:07), «Lateralus» (9:24), «The Grudge» (8:36) и «Triad» (8:46), а между ними короткие интерлюдии — «Eon Blue Apocalypse», «Mantra», «Faaip De Oiad». Среди известных треков — «Schism», «Ticks &amp; Leeches» и «Parabola».</p><p>Для тех, кто собирает рок на виниле, это отличный вариант: современное издание 2022 года с полным треклистом на четырёх сторонах. Добавьте его на свою полку и дайте этому альбому прозвучать на полную.</p><p>Треклист:<br>A1 - The Grudge<br>A2 - Eon Blue Apocalypse<br>A3 - The Patient<br>A4 - Mantra<br>B1 - Schism<br>B2 - Parabol<br>B3 - Parabola<br>C1 - Ticks &amp; Leeches<br>C2 - Lateralus<br>C3 - Disposition<br>D1 - Reflection<br>D2 - Triad<br>D3 - Faaip De Oiad</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Lateralus — альбом гурту Tool, представлений у вініловому виданні 2022 року від лейбла Volcano. Тринадцять треків розкладені на чотири сторони (A–D), тож слухати цей матеріал на вінілі можна так, як його й варто слухати: без поспіху, від першої до останньої хвилини.</p><p>Це прогресивний рок із довгими композиціями та неквапливим розгортанням. На платівці є великі форми на кшталт «Reflection» (11:07), «Lateralus» (9:24), «The Grudge» (8:36) чи «Triad» (8:46), а між ними короткі інтерлюдії — «Eon Blue Apocalypse», «Mantra», «Faaip De Oiad». Серед відомих треків — «Schism», «Ticks &amp; Leeches» та «Parabola».</p><p>Для тих, хто збирає рок на вінілі, це чудовий варіант: сучасне видання 2022 року з повним треклистом на чотирьох сторонах. Додайте його до своєї полиці та дайте цьому альбому звучати на повну.</p><p>Треклист:<br>A1 - The Grudge<br>A2 - Eon Blue Apocalypse<br>A3 - The Patient<br>A4 - Mantra<br>B1 - Schism<br>B2 - Parabol<br>B3 - Parabola<br>C1 - Ticks &amp; Leeches<br>C2 - Lateralus<br>C3 - Disposition<br>D1 - Reflection<br>D2 - Triad<br>D3 - Faaip De Oiad</p>]]></description_ua>
+    <keywords>Tool – Lateralus, Tool Lateralus, Tool, Lateralus, Lateralus Tool, Tool Lateralus на вінілі, Tool на вінілі, вініл Tool Lateralus, Tool Lateralus вініл, платівка Tool Lateralus, Tool Lateralus платівка, вінілова платівка Tool Lateralus, Tool Lateralus вінілова платівка, вініл, платівка, вінілова платівка, Тул, Тул вініл, Тул платівка, tool, lateralus, volcano</keywords>
+    <keywords_ua>Tool – Lateralus, Tool Lateralus, Tool, Lateralus, Lateralus Tool, Tool Lateralus на вінілі, Tool на вінілі, вініл Tool Lateralus, Tool Lateralus вініл, платівка Tool Lateralus, Tool Lateralus платівка, вінілова платівка Tool Lateralus, Tool Lateralus вінілова платівка, вініл, платівка, вінілова платівка, Тул, Тул вініл, Тул платівка, tool, lateralus, volcano</keywords_ua>
+    <param name="Виробник">Tool</param>
+    <param name="Лейбл">Volcano</param>
+    <param name="Рік видання">2022</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">2</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="lana-del-rey-lana-del-rey-a-k-a-lizzy-grant-269969" available="true">
+    <name>Lana Del Rey – Lana Del Rey A.k.a Lizzy Grant (LP, Colored Vinyl, Limited Edition)</name>
+    <name_ua>Lana Del Rey – Lana Del Rey A.k.a Lizzy Grant (LP, Colored Vinyl, Limited Edition)</name_ua>
+    <categoryId>153227714</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <picture>https://balka-book.com/files/2024/02_26/13_54/u_files_store_43_95.jpg</picture>
+    <picture>https://balka-book.com/files/2024/02_26/13_54/u_files_store_43_96.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Lana Del Rey A.k.a Lizzy Grant — релиз, в названии которого прямо упоминается псевдоним Lizzy Grant. Это возможность услышать раннюю сторону творчества Lana Del Rey в формате, который лучше всего подчёркивает атмосферу её песен. Пластинку выпустил лейбл 5 Points Records в 2023 году. Тринадцать треков разделены на две стороны: от «Kill Kill» и «Queen Of The Gas Station» до «Put Me In A Movie», «Smarty» и «Yayo».</p><p>Музыка здесь находится на стыке попа и инди-попа: кинематографичные настроения, ностальгическая меланхолия и истории, напоминающие кадры из старого кино. Такие композиции, как «Mermaid Motel», «Pawn Shop Blues» и «Brite Lites», отлично звучат при неспешном прослушивании, когда пластинка вращается на проигрывателе, а игла мягко идёт по канавкам. Это винил для вечеров, когда хочется погрузиться в альбом от начала до конца. Издание 2023 года станет хорошим дополнением к коллекции поклонников Lana Del Rey и инди-попа.</p><p>Трек-лист:<br>A1 - Kill Kill<br>A2 - Queen Of The Gas Station<br>A3 - Oh Say You Can See<br>A4 - Gramma<br>A5 - For K Part II<br>A6 - Jump<br>A7 - Mermaid Motel<br>B1 - Raise Me Up (Mississippi South)<br>B2 - Pawn Shop Blues<br>B3 - Brite Lites<br>B4 - Put Me In A Movie<br>B5 - Smarty<br>B6 - Yayo</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Lana Del Rey A.k.a Lizzy Grant — реліз, у назві якого прямо згадується псевдонім Lizzy Grant. Це можливість почути ранню сторону творчості Lana Del Rey у форматі, який найкраще підкреслює атмосферу її пісень. Платівку випустив лейбл 5 Points Records у 2023 році. Тринадцять треків розділені на дві сторони: від «Kill Kill» та «Queen Of The Gas Station» до «Put Me In A Movie», «Smarty» і «Yayo».</p><p>Музика тут стоїть на межі попу та інді-попу: кінематографічні настрої, ностальгійна меланхолія та історії, що нагадують кадри зі старого кіно. Такі композиції, як «Mermaid Motel», «Pawn Shop Blues» чи «Brite Lites», чудово звучать у неспішному прослуховуванні, коли платівка крутиться на вертушці, а голка м'яко йде по канавках. Це вініл для вечорів, коли хочеться зануритися в альбом від початку до кінця. Видання 2023 року стане гарним доповненням до колекції шанувальників Lana Del Rey та інді-попу.</p><p>Трекліст:<br>A1 - Kill Kill<br>A2 - Queen Of The Gas Station<br>A3 - Oh Say You Can See<br>A4 - Gramma<br>A5 - For K Part II<br>A6 - Jump<br>A7 - Mermaid Motel<br>B1 - Raise Me Up (Mississippi South)<br>B2 - Pawn Shop Blues<br>B3 - Brite Lites<br>B4 - Put Me In A Movie<br>B5 - Smarty<br>B6 - Yayo</p>]]></description_ua>
+    <keywords>Lana Del Rey – Lana Del Rey A.k.a Lizzy Grant, Lana Del Rey Lana Del Rey A.k.a Lizzy Grant, Lana Del Rey, Lana Del Rey A.k.a Lizzy Grant, Lana Del Rey A.k.a Lizzy Grant Lana Del Rey, Lana Del Rey Lana Del Rey A.k.a Lizzy Grant на вінілі, Lana Del Rey на вінілі, вініл Lana Del Rey Lana Del Rey A.k.a Lizzy Grant, Lana Del Rey Lana Del Rey A.k.a Lizzy Grant вініл, платівка Lana Del Rey Lana Del Rey A.k.a Lizzy Grant, Lana Del Rey Lana Del Rey A.k.a Lizzy Grant платівка, вінілова платівка Lana Del Rey Lana Del Rey A.k.a Lizzy Grant, Lana Del Rey Lana Del Rey A.k.a Lizzy Grant вінілова платівка, вініл, платівка, вінілова платівка, Лана Дель Рей, Лана Дель Рей вініл, Лана Дель Рей платівка, lana del rey, lana del rey a.k.a lizzy grant, 5 points records</keywords>
+    <keywords_ua>Lana Del Rey – Lana Del Rey A.k.a Lizzy Grant, Lana Del Rey Lana Del Rey A.k.a Lizzy Grant, Lana Del Rey, Lana Del Rey A.k.a Lizzy Grant, Lana Del Rey A.k.a Lizzy Grant Lana Del Rey, Lana Del Rey Lana Del Rey A.k.a Lizzy Grant на вінілі, Lana Del Rey на вінілі, вініл Lana Del Rey Lana Del Rey A.k.a Lizzy Grant, Lana Del Rey Lana Del Rey A.k.a Lizzy Grant вініл, платівка Lana Del Rey Lana Del Rey A.k.a Lizzy Grant, Lana Del Rey Lana Del Rey A.k.a Lizzy Grant платівка, вінілова платівка Lana Del Rey Lana Del Rey A.k.a Lizzy Grant, Lana Del Rey Lana Del Rey A.k.a Lizzy Grant вінілова платівка, вініл, платівка, вінілова платівка, Лана Дель Рей, Лана Дель Рей вініл, Лана Дель Рей платівка, lana del rey, lana del rey a.k.a lizzy grant, 5 points records</keywords_ua>
+    <param name="Виробник">Lana Del Rey</param>
+    <param name="Лейбл">5 Points records</param>
+    <param name="Рік видання">2023</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Pop</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <param name="Особливості видання">Unofficial Release</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="metallica-ride-the-lightning-858978005059" available="true">
+    <name>Metallica – Ride The Lightning (LP, Vinyl, Reissue, Remastered)</name>
+    <name_ua>Metallica – Ride The Lightning (LP, Vinyl, Reissue, Remastered)</name_ua>
+    <categoryId>153227710</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>858978005059</barcode>
+    <picture>https://balka-book.com/files/2023/11_03/17_56/u_files_store_21_34.jpg</picture>
+    <picture>https://balka-book.com/files/2026/03_17/12_54/u_files_store_1_2823880.png</picture>
+    <picture>https://balka-book.com/files/2023/11_03/17_56/u_files_store_21_35.jpg</picture>
+    <picture>https://balka-book.com/files/2023/11_03/17_56/u_files_store_21_36.jpg</picture>
+    <picture>https://balka-book.com/files/2026/03_17/12_55/u_files_store_1_2823882.jpg</picture>
+    <picture>https://balka-book.com/files/2023/11_03/17_56/u_files_store_21_37.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Ride The Lightning – альбом легендарных Metallica, выпущенный на виниле в 2022 году на лейбле Blackened Recordings. Восемь треков: от агрессивного старта в «Fight Fire With Fire» до восьмиминутной инструментальной «The Call Of Ktulu», завершающей вторую сторону. Среди них «For Whom The Bell Tolls», «Fade To Black» и «Creeping Death», которые хорошо знает каждый поклонник тяжёлой музыки.</p><p>Стиль альбома – трэш-метал и спид-метал: быстрые риффы, напористые ритмы и резкие контрасты между бешеными гитарными скоростями и мрачными, почти балладными моментами. Звучит всё это на чёрном виниле, с большой обложкой, тёплым аналоговым звуком и делением на стороны A и B, как и задумано для прослушивания альбома целиком. Пластинка станет сильным акцентом в коллекции рок- и метал-винила и хорошим подарком для фанатов Metallica.</p><p>Треклист:<br>A1 - Fight Fire With Fire<br>A2 - Ride The Lightning<br>A3 - For Whom The Bell Tolls<br>A4 - Fade To Black<br>B1 - Trapped Under Ice<br>B2 - Escape<br>B3 - Creeping Death<br>B4 - The Call Of Ktulu</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Ride The Lightning – альбом легендарних Metallica, випущений на вінілі у 2022 році під лейблом Blackened Recordings. Вісім треків, від агресивного старту у «Fight Fire With Fire» до восьмихвилинної інструментальної «The Call Of Ktulu», що завершує другу сторону. Серед них «For Whom The Bell Tolls», «Fade To Black» і «Creeping Death», які добре знає кожен шанувальник важкої музики.</p><p>Стиль альбому – треш-метал і спід-метал: швидкі рифи, напористі ритми та різкі контрасти між шаленими гітарними швидкостями й похмурими, майже баладними моментами. Звучить усе це на чорному вінілі, з великою обкладинкою, теплим аналоговим звуком і поділом на сторони A та B, як і задумано для слухання повного альбому. Платівка стане сильним акцентом у колекції рок- і метал-вінілу та хорошим подарунком для фанатів Metallica.</p><p>Треклист:<br>A1 - Fight Fire With Fire<br>A2 - Ride The Lightning<br>A3 - For Whom The Bell Tolls<br>A4 - Fade To Black<br>B1 - Trapped Under Ice<br>B2 - Escape<br>B3 - Creeping Death<br>B4 - The Call Of Ktulu</p>]]></description_ua>
+    <keywords>Metallica – Ride The Lightning, Metallica Ride The Lightning, Metallica, Ride The Lightning, Ride The Lightning Metallica, Metallica Ride The Lightning на вінілі, Metallica на вінілі, вініл Metallica Ride The Lightning, Metallica Ride The Lightning вініл, платівка Metallica Ride The Lightning, Metallica Ride The Lightning платівка, вінілова платівка Metallica Ride The Lightning, Metallica Ride The Lightning вінілова платівка, вініл, платівка, вінілова платівка, Металліка, Металліка вініл, Металліка платівка, metallica, ride the lightning, blackened recordings</keywords>
+    <keywords_ua>Metallica – Ride The Lightning, Metallica Ride The Lightning, Metallica, Ride The Lightning, Ride The Lightning Metallica, Metallica Ride The Lightning на вінілі, Metallica на вінілі, вініл Metallica Ride The Lightning, Metallica Ride The Lightning вініл, платівка Metallica Ride The Lightning, Metallica Ride The Lightning платівка, вінілова платівка Metallica Ride The Lightning, Metallica Ride The Lightning вінілова платівка, вініл, платівка, вінілова платівка, Металліка, Металліка вініл, Металліка платівка, metallica, ride the lightning, blackened recordings</keywords_ua>
+    <param name="Виробник">Metallica</param>
+    <param name="Лейбл">Blackened Recordings</param>
     <param name="Рік видання">2022</param>
     <param name="Носій інформації">Вінілова платівка</param>
     <param name="Жанр">Rock</param>
     <param name="Стан">Новий</param>
     <param name="К-сть носіїв">1</param>
     <param name="Упаковка">Конверт</param>
-    <param name="Особливості видання">Італійське видання серії De Agostini Publishing за ліцензією Universal Music Italia; розкладна обкладинка (gatefold) із чорним паперовим конвертом, поліетиленовий внутрішній конверт, другий конверт з друкованими текстами пісень, буклет із фото та нотатками італійською; інформація в підзвідній зоні витравлена</param>
-    <dimensions>
-      <weight unit="kg">0.5</weight>
-      <width unit="cm">33.0</width>
-      <height unit="cm">3.0</height>
-      <length unit="cm">33.0</length>
-    </dimensions>
-  </offer>
-  <offer id="the-doors-waiting-for-the-sun-075596066112" available="true">
-    <name>The Doors – Waiting For The Sun (LP, Vinyl)</name>
-    <name_ua>The Doors – Waiting For The Sun (LP, Vinyl)</name_ua>
-    <categoryId>153227710</categoryId>
-    <price>199</price>
-    <currencyId>UAH</currencyId>
-    <barcode>075596066112</barcode>
-    <picture>https://balka-book.com/files/2025/02_20/12_43/u_files_store_21_14.jpg</picture>
-    <picture>https://balka-book.com/files/2025/02_20/12_43/u_files_store_21_15.jpg</picture>
-    <picture>https://balka-book.com/files/2025/02_20/12_43/u_files_store_21_16.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Waiting For The Sun - альбом американской группы The Doors, вышедший на легендарном лейбле Elektra. Это издание на виниле 2018 года. На первой стороне пластинку открывает «Hello, I Love You», рядом звучат «Love Street», «Summer's Almost Gone» и пронзительная «The Unknown Soldier». Вторая сторона содержит «Spanish Caravan», «Yes, The River Knows» и завершается «Five To One».</p><p>В звучании сочетаются психоделический рок и блюз-рок: гипнотические клавишные, острые гитарные фразы и театральный вокал, из-за которого пластинка напоминает ночное представление. Каждая сторона слушается как отдельная история, от лиричных балладных моментов до дерзких рок-взрывов. Формат Vinyl хорошо подходит для такой музыки: на нём альбом можно слушать целиком, сторона за стороной.</p><p>A1 - Hello, I Love You<br>A2 - Love Street<br>A3 - Not To Touch The Earth<br>A4 - Summer's Almost Gone<br>A5 - Wintertime Love<br>A6 - The Unknown Soldier<br>B1 - Spanish Caravan<br>B2 - My Wild Love<br>B3 - We Could Be So Good Together<br>B4 - Yes, The River Knows<br>B5 - Five To One</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Waiting For The Sun - альбом американського гурту The Doors, який вийшов на легендарному лейблі Elektra. Це видання на вінілі 2018 року. На першій стороні відкриває платівку «Hello, I Love You», а поруч звучать «Love Street», «Summer's Almost Gone» та пронизлива «The Unknown Soldier». Друга сторона містить «Spanish Caravan», «Yes, The River Knows» і завершується «Five To One».</p><p>У звучанні поєднуються психоделічний рок і блюз-рок: гіпнотичні клавішні, гострі гітарні фрази та театральний вокал, від якого платівка нагадує нічну виставу. Кожна сторона слухається як окрема історія, від ліричних баладних моментів до зухвалих рок-вибухів. Формат Vinyl добре підходить для такої музики: на ньому альбом можна слухати цілком, сторона за стороною.</p><p>A1 - Hello, I Love You<br>A2 - Love Street<br>A3 - Not To Touch The Earth<br>A4 - Summer's Almost Gone<br>A5 - Wintertime Love<br>A6 - The Unknown Soldier<br>B1 - Spanish Caravan<br>B2 - My Wild Love<br>B3 - We Could Be So Good Together<br>B4 - Yes, The River Knows<br>B5 - Five To One</p>]]></description_ua>
-    <keywords>The Doors – Waiting For The Sun, The Doors Waiting For The Sun, The Doors, Waiting For The Sun, Waiting For The Sun The Doors, The Doors Waiting For The Sun на вінілі, The Doors на вінілі, вініл The Doors Waiting For The Sun, The Doors Waiting For The Sun вініл, платівка The Doors Waiting For The Sun, The Doors Waiting For The Sun платівка, вінілова платівка The Doors Waiting For The Sun, The Doors Waiting For The Sun вінілова платівка, вініл, платівка, вінілова платівка, Зе Дорз, Зе Дорз вініл, Зе Дорз платівка, the doors, waiting for the sun, elektra</keywords>
-    <keywords_ua>The Doors – Waiting For The Sun, The Doors Waiting For The Sun, The Doors, Waiting For The Sun, Waiting For The Sun The Doors, The Doors Waiting For The Sun на вінілі, The Doors на вінілі, вініл The Doors Waiting For The Sun, The Doors Waiting For The Sun вініл, платівка The Doors Waiting For The Sun, The Doors Waiting For The Sun платівка, вінілова платівка The Doors Waiting For The Sun, The Doors Waiting For The Sun вінілова платівка, вініл, платівка, вінілова платівка, Зе Дорз, Зе Дорз вініл, Зе Дорз платівка, the doors, waiting for the sun, elektra</keywords_ua>
-    <param name="Виробник">The Doors</param>
-    <param name="Лейбл">Elektra</param>
-    <param name="Рік видання">2018</param>
-    <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Rock</param>
-    <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">1</param>
-    <param name="Упаковка">Конверт</param>
-    <dimensions>
-      <weight unit="kg">0.5</weight>
-      <width unit="cm">33.0</width>
-      <height unit="cm">3.0</height>
-      <length unit="cm">33.0</length>
-    </dimensions>
-  </offer>
-  <offer id="moby-destroyed-5060236630872" available="true">
-    <name>Moby – Destroyed (3CD, Limited Edition, Special Edition, Deluxe Edition)</name>
-    <name_ua>Moby – Destroyed (3CD, Limited Edition, Special Edition, Deluxe Edition)</name_ua>
-    <categoryId>153256936</categoryId>
-    <price>199</price>
-    <currencyId>UAH</currencyId>
-    <barcode>5060236630872</barcode>
-    <picture>https://balka-book.com/files/2026/01_29/14_59/u_files_store_21_4.jpg</picture>
-    <picture>https://balka-book.com/files/2026/01_29/14_59/u_files_store_21_5.jpg</picture>
-    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Destroyed – релиз Moby, вышедший на лейбле Little Idiot в 2011 году. Moby – одно из самых узнаваемых имён электронной сцены. Этот диск станет достойным дополнением подборки тех, кто ценит его звучание на физическом носителе.</p><p>Пластинка относится к электронной музыке со стилями Electro, House и Downtempo. Это сочетание подходит и для вечернего прослушивания в наушниках, и для фонового звучания дома. Электронные текстуры здесь работают на атмосферу, а не только на ритм.</p><p>Формат CD даёт чистый цифровой звук и удобство: диск можно поставить в проигрыватель без подготовки. Издание от Little Idiot – оригинальный фирменный носитель, а не копия. Состояние диска и упаковки смотрите на фото в карточке товара.</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Destroyed – реліз Moby, виданий на лейблі Little Idiot у 2011 році. Moby – одне з найвпізнаваніших імен електронної сцени. Цей диск стане гідним доповненням до добірки тих, хто цінує його звучання на фізичному носії.</p><p>Платівку віднесено до електронної музики зі стилями Electro, House та Downtempo. Це поєднання підходить і для вечірнього прослуховування в навушниках, і для фонового звучання вдома. Електронні текстури тут працюють на атмосферу, а не лише на ритм.</p><p>Формат CD дає чистий цифровий звук і зручність: диск можна поставити в програвач без підготовки. Видання від Little Idiot – оригінальний фірмовий носій, а не копія. Стан диска та упаковки дивіться на фото в картці товару.</p>]]></description_ua>
-    <keywords>Moby – Destroyed, Moby Destroyed, Moby, Destroyed, Destroyed Moby, Moby Destroyed на cd, Moby на cd, cd Moby Destroyed, Moby Destroyed cd, диск Moby Destroyed, Moby Destroyed диск, компакт-диск Moby Destroyed, Moby Destroyed компакт-диск, cd, диск, компакт-диск, Мобі, Мобі cd, Мобі диск, moby, destroyed, little idiot</keywords>
-    <keywords_ua>Moby – Destroyed, Moby Destroyed, Moby, Destroyed, Destroyed Moby, Moby Destroyed на cd, Moby на cd, cd Moby Destroyed, Moby Destroyed cd, диск Moby Destroyed, Moby Destroyed диск, компакт-диск Moby Destroyed, Moby Destroyed компакт-диск, cd, диск, компакт-диск, Мобі, Мобі cd, Мобі диск, moby, destroyed, little idiot</keywords_ua>
-    <param name="Виробник">Moby</param>
-    <param name="Лейбл">Little Idiot</param>
-    <param name="Рік видання">2011</param>
-    <param name="Носій інформації">CD</param>
-    <param name="Жанр">Electronic / Electro / House / Downtempo</param>
-    <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">3</param>
-    <param name="Упаковка">Jewel Case</param>
     <dimensions>
       <weight unit="kg">0.5</weight>
       <width unit="cm">33.0</width>
