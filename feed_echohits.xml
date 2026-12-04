@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-01 12:31">
+<yml_catalog date="2026-12-04 17:33">
 <shop>
 <name>Echo Hits</name>
 <company>Echo Hits</company>
@@ -19,22 +19,25 @@
   <category id="153623236" parentId="153143973">Soundtrack</category>
 </categories>
 <offers>
-  <offer id="john-lennon-imagine-0600753570951" available="true">
-    <name>John Lennon – Imagine (LP, Vinyl, Reissue, Remastered)</name>
-    <name_ua>John Lennon – Imagine (LP, Vinyl, Reissue, Remastered)</name_ua>
+  <offer id="the-offspring-americana-602577951398" available="true">
+    <name>The Offspring – Americana (LP, Vinyl, Gatefold, Reissue)</name>
+    <name_ua>The Offspring – Americana (LP, Vinyl, Gatefold, Reissue)</name_ua>
     <categoryId>153227710</categoryId>
     <price>199</price>
     <currencyId>UAH</currencyId>
-    <barcode>0600753570951</barcode>
-    <picture>https://balka-book.com/files/2021/01_08/12_29/u_files_store_6_7767.jpg</picture>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/john-lennon-imagine_back.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Imagine - альбом Джона Леннона, в который входит знаменитая одноимённая песня. Эта пластинка вышла на лейбле Apple Records в издании 2015 года. Рядом с главным треком в сет-листе «Jealous Guy», «Give Me Some Truth», «Oh My Love» и «How Do You Sleep?». Десять композиций разделены на две стороны по пять треков.</p><p>Стиль - рок, в котором классическое звучание сочетается с лирическими и откровенно личными песнями. Виниловый формат хорошо подходит этому материалу: вы опускаете иглу, переворачиваете сторону посередине альбома и слушаете его так, как он задуман. Такая пластинка станет хорошей частью домашней коллекции и для давнего поклонника Леннона, и для того, кто знакомится с его сольным творчеством.</p><p>A1 - Imagine<br>A2 - Crippled Inside<br>A3 - Jealous Guy<br>A4 - It's So Hard<br>A5 - I Don't Want To Be A Soldier<br>B1 - Give Me Some Truth<br>B2 - Oh My Love<br>B3 - How Do You Sleep?<br>B4 - How?<br>B5 - Oh Yoko!</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Imagine - альбом Джона Леннона, до якого входить знаменита однойменна пісня. Ця платівка вийшла на лейблі Apple Records у виданні 2015 року. Поруч із головним треком у сет-листі «Jealous Guy», «Give Me Some Truth», «Oh My Love» та «How Do You Sleep?». Десять композицій розділені на дві сторони по п'ять треків.</p><p>Стиль - рок, у якому класичне звучання поєднується з ліричними та відверто особистими піснями. Вініловий формат добре підходить цьому матеріалу: ви ставите голку, перевертаєте сторону посеред альбому і слухаєте його так, як його задумано. Така платівка стане доброю частиною домашньої колекції і для давнього шанувальника Леннона, і для того, хто знайомиться з його сольною творчістю.</p><p>A1 - Imagine<br>A2 - Crippled Inside<br>A3 - Jealous Guy<br>A4 - It's So Hard<br>A5 - I Don't Want To Be A Soldier<br>B1 - Give Me Some Truth<br>B2 - Oh My Love<br>B3 - How Do You Sleep?<br>B4 - How?<br>B5 - Oh Yoko!</p>]]></description_ua>
-    <keywords>John Lennon – Imagine, John Lennon Imagine, John Lennon, Imagine, Imagine John Lennon, John Lennon Imagine на вінілі, John Lennon на вінілі, вініл John Lennon Imagine, John Lennon Imagine вініл, платівка John Lennon Imagine, John Lennon Imagine платівка, вінілова платівка John Lennon Imagine, John Lennon Imagine вінілова платівка, вініл, платівка, вінілова платівка, Джон Леннон, Джон Леннон вініл, Джон Леннон платівка, john lennon, imagine, apple records</keywords>
-    <keywords_ua>John Lennon – Imagine, John Lennon Imagine, John Lennon, Imagine, Imagine John Lennon, John Lennon Imagine на вінілі, John Lennon на вінілі, вініл John Lennon Imagine, John Lennon Imagine вініл, платівка John Lennon Imagine, John Lennon Imagine платівка, вінілова платівка John Lennon Imagine, John Lennon Imagine вінілова платівка, вініл, платівка, вінілова платівка, Джон Леннон, Джон Леннон вініл, Джон Леннон платівка, john lennon, imagine, apple records</keywords_ua>
-    <param name="Виробник">John Lennon</param>
-    <param name="Лейбл">Apple Records</param>
-    <param name="Рік видання">2015</param>
+    <barcode>602577951398</barcode>
+    <picture>https://balka-book.com/files/2023/07_23/12_22/u_files_store_21_4.jpg</picture>
+    <picture>https://balka-book.com/files/2025/10_06/22_26/u_files_store_1_2449906.jpg</picture>
+    <picture>https://balka-book.com/files/2025/10_06/22_26/u_files_store_1_2449908.jpg</picture>
+    <picture>https://balka-book.com/files/2025/10_06/22_27/u_files_store_1_2449910.jpg</picture>
+    <picture>https://balka-book.com/files/2025/10_06/22_27/u_files_store_1_2449912.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Americana — альбом американских панк-рокеров The Offspring, в который входит один из самых узнаваемых треков группы — «Pretty Fly (For A White Guy)». Это издание 2019 года выпущено лейблом Universal Music и подойдёт как давним поклонникам группы, так и тем, кто собирает панк-рок на виниле.</p><p>Музыка здесь — энергичный панк-рок: резкие гитарные риффы, драйвовый темп и припевы, которые легко подхватить. В треклисте рядом с «Have You Ever», «The Kids Aren't Alright» и «Why Don't You Get A Job» есть заглавная композиция «Americana», а также «Staring At The Sun» и «She's Got Issues».</p><p>13 треков разделены на две стороны: восемь на стороне A и пять на стороне B. Такой альбом удобно слушать на виниле: ставите пластинку, и звук заполняет комнату. Это хорошее пополнение коллекции и приятный подарок для любителей гитарной музыки.</p><p>Треклист:<br>A1 - Welcome<br>A2 - Have You Ever<br>A3 - Staring At The Sun<br>A4 - Pretty Fly (For A White Guy)<br>A5 - The Kids Aren't Alright<br>A6 - Feelings<br>A7 - She's Got Issues<br>A8 - Walla Walla<br>B1 - The End Of The Line<br>B2 - No Brakes<br>B3 - Why Don't You Get A Job<br>B4 - Americana<br>B5 - Pay The Man</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Americana — альбом американських панк-рокерів The Offspring, до якого входить один із найвпізнаваніших треків гурту — «Pretty Fly (For A White Guy)». Це видання 2019 року випущене лейблом Universal Music і підійде і давнім фанатам гурту, і тим, хто збирає панк-рок на вінілі.</p><p>Музика тут — енергійний панк-рок: різкі гітарні рифи, драйвовий темп і приспіви, які легко підхопити. У треклисті поряд із «Have You Ever», «The Kids Aren't Alright» і «Why Don't You Get A Job» є заголовна композиція «Americana», а також «Staring At The Sun» і «She's Got Issues».</p><p>13 треків розділені на дві сторони: вісім на стороні A і п'ять на стороні B. Слухати такий альбом на вінілі зручно: ставите платівку, і звучання заповнює кімнату. Це гарне поповнення колекції та приємний подарунок для шанувальників гітарної музики.</p><p>Треклист:<br>A1 - Welcome<br>A2 - Have You Ever<br>A3 - Staring At The Sun<br>A4 - Pretty Fly (For A White Guy)<br>A5 - The Kids Aren't Alright<br>A6 - Feelings<br>A7 - She's Got Issues<br>A8 - Walla Walla<br>B1 - The End Of The Line<br>B2 - No Brakes<br>B3 - Why Don't You Get A Job<br>B4 - Americana<br>B5 - Pay The Man</p>]]></description_ua>
+    <keywords>The Offspring – Americana, The Offspring Americana, The Offspring, Americana, Americana The Offspring, The Offspring Americana на вінілі, The Offspring на вінілі, вініл The Offspring Americana, The Offspring Americana вініл, платівка The Offspring Americana, The Offspring Americana платівка, вінілова платівка The Offspring Americana, The Offspring Americana вінілова платівка, вініл, платівка, вінілова платівка, Зе Оффспрінг, Зе Оффспрінг вініл, Зе Оффспрінг платівка, the offspring, americana, universal music</keywords>
+    <keywords_ua>The Offspring – Americana, The Offspring Americana, The Offspring, Americana, Americana The Offspring, The Offspring Americana на вінілі, The Offspring на вінілі, вініл The Offspring Americana, The Offspring Americana вініл, платівка The Offspring Americana, The Offspring Americana платівка, вінілова платівка The Offspring Americana, The Offspring Americana вінілова платівка, вініл, платівка, вінілова платівка, Зе Оффспрінг, Зе Оффспрінг вініл, Зе Оффспрінг платівка, the offspring, americana, universal music</keywords_ua>
+    <param name="Виробник">The Offspring</param>
+    <param name="Лейбл">Universal Music</param>
+    <param name="Рік видання">2019</param>
     <param name="Носій інформації">Вінілова платівка</param>
     <param name="Жанр">Rock</param>
     <param name="Стан">Новий</param>
@@ -47,27 +50,29 @@
       <length unit="cm">33.0</length>
     </dimensions>
   </offer>
-  <offer id="devotchka-a-mad-faithful-telling-8714092694017" available="true">
-    <name>DeVotchKa – A Mad &amp; Faithful Telling (LP, Vinyl, Limited Edition)</name>
-    <name_ua>DeVotchKa – A Mad &amp; Faithful Telling (LP, Vinyl, Limited Edition)</name_ua>
+  <offer id="deftones-covers-093624958291" available="true">
+    <name>Deftones – Covers (LP, Vinyl, Limited Edition, Reissue, Repress)</name>
+    <name_ua>Deftones – Covers (LP, Vinyl, Limited Edition, Reissue, Repress)</name_ua>
     <categoryId>153227710</categoryId>
     <price>199</price>
     <currencyId>UAH</currencyId>
-    <barcode>8714092694017</barcode>
-    <picture>https://balka-book.com/files/2022/10_24/13_48/u_files_store_27_17240.jpg</picture>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/devotchka-a-mad-faithful-telling_back.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>A Mad & Faithful Telling — релиз группы DeVotchKa, выпущенный на лейбле Epitaph в 2008 году. Это полноформатный альбом из десяти композиций, разделённых на две стороны. На стороне A звучат «Basso Profundo», «Along The Way» и «The Clockwise Witness». Сторону B открывает «Transliterator», а завершает «New World».</p><p>Стиль альбома — на стыке инди-рока и фолк-рока. Треклист разнообразный: от протяжённых композиций на 5–6 минут, таких как «Blessing In Disguise», до коротких штрихов вроде «Strizzalo» (1:30) и «Comrade Z» (2:23). Такая структура придаёт альбому динамику, а пластинку приятно слушать от начала до конца.</p><p>Виниловый формат раскрывает материал так, как задумано для полноценного прослушивания: сначала сторона A, затем переворот и сторона B. Это хорошо дополнит коллекцию инди-рока и фолк-рока и станет украшением полки с винилом. Перед отправкой рекомендуем уточнить состояние носителя и конверта у менеджера.</p><p>Треклист:<br>A1 - Basso Profundo<br>A2 - Along The Way<br>A3 - The Clockwise Witness<br>A4 - Head Honcho<br>A5 - Comrade Z<br>B1 - Transliterator<br>B2 - Blessing In Disguise<br>B3 - Undone<br>B4 - Strizzalo<br>B5 - New World</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>A Mad & Faithful Telling — реліз гурту DeVotchKa, виданий на лейблі Epitaph у 2008 році. Це повноформатний альбом з десяти композицій, розділених на дві сторони. На стороні A звучать «Basso Profundo», «Along The Way» і «The Clockwise Witness». Сторону B відкриває «Transliterator», а завершує «New World».</p><p>Стиль альбому — на межі інді-року та фолк-року. Треклист різноманітний: від розлогих композицій на 5–6 хвилин, як-от «Blessing In Disguise», до коротких штрихів на кшталт «Strizzalo» (1:30) і «Comrade Z» (2:23). Така побудова дає альбому динаміку, а платівку приємно слухати від початку до кінця.</p><p>Вініловий формат розкриває матеріал так, як задумано для повноцінного прослуховування: спершу сторона A, потім переворот і сторона B. Це добре доповнить колекцію інді-року й фолк-року та стане окрасою полиці з вінілом. Перед відправкою рекомендуємо уточнити стан носія та конверта в менеджера.</p><p>Треклист:<br>A1 - Basso Profundo<br>A2 - Along The Way<br>A3 - The Clockwise Witness<br>A4 - Head Honcho<br>A5 - Comrade Z<br>B1 - Transliterator<br>B2 - Blessing In Disguise<br>B3 - Undone<br>B4 - Strizzalo<br>B5 - New World</p>]]></description_ua>
-    <keywords>DeVotchKa – A Mad &amp; Faithful Telling, DeVotchKa A Mad &amp; Faithful Telling, DeVotchKa, A Mad &amp; Faithful Telling, A Mad &amp; Faithful Telling DeVotchKa, DeVotchKa A Mad &amp; Faithful Telling на вінілі, DeVotchKa на вінілі, вініл DeVotchKa A Mad &amp; Faithful Telling, DeVotchKa A Mad &amp; Faithful Telling вініл, платівка DeVotchKa A Mad &amp; Faithful Telling, DeVotchKa A Mad &amp; Faithful Telling платівка, вінілова платівка DeVotchKa A Mad &amp; Faithful Telling, DeVotchKa A Mad &amp; Faithful Telling вінілова платівка, вініл, платівка, вінілова платівка, ДеВотчКа, ДеВотчКа вініл, ДеВотчКа платівка, devotchka, a mad &amp; faithful telling, epitaph</keywords>
-    <keywords_ua>DeVotchKa – A Mad &amp; Faithful Telling, DeVotchKa A Mad &amp; Faithful Telling, DeVotchKa, A Mad &amp; Faithful Telling, A Mad &amp; Faithful Telling DeVotchKa, DeVotchKa A Mad &amp; Faithful Telling на вінілі, DeVotchKa на вінілі, вініл DeVotchKa A Mad &amp; Faithful Telling, DeVotchKa A Mad &amp; Faithful Telling вініл, платівка DeVotchKa A Mad &amp; Faithful Telling, DeVotchKa A Mad &amp; Faithful Telling платівка, вінілова платівка DeVotchKa A Mad &amp; Faithful Telling, DeVotchKa A Mad &amp; Faithful Telling вінілова платівка, вініл, платівка, вінілова платівка, ДеВотчКа, ДеВотчКа вініл, ДеВотчКа платівка, devotchka, a mad &amp; faithful telling, epitaph</keywords_ua>
-    <param name="Виробник">DeVotchKa</param>
-    <param name="Лейбл">Epitaph</param>
-    <param name="Рік видання">2008</param>
+    <barcode>093624958291</barcode>
+    <picture>https://balka-book.com/files/2024/07_16/17_52/u_files_store_21_28.jpg</picture>
+    <picture>https://balka-book.com/files/2024/07_16/17_52/u_files_store_21_29.jpg</picture>
+    <picture>https://balka-book.com/files/2024/07_16/17_52/u_files_store_21_30.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Covers от Deftones — сборник кавер-версий, выпущенный в 2011 году на лейбле Reprise Records. Американцы давно известны тем, что не укладываются ни в какие рамки, и здесь они по-своему переосмысливают чужие песни. Одиннадцать треков распределены между двумя сторонами: от «Drive» и «No Ordinary Love» на стороне A до «Simple Man», «Ghosts» и «Sleep Walk» на стороне B.</p><p>Звучание — альтернативный рок с экспериментальным, пост-метал оттенком: плотные гитары, густая атмосфера и гипнотическая подача. Для поклонников Deftones это возможность услышать знакомый почерк группы сквозь призму других песен. Среди треков есть и живая версия «If Only Tonight We Could Sleep (Live)». Пластинка хорошо подходит для внимательного прослушивания от начала до конца, сторона за стороной.</p><p>Сторона A:<br>A1 - Drive<br>A2 - Caress<br>A3 - Please Please Please Let Me Get What I Want<br>A4 - No Ordinary Love<br>A5 - Savory<br>A6 - Do You Believe<br><br>Сторона B:<br>B1 - Simple Man<br>B2 - Ghosts<br>B3 - The Chauffeur<br>B4 - If Only Tonight We Could Sleep (Live)<br>B5 - Sleep Walk</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Covers від Deftones — збірка кавер-версій, випущена у 2011 році на лейблі Reprise Records. Американці давно відомі тим, що не вкладаються в жодні рамки, і тут вони по-своєму переосмислюють чужі пісні. Одинадцять треків розподілені між двома сторонами: від «Drive» і «No Ordinary Love» на стороні A до «Simple Man», «Ghosts» і «Sleep Walk» на стороні B.</p><p>Звучання — це альтернативний рок із експериментальним, пост-метал відтінком: щільні гітари, густа атмосфера і гіпнотична подача. Для шанувальників Deftones це нагода почути знайомий почерк гурту крізь призму інших пісень. Серед треків є й жива версія «If Only Tonight We Could Sleep (Live)». Платівка добре підходить для уважного прослуховування від початку до кінця, сторона за стороною.</p><p>Сторона A:<br>A1 - Drive<br>A2 - Caress<br>A3 - Please Please Please Let Me Get What I Want<br>A4 - No Ordinary Love<br>A5 - Savory<br>A6 - Do You Believe<br><br>Сторона B:<br>B1 - Simple Man<br>B2 - Ghosts<br>B3 - The Chauffeur<br>B4 - If Only Tonight We Could Sleep (Live)<br>B5 - Sleep Walk</p>]]></description_ua>
+    <keywords>Deftones – Covers, Deftones Covers, Deftones, Covers, Covers Deftones, Deftones Covers на вінілі, Deftones на вінілі, вініл Deftones Covers, Deftones Covers вініл, платівка Deftones Covers, Deftones Covers платівка, вінілова платівка Deftones Covers, Deftones Covers вінілова платівка, вініл, платівка, вінілова платівка, Дефтоунз, Дефтоунз вініл, Дефтоунз платівка, deftones, covers, reprise records</keywords>
+    <keywords_ua>Deftones – Covers, Deftones Covers, Deftones, Covers, Covers Deftones, Deftones Covers на вінілі, Deftones на вінілі, вініл Deftones Covers, Deftones Covers вініл, платівка Deftones Covers, Deftones Covers платівка, вінілова платівка Deftones Covers, Deftones Covers вінілова платівка, вініл, платівка, вінілова платівка, Дефтоунз, Дефтоунз вініл, Дефтоунз платівка, deftones, covers, reprise records</keywords_ua>
+    <param name="Виробник">Deftones</param>
+    <param name="Лейбл">Reprise Records</param>
+    <param name="Рік видання">2011</param>
     <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Indie Rock / Folk Rock</param>
+    <param name="Жанр">Rock</param>
     <param name="Стан">Новий</param>
     <param name="К-сть носіїв">1</param>
     <param name="Упаковка">Конверт</param>
+    <param name="Особливості видання">Limited Edition</param>
     <dimensions>
       <weight unit="kg">0.5</weight>
       <width unit="cm">33.0</width>
@@ -75,52 +80,26 @@
       <length unit="cm">33.0</length>
     </dimensions>
   </offer>
-  <offer id="indians-somewhere-else-652637330311" available="true">
-    <name>Indians – Somewhere Else (LP, Vinyl)</name>
-    <name_ua>Indians – Somewhere Else (LP, Vinyl)</name_ua>
-    <categoryId>153227710</categoryId>
+  <offer id="eminem-recovery-602527409764" available="true">
+    <name>Eminem – Recovery (2LP, Vinyl)</name>
+    <name_ua>Eminem – Recovery (2LP, Vinyl)</name_ua>
+    <categoryId>153279478</categoryId>
     <price>199</price>
     <currencyId>UAH</currencyId>
-    <barcode>652637330311</barcode>
-    <picture>https://balka-book.com/files/2021/05_06/14_08/u_files_store_37_15867.jpg</picture>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/indians-somewhere-else_back.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Somewhere Else – альбом проекта Indians, выпущенный на виниле в 2013 году лейблом 4AD, известным своим выразительным подходом к альтернативной и инди-музыке. Десять композиций распределены между двумя сторонами: от открывающей «New» до заглавного трека «Somewhere Else», которым завершается вторая сторона.</p><p>Стиль – инди-рок: в треклисте есть и компактные вещи на три минуты, как «Magic Kids» и «I Am Haunted», и более развёрнутые композиции, как «Lips, Lips, Lips» и «Melt», которые длятся более пяти минут. Пластинка хорошо подходит для прослушивания от начала до конца, сторона за стороной, со всей атмосферой аналогового звучания. Винил – это формат, в котором альбом звучит так, как задумано: с паузой, чтобы перевернуть пластинку, и ощущением настоящего ритуала.</p><p>A1 - New<br>A2 - Bird<br>A3 - I Am Haunted<br>A4 - Magic Kids<br>A5 - Lips, Lips, Lips<br>B1 - Reality Sublime<br>B2 - Cakelakers<br>B3 - La Femme<br>B4 - Melt<br>B5 - Somewhere Else</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Somewhere Else – альбом проєкту Indians, виданий на вінілі у 2013 році лейблом 4AD, відомим своїм виразним підходом до альтернативної та інді-музики. Десять композицій розподілені між двома сторонами: від відкривального «New» до titul-треку «Somewhere Else», яким завершується друга сторона.</p><p>Стиль – інді-рок: у треклисті є і компактні речі на три хвилини, як «Magic Kids» та «I Am Haunted», і більш розгорнуті композиції, як «Lips, Lips, Lips» та «Melt», що тривають понад п'ять хвилин. Платівка добре підходить для прослуховування від початку до кінця, сторона за стороною, з усією атмосферою аналогового звучання. Вініл – це формат, у якому альбом звучить так, як і задумано: з паузою, щоб перевернути пластинку, і відчуттям справжнього ритуалу.</p><p>A1 - New<br>A2 - Bird<br>A3 - I Am Haunted<br>A4 - Magic Kids<br>A5 - Lips, Lips, Lips<br>B1 - Reality Sublime<br>B2 - Cakelakers<br>B3 - La Femme<br>B4 - Melt<br>B5 - Somewhere Else</p>]]></description_ua>
-    <keywords>Indians – Somewhere Else, Indians Somewhere Else, Indians, Somewhere Else, Somewhere Else Indians, Indians Somewhere Else на вінілі, Indians на вінілі, вініл Indians Somewhere Else, Indians Somewhere Else вініл, платівка Indians Somewhere Else, Indians Somewhere Else платівка, вінілова платівка Indians Somewhere Else, Indians Somewhere Else вінілова платівка, вініл, платівка, вінілова платівка, Індіанс, Індіанс вініл, Індіанс платівка, indians, somewhere else, 4ad</keywords>
-    <keywords_ua>Indians – Somewhere Else, Indians Somewhere Else, Indians, Somewhere Else, Somewhere Else Indians, Indians Somewhere Else на вінілі, Indians на вінілі, вініл Indians Somewhere Else, Indians Somewhere Else вініл, платівка Indians Somewhere Else, Indians Somewhere Else платівка, вінілова платівка Indians Somewhere Else, Indians Somewhere Else вінілова платівка, вініл, платівка, вінілова платівка, Індіанс, Індіанс вініл, Індіанс платівка, indians, somewhere else, 4ad</keywords_ua>
-    <param name="Виробник">Indians</param>
-    <param name="Лейбл">4AD</param>
+    <barcode>602527409764</barcode>
+    <picture>https://balka-book.com/files/2022/02_22/16_39/u_files_store_37_100461.jpg</picture>
+    <picture>https://balka-book.com/files/2022/02_22/16_39/u_files_store_37_100462.jpg</picture>
+    <picture>https://balka-book.com/files/2022/02_22/16_39/u_files_store_37_100463.jpg</picture>
+    <picture>https://balka-book.com/files/2025/10_19/13_07/u_files_store_1_2489901.png</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Recovery от Eminem в издании Interscope 2013 года на виниле. Альбом разложен на четыре стороны (A–D), поэтому слушать его нужно с ритуалом: достать пластинку, положить на проигрыватель, перевернуть на следующую сторону. В треклисте есть «Not Afraid», «Love The Way You Lie», «Cold Wind Blows», «Won't Back Down» и «No Love».</p><p>Это хип-хоп с жёстким, хардкорным характером: плотный речитатив, откровенные тексты и энергия, которую на большом формате видно даже в оформлении. Для поклонников Eminem это способ услышать знакомые треки по-новому, а для тех, кто собирает хип-хоп на виниле, ещё и достойная позиция на полке.</p><p>Треклист:<br>A1 - Cold Wind Blows<br>A2 - Talkin' 2 Myself<br>A3 - On Fire<br>A4 - Won't Back Down<br>A5 - W.T.P.<br>B1 - Going Through Changes<br>B2 - Not Afraid<br>B3 - Seduction<br>B4 - No Love<br>C1 - Space Bound<br>C2 - Cinderella Man<br>C3 - 25 To Life<br>C4 - So Bad<br>D1 - Almost Famous<br>D2 - Love The Way You Lie<br>D3 - You're Never Over<br>D4 - Untitled</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Recovery від Eminem у виданні Interscope 2013 року на вінілі. Альбом розкладено на чотири сторони (A–D), тож слухати його доводиться з ритуалом: дістати платівку, покласти на програвач, перевернути на наступну сторону. У треклисті є «Not Afraid», «Love The Way You Lie», «Cold Wind Blows», «Won't Back Down» та «No Love».</p><p>Це хіп-хоп із жорстким, хардкорним характером: щільний речитатив, відверті тексти й енергія, яку на великому форматі видно навіть в оформленні. Для шанувальників Eminem це спосіб почути знайомі треки по-новому, а для тих, хто збирає хіп-хоп на вінілі, ще й гідна позиція на полиці.</p><p>Треклист:<br>A1 - Cold Wind Blows<br>A2 - Talkin' 2 Myself<br>A3 - On Fire<br>A4 - Won't Back Down<br>A5 - W.T.P.<br>B1 - Going Through Changes<br>B2 - Not Afraid<br>B3 - Seduction<br>B4 - No Love<br>C1 - Space Bound<br>C2 - Cinderella Man<br>C3 - 25 To Life<br>C4 - So Bad<br>D1 - Almost Famous<br>D2 - Love The Way You Lie<br>D3 - You're Never Over<br>D4 - Untitled</p>]]></description_ua>
+    <keywords>Eminem – Recovery, Eminem Recovery, Eminem, Recovery, Recovery Eminem, Eminem Recovery на вінілі, Eminem на вінілі, вініл Eminem Recovery, Eminem Recovery вініл, платівка Eminem Recovery, Eminem Recovery платівка, вінілова платівка Eminem Recovery, Eminem Recovery вінілова платівка, вініл, платівка, вінілова платівка, Еміней, Еміней вініл, Еміней платівка, eminem, recovery, interscope</keywords>
+    <keywords_ua>Eminem – Recovery, Eminem Recovery, Eminem, Recovery, Recovery Eminem, Eminem Recovery на вінілі, Eminem на вінілі, вініл Eminem Recovery, Eminem Recovery вініл, платівка Eminem Recovery, Eminem Recovery платівка, вінілова платівка Eminem Recovery, Eminem Recovery вінілова платівка, вініл, платівка, вінілова платівка, Еміней, Еміней вініл, Еміней платівка, eminem, recovery, interscope</keywords_ua>
+    <param name="Виробник">Eminem</param>
+    <param name="Лейбл">Interscope</param>
     <param name="Рік видання">2013</param>
     <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Rock</param>
-    <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">1</param>
-    <param name="Упаковка">Конверт</param>
-    <dimensions>
-      <weight unit="kg">0.5</weight>
-      <width unit="cm">33.0</width>
-      <height unit="cm">3.0</height>
-      <length unit="cm">33.0</length>
-    </dimensions>
-  </offer>
-  <offer id="francesco-tristano-long-walk-0028947650058" available="true">
-    <name>Francesco Tristano – Long Walk (2LP, Vinyl)</name>
-    <name_ua>Francesco Tristano – Long Walk (2LP, Vinyl)</name_ua>
-    <categoryId>153708511</categoryId>
-    <price>199</price>
-    <currencyId>UAH</currencyId>
-    <barcode>0028947650058</barcode>
-    <picture>https://balka-book.com/files/2021/02_15/16_39/u_files_store_37_976.jpg</picture>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/francesco-tristano-long-walk_back.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Long Walk – релиз пианиста и композитора Франческо Тристано, выпущенный на виниле в 2012 году на легендарном лейбле Deutsche Grammophon. В программе произведения Дитриха Букстехуде и Иоганна Себастьяна Баха, а рядом с ними авторские композиции самого Тристано. Старинная музыка здесь звучит рядом с современной.</p><p>Стилистически пластинка объединяет барокко, современную академическую музыку и электронику. Букстехуде представлен токкатой, канцонами, чаконой и арией «La Capricciosa». Из Баха взяты Quodlibet и Ария из Гольдберг-вариаций (BWV 988). Заглавная композиция «Long Walk» и трек «Ground Bass» принадлежат самому Тристано. В «Long Walk» звучит его электроника, сведение сделал Нима Чатрсимаб. Это интересный выбор для тех, кто любит, когда классика звучит по-новому.</p><p>Издание вышло на Deutsche Grammophon, лейбле с богатым академическим наследием. Треклист расписан на четыре стороны (A–D), поэтому слушать его удобно в классическом виниловом формате, не торопясь.</p><p>Треклист:<br>A1 - Toccata (BuxWV 165)<br>A2 - Canzona (BuxWV 168)<br>A3 - Canzona (BuxWV 173)<br>A4 - Ciaccona (BuxWV 160)<br>B1 - Aria "La Capricciosa" (BuxWV 250)<br>C1 - Variation 30. A 1 Clav. Quodlibet (BWV 988)<br>C2 - Long Walk<br>C3 - Aria (BWV 988)<br>D1 - Ground Bass</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Long Walk – реліз піаніста й композитора Франческо Трістано, виданий на вінілі у 2012 році на легендарному лейблі Deutsche Grammophon. У програмі твори Дітріха Букстехуде та Йоганна Себастьяна Баха, а поруч із ними авторські композиції самого Трістано. Старовинна музика тут звучить поруч із сучасною.</p><p>Стилістично платівка поєднує бароко, сучасну академічну музику та електроніку. Букстехуде представлений токатою, канцонами, чакони та арією «La Capricciosa». З Баха взято Quodlibet та Арію з Гольдберг-варіацій (BWV 988). Назвна композиція «Long Walk» і трек «Ground Bass» належать самому Трістано. У «Long Walk» звучить його електроніка, зведення зробив Німа Чатрсімаб. Це цікавий вибір для тих, хто любить, коли класика звучить по-новому.</p><p>Видання вийшло на Deutsche Grammophon, лейблі з багатою академічною спадщиною. Треклист розписано на чотири сторони (A–D), тож слухати його зручно в класичному вініловому форматі, не поспішаючи.</p><p>Треклист:<br>A1 - Toccata (BuxWV 165)<br>A2 - Canzona (BuxWV 168)<br>A3 - Canzona (BuxWV 173)<br>A4 - Ciaccona (BuxWV 160)<br>B1 - Aria "La Capricciosa" (BuxWV 250)<br>C1 - Variation 30. A 1 Clav. Quodlibet (BWV 988)<br>C2 - Long Walk<br>C3 - Aria (BWV 988)<br>D1 - Ground Bass</p>]]></description_ua>
-    <keywords>Francesco Tristano – Long Walk, Francesco Tristano Long Walk, Francesco Tristano, Long Walk, Long Walk Francesco Tristano, Francesco Tristano Long Walk на вінілі, Francesco Tristano на вінілі, вініл Francesco Tristano Long Walk, Francesco Tristano Long Walk вініл, платівка Francesco Tristano Long Walk, Francesco Tristano Long Walk платівка, вінілова платівка Francesco Tristano Long Walk, Francesco Tristano Long Walk вінілова платівка, вініл, платівка, вінілова платівка, Франческо Трістано, Франческо Трістано вініл, Франческо Трістано платівка, francesco tristano, long walk, deutsche grammophon</keywords>
-    <keywords_ua>Francesco Tristano – Long Walk, Francesco Tristano Long Walk, Francesco Tristano, Long Walk, Long Walk Francesco Tristano, Francesco Tristano Long Walk на вінілі, Francesco Tristano на вінілі, вініл Francesco Tristano Long Walk, Francesco Tristano Long Walk вініл, платівка Francesco Tristano Long Walk, Francesco Tristano Long Walk платівка, вінілова платівка Francesco Tristano Long Walk, Francesco Tristano Long Walk вінілова платівка, вініл, платівка, вінілова платівка, Франческо Трістано, Франческо Трістано вініл, Франческо Трістано платівка, francesco tristano, long walk, deutsche grammophon</keywords_ua>
-    <param name="Виробник">Francesco Tristano</param>
-    <param name="Лейбл">Deutsche Grammophon</param>
-    <param name="Рік видання">2012</param>
-    <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Classical, Electronic</param>
+    <param name="Жанр">Hip Hop</param>
     <param name="Стан">Новий</param>
     <param name="К-сть носіїв">2</param>
     <param name="Упаковка">Конверт</param>
@@ -131,26 +110,29 @@
       <length unit="cm">33.0</length>
     </dimensions>
   </offer>
-  <offer id="holger-czukay-der-osten-ist-rot-5060238634786" available="true">
-    <name>Holger Czukay – Der Osten Ist Rot (LP, Vinyl, Reissue)</name>
-    <name_ua>Holger Czukay – Der Osten Ist Rot (LP, Vinyl, Reissue)</name_ua>
-    <categoryId>153227710</categoryId>
+  <offer id="the-prodigy-invaders-must-die-711297880113" available="true">
+    <name>The Prodigy – Invaders Must Die (2LP, Vinyl)</name>
+    <name_ua>The Prodigy – Invaders Must Die (2LP, Vinyl)</name_ua>
+    <categoryId>153256936</categoryId>
     <price>199</price>
     <currencyId>UAH</currencyId>
-    <barcode>5060238634786</barcode>
-    <picture>https://balka-book.com/files/2023/12_26/14_55/u_files_store_21_108.jpg</picture>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/holger-czukay-der-osten-ist-rot_back.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Der Osten Ist Rot – работа Хольгера Чукая, немецкого музыканта, известного как один из основателей группы Can. Это издание вышло в 2018 году на лейбле Gronland Records. На пластинке десять композиций, разделённых на две стороны: от «The Photo Song» в начале стороны A до «Traum Mal Wieder» в конце стороны B.</p><p>Жанрово релиз сочетает арт-рок и краут-рок. Это подтверждает треклист: рядом с заглавной композицией «Der Osten Ist Rot (The East Is Red)» стоят «Bankel Rap», «Collage» и «Esperanto Socialiste». Короткие треки чередуются с более длинными, например «Traum Mal Wieder» звучит более семи минут. Для поклонников экспериментальной немецкой музыки это интересный материал для внимательного прослушивания.</p><p>Пластинка выпущена на виниле, поэтому звучание здесь аналоговое, а большая обложка станет хорошим дополнением к коллекции. Перед отправкой мы проверяем состояние каждого носителя.</p><p>Треклист:<br>A1 - The Photo Song<br>A2 - Bankel Rap<br>A3 - Michy<br>A4 - Rhonrad<br>A5 - Collage<br>A6 - Esperanto Socialiste<br>B1 - Der Osten Ist Rot (The East Is Red)<br>B2 - Das Massenmedium<br>B3 - Schaue Vertraensvoll In Die Zukunft<br>B4 - Traum Mal Wieder</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Der Osten Ist Rot – робота Хольгера Чукая, німецького музиканта, відомого як один із засновників гурту Can. Це видання вийшло у 2018 році на лейблі Gronland Records. На платівці десять композицій, розподілених на дві сторони: від «The Photo Song» на початку сторони A до «Traum Mal Wieder» наприкінці сторони B.</p><p>Жанрово реліз поєднує арт-рок і краутрок. Треклист це підтверджує: поряд із заголовною композицією «Der Osten Ist Rot (The East Is Red)» стоять «Bankel Rap», «Collage» та «Esperanto Socialiste». Короткі треки чергуються з довшими, наприклад на «Traum Mal Wieder» понад сім хвилин. Для шанувальників експериментальної німецької музики це цікавий матеріал для уважного прослуховування.</p><p>Платівка вийшла на вінілі, тож звучання тут аналогове, а велика обкладинка стане гарним доповненням до колекції. Перед відправкою ми перевіряємо стан кожного носія.</p><p>Треклист:<br>A1 - The Photo Song<br>A2 - Bankel Rap<br>A3 - Michy<br>A4 - Rhonrad<br>A5 - Collage<br>A6 - Esperanto Socialiste<br>B1 - Der Osten Ist Rot (The East Is Red)<br>B2 - Das Massenmedium<br>B3 - Schaue Vertraensvoll In Die Zukunft<br>B4 - Traum Mal Wieder</p>]]></description_ua>
-    <keywords>Holger Czukay – Der Osten Ist Rot, Holger Czukay Der Osten Ist Rot, Holger Czukay, Der Osten Ist Rot, Der Osten Ist Rot Holger Czukay, Holger Czukay Der Osten Ist Rot на вінілі, Holger Czukay на вінілі, вініл Holger Czukay Der Osten Ist Rot, Holger Czukay Der Osten Ist Rot вініл, платівка Holger Czukay Der Osten Ist Rot, Holger Czukay Der Osten Ist Rot платівка, вінілова платівка Holger Czukay Der Osten Ist Rot, Holger Czukay Der Osten Ist Rot вінілова платівка, вініл, платівка, вінілова платівка, Хольгер Чукай, Хольгер Чукай вініл, Хольгер Чукай платівка, holger czukay, der osten ist rot, gronland records</keywords>
-    <keywords_ua>Holger Czukay – Der Osten Ist Rot, Holger Czukay Der Osten Ist Rot, Holger Czukay, Der Osten Ist Rot, Der Osten Ist Rot Holger Czukay, Holger Czukay Der Osten Ist Rot на вінілі, Holger Czukay на вінілі, вініл Holger Czukay Der Osten Ist Rot, Holger Czukay Der Osten Ist Rot вініл, платівка Holger Czukay Der Osten Ist Rot, Holger Czukay Der Osten Ist Rot платівка, вінілова платівка Holger Czukay Der Osten Ist Rot, Holger Czukay Der Osten Ist Rot вінілова платівка, вініл, платівка, вінілова платівка, Хольгер Чукай, Хольгер Чукай вініл, Хольгер Чукай платівка, holger czukay, der osten ist rot, gronland records</keywords_ua>
-    <param name="Виробник">Holger Czukay</param>
-    <param name="Лейбл">Gronland Records</param>
-    <param name="Рік видання">2018</param>
+    <barcode>711297880113</barcode>
+    <picture>https://balka-book.com/files/2024/10_07/17_45/u_files_store_21_12.jpg</picture>
+    <picture>https://balka-book.com/files/2024/10_07/17_45/u_files_store_21_13.jpg</picture>
+    <picture>https://balka-book.com/files/2024/10_07/17_45/u_files_store_21_14.jpg</picture>
+    <picture>https://balka-book.com/files/2024/10_07/17_45/u_files_store_21_15.jpg</picture>
+    <picture>https://balka-book.com/files/2024/10_07/17_45/u_files_store_21_16.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>The Prodigy – Invaders Must Die, издание 2009 года на лейбле Cooking Vinyl. Одиннадцать треков распределены на четыре стороны (A–D), поэтому альбом звучит так, как и должен: с переворотом пластинки и собственным ритмом прослушивания. От заглавного Invaders Must Die до финального Stand Up – это наступление от первой до последней минуты.</p><p>Это электронная музыка с тяжёлым битом: электро, брейкбит, хардкор и биг-бит. Здесь есть агрессивные синтезаторные линии, резкие ритмы и драйв, под который хочется выкрутить громкость. Omen, Thunder, Take Me To The Hospital, Warrior's Dance, World's On Fire – треки, которые хорошо знают поклонники группы.</p><p>На виниле такой материал воспринимается иначе: басы обретают вес, а ритм ощущается физически. Пластинка станет сильным дополнением к коллекции электронной музыки и ярким акцентом на полке с винилом 2000-х.</p><p>Треклист:<br>A1 - Invaders Must Die<br>A2 - Omen<br>A3 - Thunder<br>B1 - Colours<br>B2 - Take Me To The Hospital<br>B3 - Warrior's Dance<br>C1 - Run With The Wolves<br>C2 - Omen (Reprise)<br>C3 - World's On Fire<br>D1 - Piranha<br>D2 - Stand Up</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>The Prodigy – Invaders Must Die, видання 2009 року на лейблі Cooking Vinyl. Одинадцять треків розкладено на чотири сторони (A–D), тож альбом звучить так, як і мав би: з перевертанням платівки та власним ритмом прослуховування. Від заголовного Invaders Must Die до фінального Stand Up – це наступ від першої до останньої хвилини.</p><p>Це електронна музика з важким бітом: електро, брейкбіт, хардкор і біг-біт. Тут є агресивні синтезаторні лінії, різкі ритми та драйв, під який хочеться накрутити гучність. Omen, Thunder, Take Me To The Hospital, Warrior's Dance, World's On Fire – треки, які добре знають шанувальники гурту.</p><p>На вінілі такий матеріал сприймається інакше: баси мають вагу, а ритм відчувається фізично. Платівка стане сильним доповненням до колекції електронної музики та яскравим акцентом на полиці з вінілом 2000-х.</p><p>Треклист:<br>A1 - Invaders Must Die<br>A2 - Omen<br>A3 - Thunder<br>B1 - Colours<br>B2 - Take Me To The Hospital<br>B3 - Warrior's Dance<br>C1 - Run With The Wolves<br>C2 - Omen (Reprise)<br>C3 - World's On Fire<br>D1 - Piranha<br>D2 - Stand Up</p>]]></description_ua>
+    <keywords>The Prodigy – Invaders Must Die, The Prodigy Invaders Must Die, The Prodigy, Invaders Must Die, Invaders Must Die The Prodigy, The Prodigy Invaders Must Die на вінілі, The Prodigy на вінілі, вініл The Prodigy Invaders Must Die, The Prodigy Invaders Must Die вініл, платівка The Prodigy Invaders Must Die, The Prodigy Invaders Must Die платівка, вінілова платівка The Prodigy Invaders Must Die, The Prodigy Invaders Must Die вінілова платівка, вініл, платівка, вінілова платівка, Продіджі, Продіджі вініл, Продіджі платівка, the prodigy, invaders must die, cooking vinyl</keywords>
+    <keywords_ua>The Prodigy – Invaders Must Die, The Prodigy Invaders Must Die, The Prodigy, Invaders Must Die, Invaders Must Die The Prodigy, The Prodigy Invaders Must Die на вінілі, The Prodigy на вінілі, вініл The Prodigy Invaders Must Die, The Prodigy Invaders Must Die вініл, платівка The Prodigy Invaders Must Die, The Prodigy Invaders Must Die платівка, вінілова платівка The Prodigy Invaders Must Die, The Prodigy Invaders Must Die вінілова платівка, вініл, платівка, вінілова платівка, Продіджі, Продіджі вініл, Продіджі платівка, the prodigy, invaders must die, cooking vinyl</keywords_ua>
+    <param name="Виробник">The Prodigy</param>
+    <param name="Лейбл">Cooking Vinyl</param>
+    <param name="Рік видання">2009</param>
     <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Rock</param>
+    <param name="Жанр">Electronic</param>
     <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">1</param>
+    <param name="К-сть носіїв">2</param>
     <param name="Упаковка">Конверт</param>
     <dimensions>
       <weight unit="kg">0.5</weight>
@@ -159,26 +141,205 @@
       <length unit="cm">33.0</length>
     </dimensions>
   </offer>
-  <offer id="various-we-wish-you-a-metal-xmas-and-a-headbanging-new-year-266682" available="true">
-    <name>Various – We Wish You A Metal Xmas And A Headbanging New Year (CD)</name>
-    <name_ua>Various – We Wish You A Metal Xmas And A Headbanging New Year (CD)</name_ua>
+  <offer id="prodigy-the-fat-of-the-land-634904012113" available="true">
+    <name>Prodigy – The Fat Of The Land (2LP, Vinyl)</name>
+    <name_ua>Prodigy – The Fat Of The Land (2LP, Vinyl)</name_ua>
+    <categoryId>153256936</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>634904012113</barcode>
+    <picture>https://balka-book.com/files/2024/11_04/19_06/u_files_store_21_7.jpg</picture>
+    <picture>https://balka-book.com/files/2024/11_04/19_06/u_files_store_21_8.jpg</picture>
+    <picture>https://balka-book.com/files/2024/11_04/19_07/u_files_store_21_9.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>The Fat Of The Land – альбом Prodigy, выпущенный лейблом XL Recordings. Это издание на виниле 2012 года, где десять треков разложены на четыре стороны (A–D). В треклисте есть такие узнаваемые композиции, как «Smack My Bitch Up», «Breathe», «Firestarter» и «Mindfields». Альбом звучит на большом носителе именно так, как и должна звучать электроника с характером.</p><p>Жанр – электронная музыка со стилем Breakbeat: тяжёлые биты, резкие сэмплы, быстрый темп и энергия, которая подходит и для вечеринки, и для внимательного прослушивания дома. Пластинка станет сильным дополнением к подборке электроники на виниле и хорошим подарком для поклонников бигбита и танцевальной музыки 90-х.</p><p>A1 - Smack My Bitch Up<br>A2 - Breathe<br>B1 - Diesel Power<br>B2 - Funky Shit<br>C1 - Serial Thrilla<br>C2 - Mindfields<br>C3 - Narayan<br>D1 - Firestarter<br>D2 - Climbatize<br>D3 - Fuel My Fire</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>The Fat Of The Land – альбом Prodigy, випущений лейблом XL Recordings. Це видання на вінілі 2012 року, де десять треків розкладені на чотири сторони (A–D). У треклисті є такі впізнавані композиції, як «Smack My Bitch Up», «Breathe», «Firestarter» та «Mindfields». Альбом звучить на великому носії саме так, як і має звучати електроніка з характером.</p><p>Жанр – електронна музика зі стилем Breakbeat: важкі біти, різкі семпли, швидкий темп і енергія, що підходить і для вечірки, і для уважного прослуховування вдома. Платівка стане сильним доповненням до добірки електроніки на вінілі та хорошим подарунком для шанувальників біґбіту й танцювальної музики 90-х.</p><p>A1 - Smack My Bitch Up<br>A2 - Breathe<br>B1 - Diesel Power<br>B2 - Funky Shit<br>C1 - Serial Thrilla<br>C2 - Mindfields<br>C3 - Narayan<br>D1 - Firestarter<br>D2 - Climbatize<br>D3 - Fuel My Fire</p>]]></description_ua>
+    <keywords>Prodigy – The Fat Of The Land, Prodigy The Fat Of The Land, Prodigy, The Fat Of The Land, The Fat Of The Land Prodigy, Prodigy The Fat Of The Land на вінілі, Prodigy на вінілі, вініл Prodigy The Fat Of The Land, Prodigy The Fat Of The Land вініл, платівка Prodigy The Fat Of The Land, Prodigy The Fat Of The Land платівка, вінілова платівка Prodigy The Fat Of The Land, Prodigy The Fat Of The Land вінілова платівка, вініл, платівка, вінілова платівка, Продіджі, Продіджі вініл, Продіджі платівка, prodigy, the fat of the land, xl recordings</keywords>
+    <keywords_ua>Prodigy – The Fat Of The Land, Prodigy The Fat Of The Land, Prodigy, The Fat Of The Land, The Fat Of The Land Prodigy, Prodigy The Fat Of The Land на вінілі, Prodigy на вінілі, вініл Prodigy The Fat Of The Land, Prodigy The Fat Of The Land вініл, платівка Prodigy The Fat Of The Land, Prodigy The Fat Of The Land платівка, вінілова платівка Prodigy The Fat Of The Land, Prodigy The Fat Of The Land вінілова платівка, вініл, платівка, вінілова платівка, Продіджі, Продіджі вініл, Продіджі платівка, prodigy, the fat of the land, xl recordings</keywords_ua>
+    <param name="Виробник">Prodigy</param>
+    <param name="Лейбл">XL Recordings</param>
+    <param name="Рік видання">2012</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Electronic / Breakbeat</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">2</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="the-prodigy-music-for-the-jilted-generation-5012093551418" available="true">
+    <name>The Prodigy – Music For The Jilted Generation (2LP, Vinyl, Reissue, Repress)</name>
+    <name_ua>The Prodigy – Music For The Jilted Generation (2LP, Vinyl, Reissue, Repress)</name_ua>
+    <categoryId>153256936</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>5012093551418</barcode>
+    <picture>https://balka-book.com/files/2022/05_30/14_40/u_files_store_27_11305.jpg</picture>
+    <picture>https://balka-book.com/files/2022/05_30/14_40/u_files_store_27_11306.jpg</picture>
+    <picture>https://balka-book.com/files/2022/05_30/14_40/u_files_store_27_11307.jpg</picture>
+    <picture>https://balka-book.com/files/2022/05_30/14_40/u_files_store_27_11308.jpg</picture>
+    <picture>https://balka-book.com/files/2025/10_21/15_21/u_files_store_1_2496872.png</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Music For The Jilted Generation – альбом The Prodigy, выпущенный на легендарном лейбле XL Recordings. Это издание 2008 года на виниле. Тринадцать треков разложены на четыре стороны (A–D), поэтому электронная энергия звучит именно так, как её задумывали: на большой пластинке, с паузой, чтобы перевернуть её и начать снова.</p><p>Музыка здесь на стыке breakbeat и hardcore. Рваные ритмы, плотные басы и напористые семплы ведут за собой с первой до последней минуты. В треклисте есть Break & Enter, Their Law, Full Throttle, Voodoo People, Poison и No Good (Start The Dance). Есть и длинные, почти до девяти минут, вещи вроде Speedway (Theme From 'Fastlane'), которые разворачиваются неспешно.</p><p>Для тех, кто любит электронику 90-х в полноформатном виниле, это пластинка, которую приятно держать в руках и слушать от начала до конца. Она подойдёт и для диджейского сета, и для вечернего прослушивания дома на громкости, которую не стыдно прибавить.</p><p>Треклист:<br>A1 - Intro<br>A2 - Break & Enter<br>A3 - Their Law<br>A4 - Full Throttle<br>B5 - Voodoo People<br>B6 - Speedway (Theme From 'Fastlane')<br>B7 - The Heat (The Energy)<br>C8 - Poison<br>C9 - No Good (Start The Dance)<br>C10 - One Love (Edit)<br>D11 - 3 Kilos<br>D12 - Skylined<br>D13 - Claustrophobic Sting</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Music For The Jilted Generation – альбом The Prodigy, виданий на легендарному лейблі XL Recordings. Це видання 2008 року на вінілі. Тринадцять треків розкладені на чотири сторони (A–D), тож електронна енергія звучить саме так, як її задумували: на великій платівці, з паузою, щоб перевернути й почати знову.</p><p>Музика тут на стику breakbeat і hardcore. Ламані ритми, щільні баси та напористі семпли ведуть за собою від першої до останньої хвилини. У треклісті є Break & Enter, Their Law, Full Throttle, Voodoo People, Poison і No Good (Start The Dance). Є й довгі, до майже дев'яти хвилин, речі на кшталт Speedway (Theme From 'Fastlane'), які розгортаються повільно й не поспішають.</p><p>Для тих, хто любить електроніку 90-х у повноформатному вінілі, це платівка, яку приємно тримати в руках і слухати від початку до кінця. Вона підійде і до сету діджея, і до вечірнього прослуховування вдома на гучності, яку не соромно підкрутити.</p><p>Треклист:<br>A1 - Intro<br>A2 - Break & Enter<br>A3 - Their Law<br>A4 - Full Throttle<br>B5 - Voodoo People<br>B6 - Speedway (Theme From 'Fastlane')<br>B7 - The Heat (The Energy)<br>C8 - Poison<br>C9 - No Good (Start The Dance)<br>C10 - One Love (Edit)<br>D11 - 3 Kilos<br>D12 - Skylined<br>D13 - Claustrophobic Sting</p>]]></description_ua>
+    <keywords>The Prodigy – Music For The Jilted Generation, The Prodigy Music For The Jilted Generation, The Prodigy, Music For The Jilted Generation, Music For The Jilted Generation The Prodigy, The Prodigy Music For The Jilted Generation на вінілі, The Prodigy на вінілі, вініл The Prodigy Music For The Jilted Generation, The Prodigy Music For The Jilted Generation вініл, платівка The Prodigy Music For The Jilted Generation, The Prodigy Music For The Jilted Generation платівка, вінілова платівка The Prodigy Music For The Jilted Generation, The Prodigy Music For The Jilted Generation вінілова платівка, вініл, платівка, вінілова платівка, Продіджі, Продіджі вініл, Продіджі платівка, the prodigy, music for the jilted generation, xl recordings</keywords>
+    <keywords_ua>The Prodigy – Music For The Jilted Generation, The Prodigy Music For The Jilted Generation, The Prodigy, Music For The Jilted Generation, Music For The Jilted Generation The Prodigy, The Prodigy Music For The Jilted Generation на вінілі, The Prodigy на вінілі, вініл The Prodigy Music For The Jilted Generation, The Prodigy Music For The Jilted Generation вініл, платівка The Prodigy Music For The Jilted Generation, The Prodigy Music For The Jilted Generation платівка, вінілова платівка The Prodigy Music For The Jilted Generation, The Prodigy Music For The Jilted Generation вінілова платівка, вініл, платівка, вінілова платівка, Продіджі, Продіджі вініл, Продіджі платівка, the prodigy, music for the jilted generation, xl recordings</keywords_ua>
+    <param name="Виробник">The Prodigy</param>
+    <param name="Лейбл">XL Recordings</param>
+    <param name="Рік видання">2008</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Electronic / Breakbeat, Hardcore</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">2</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="frank-ocean-endless-269967" available="true">
+    <name>Frank Ocean – Endless (LP, Vinyl, Reissue)</name>
+    <name_ua>Frank Ocean – Endless (LP, Vinyl, Reissue)</name_ua>
+    <categoryId>153279478</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <picture>https://balka-book.com/files/2024/02_26/13_50/u_files_store_43_81.jpg</picture>
+    <picture>https://balka-book.com/files/2026/06_17/12_21/u_files_store_1_3280348.jpg</picture>
+    <picture>https://balka-book.com/files/2026/06_17/12_21/u_files_store_1_3280350.jpg</picture>
+    <picture>https://balka-book.com/files/2026/06_17/12_21/u_files_store_1_3280352.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Endless от Frank Ocean — это 18 треков, которые звучат как единое путешествие: от нежных «At Your Best (You Are Love)» и «Alabama» до экспериментальных «Rushes», «Rushes To» и «Higgs». Альбом хочется слушать целиком, от начала до конца, и формат винила для этого подходит как нельзя лучше. Издание 2023 года вышло без лейбла (Not On Label).</p><p>Музыка здесь балансирует между неосолом, современным R&B и электронным экспериментом. Мягкие вокальные линии, атмосферные аранжировки и неожиданные звуковые решения создают настроение для вечернего прослушивания. Идеально ложится на вертушку, когда хочется тишины, света лампы и внимательного слушания. Пластинка разделена на две стороны: A содержит 11 треков, B — 7.</p><p>Для поклонников Frank Ocean это возможность иметь «Endless» на виниле в домашней подборке. Для тех, кто только открывает современный neo soul, это удобная точка входа в мир артиста.</p><p>Треклист:<br>A1 - At Your Best (You Are Love)<br>A2 - Alabama<br>A3 - Mine<br>A4 - Unit<br>A5 - A Certain Way<br>A6 - Comme Des Garcons<br>A7 - Xenons<br>A8 - Honeybaby<br>A9 - Wither<br>A10 - Hublots<br>A11 - In Here Somewhere<br>B1 - Slide On Me<br>B2 - Sideways<br>B3 - Florida<br>B4 - Deathwish<br>B5 - Rushes<br>B6 - Rushes To<br>B7 - Higgs</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Endless від Frank Ocean — це 18 треків, які звучать як єдина подорож: від ніжних «At Your Best (You Are Love)» та «Alabama» до експериментальних «Rushes», «Rushes To» і «Higgs». Альбом заслуховуєш цілком, від початку до кінця, і формат вінілу для цього підходить якнайкраще. Видання 2023 року вийшло без лейбла (Not On Label).</p><p>Музика тут балансує між неосолом, сучасним R&B та електронним експериментом. М'які вокальні лінії, атмосферні аранжування й несподівані звукові рішення створюють настрій для вечірнього прослуховування. Ідеально лягає на вертушку, коли хочеться тиші, світла лампи й уважного слухання. Платівка розділена на дві сторони: A містить 11 треків, B — 7.</p><p>Для шанувальників Frank Ocean це можливість мати «Endless» на вінілі в домашній добірці. Для тих, хто тільки відкриває сучасний neo soul, це зручна точка входу у світ артиста.</p><p>Треклист:<br>A1 - At Your Best (You Are Love)<br>A2 - Alabama<br>A3 - Mine<br>A4 - Unit<br>A5 - A Certain Way<br>A6 - Comme Des Garcons<br>A7 - Xenons<br>A8 - Honeybaby<br>A9 - Wither<br>A10 - Hublots<br>A11 - In Here Somewhere<br>B1 - Slide On Me<br>B2 - Sideways<br>B3 - Florida<br>B4 - Deathwish<br>B5 - Rushes<br>B6 - Rushes To<br>B7 - Higgs</p>]]></description_ua>
+    <keywords>Frank Ocean – Endless, Frank Ocean Endless, Frank Ocean, Endless, Endless Frank Ocean, Frank Ocean Endless на вінілі, Frank Ocean на вінілі, вініл Frank Ocean Endless, Frank Ocean Endless вініл, платівка Frank Ocean Endless, Frank Ocean Endless платівка, вінілова платівка Frank Ocean Endless, Frank Ocean Endless вінілова платівка, вініл, платівка, вінілова платівка, Френк Оушен, Френк Оушен вініл, Френк Оушен платівка, frank ocean, endless, not on label</keywords>
+    <keywords_ua>Frank Ocean – Endless, Frank Ocean Endless, Frank Ocean, Endless, Endless Frank Ocean, Frank Ocean Endless на вінілі, Frank Ocean на вінілі, вініл Frank Ocean Endless, Frank Ocean Endless вініл, платівка Frank Ocean Endless, Frank Ocean Endless платівка, вінілова платівка Frank Ocean Endless, Frank Ocean Endless вінілова платівка, вініл, платівка, вінілова платівка, Френк Оушен, Френк Оушен вініл, Френк Оушен платівка, frank ocean, endless, not on label</keywords_ua>
+    <param name="Виробник">Frank Ocean</param>
+    <param name="Лейбл">Not On Label</param>
+    <param name="Рік видання">2023</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Hip Hop, Electronic, Neo Soul</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <param name="Особливості видання">Unofficial Release</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="frank-ocean-channel-orange-334210" available="true">
+    <name>Frank Ocean – Channel Orange (LP, Vinyl, Reissue)</name>
+    <name_ua>Frank Ocean – Channel Orange (LP, Vinyl, Reissue)</name_ua>
+    <categoryId>153279478</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <picture>https://balka-book.com/files/2026/02_16/10_42/u_files_store_21_188.jpg</picture>
+    <picture>https://balka-book.com/files/2026/02_16/10_42/u_files_store_21_189.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Channel Orange — дебютный студийный альбом Frank Ocean, певца и автора песен, чьё творчество изменило звучание современного R&B. Это издание вышло в 2012 году на лейбле Not On Label. На двух сторонах пластинки собраны 17 треков, среди которых «Thinking About You», «Sweet Life», «Super Rich Kids», «Pyramids» и «Bad Religion».</p><p>Музыка альбома относится к Funk / Soul и Contemporary R&B. Здесь есть мягкий соул, ритм-н-блюзовые мелодии и истории, которые Frank Ocean рассказывает от первого лица. Сторона A открывается треком «Start», а сторона B завершается треком «End». Альбом звучит как цельное путешествие, и слушать его лучше всего по очереди, сторона за стороной.</p><p>Винил позволяет услышать Channel Orange так, как задумано: с живым тактильным ритуалом, обложкой в руках и паузой, чтобы перевернуть пластинку. Она станет хорошим дополнением к коллекции современного соула и R&B и достойным подарком для поклонников Frank Ocean.</p><p>Треклист:<br>A1 - Start<br>A2 - Thinking About You<br>A3 - Fertilizer<br>A4 - Sierra Leone<br>A5 - Sweet Life<br>A6 - Not Just Money<br>A7 - Super Rich Kids<br>A8 - Pilot Jones<br>A9 - Crack Rock<br>A10 - Lost<br>B1 - Pyramids<br>B2 - White<br>B3 - Monks<br>B4 - Bad Religion<br>B5 - Pink Matter<br>B6 - Forrest Gump<br>B7 - End</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Channel Orange — дебютний студійний альбом Frank Ocean, співака й автора пісень, чия творчість змінила звучання сучасного R&B. Це видання вийшло 2012 року на лейблі Not On Label. На двох сторонах платівки зібрано 17 треків, серед яких «Thinking About You», «Sweet Life», «Super Rich Kids», «Pyramids» і «Bad Religion».</p><p>Музика альбому належить до Funk / Soul та Contemporary R&B. Тут є м'який соул, ритм-н-блюзові мелодії та історії, які Frank Ocean розповідає від першої особи. Сторона A відкривається треком «Start», а сторона B завершується треком «End». Альбом звучить як цілісна подорож, і слухати його найкраще по черзі, сторона за стороною.</p><p>Вініл дає змогу почути Channel Orange так, як задумано: з живим тактильним ритуалом, обкладинкою в руках і паузою для перегортання. Платівка стане добрим доповненням до колекції сучасного соулу та R&B і гідним подарунком для шанувальників Frank Ocean.</p><p>Треклист:<br>A1 - Start<br>A2 - Thinking About You<br>A3 - Fertilizer<br>A4 - Sierra Leone<br>A5 - Sweet Life<br>A6 - Not Just Money<br>A7 - Super Rich Kids<br>A8 - Pilot Jones<br>A9 - Crack Rock<br>A10 - Lost<br>B1 - Pyramids<br>B2 - White<br>B3 - Monks<br>B4 - Bad Religion<br>B5 - Pink Matter<br>B6 - Forrest Gump<br>B7 - End</p>]]></description_ua>
+    <keywords>Frank Ocean – Channel Orange, Frank Ocean Channel Orange, Frank Ocean, Channel Orange, Channel Orange Frank Ocean, Frank Ocean Channel Orange на вінілі, Frank Ocean на вінілі, вініл Frank Ocean Channel Orange, Frank Ocean Channel Orange вініл, платівка Frank Ocean Channel Orange, Frank Ocean Channel Orange платівка, вінілова платівка Frank Ocean Channel Orange, Frank Ocean Channel Orange вінілова платівка, вініл, платівка, вінілова платівка, Френк Оушен, Френк Оушен вініл, Френк Оушен платівка, frank ocean, channel orange, not on label</keywords>
+    <keywords_ua>Frank Ocean – Channel Orange, Frank Ocean Channel Orange, Frank Ocean, Channel Orange, Channel Orange Frank Ocean, Frank Ocean Channel Orange на вінілі, Frank Ocean на вінілі, вініл Frank Ocean Channel Orange, Frank Ocean Channel Orange вініл, платівка Frank Ocean Channel Orange, Frank Ocean Channel Orange платівка, вінілова платівка Frank Ocean Channel Orange, Frank Ocean Channel Orange вінілова платівка, вініл, платівка, вінілова платівка, Френк Оушен, Френк Оушен вініл, Френк Оушен платівка, frank ocean, channel orange, not on label</keywords_ua>
+    <param name="Виробник">Frank Ocean</param>
+    <param name="Лейбл">Not On Label</param>
+    <param name="Рік видання">2012</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">R&amp;B / Soul</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <param name="Особливості видання">Unofficial Release</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="frank-ocean-blonde-343754" available="true">
+    <name>Frank Ocean – Blonde (2LP, Vinyl, Gatefold)</name>
+    <name_ua>Frank Ocean – Blonde (2LP, Vinyl, Gatefold)</name_ua>
+    <categoryId>153279478</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <picture>https://balka-book.com/files/2026/10_02/16_00/u_files_store_20_65.jpg</picture>
+    <picture>https://balka-book.com/files/2026/10_02/16_00/u_files_store_20_66.jpg</picture>
+    <picture>https://balka-book.com/files/2026/10_02/16_00/u_files_store_20_67.jpg</picture>
+    <picture>https://balka-book.com/files/2026/10_02/16_00/u_files_store_20_68.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Blonde от Frank Ocean на виниле: 17 треков на четырёх сторонах (A–D), от «Nikes» и «Ivy» до «White Ferrari» и «Godspeed». Альбом завершает девятиминутная «Futura Free». Это современный R&B с камерной, интимной подачей, где вокал, настроение и детали аранжировок работают как цельная история. Короткие интерлюдии и развёрнутые композиции чередуются, поэтому пластинку приятно слушать от первой до последней стороны.</p><p>Издание 2025 года, лейбл не указан (Not On Label). Большой формат 12 дюймов позволяет увидеть и почувствовать музыку по-другому: с тёплым звучанием винила, ритуалом переворачивания сторон и полноценным прослушиванием альбома от начала до конца. Отличный выбор для поклонников Frank Ocean и современного R&B.</p><p>A1 - Nikes<br>A2 - Ivy<br>A3 - Pink + White<br>A4 - Be Yourself<br>B5 - Solo<br>B6 - Skyline To<br>B7 - Self Control<br>B8 - Good Guy<br>B9 - Nights<br>C10 - Solo (Reprise)<br>C11 - Pretty Sweet<br>C12 - Facebook Story<br>C13 - Close To You<br>C14 - White Ferrari<br>D15 - Seigfried<br>D16 - Godspeed<br>D17 - Futura Free</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Blonde від Frank Ocean на вінілі: 17 треків на чотирьох сторонах (A–D), від «Nikes» і «Ivy» до «White Ferrari» та «Godspeed». Альбом завершує дев'ятихвилинна «Futura Free». Це сучасний R&B з камерною, інтимною подачею, де вокал, настрій і деталі аранжувань працюють як цілісна історія. Короткі інтерлюдії та розгорнуті композиції чергуються, тому платівку приємно слухати від першої до останньої сторони.</p><p>Видання 2025 року, лейбл не вказано (Not On Label). Великий формат 12 дюймів дає змогу побачити й відчути музику по-іншому: з теплим звучанням вінілу, ритуалом перевертання сторін і повноцінним слуханням альбому від початку до кінця. Гарний вибір для шанувальників Frank Ocean та сучасного R&B.</p><p>A1 - Nikes<br>A2 - Ivy<br>A3 - Pink + White<br>A4 - Be Yourself<br>B5 - Solo<br>B6 - Skyline To<br>B7 - Self Control<br>B8 - Good Guy<br>B9 - Nights<br>C10 - Solo (Reprise)<br>C11 - Pretty Sweet<br>C12 - Facebook Story<br>C13 - Close To You<br>C14 - White Ferrari<br>D15 - Seigfried<br>D16 - Godspeed<br>D17 - Futura Free</p>]]></description_ua>
+    <keywords>Frank Ocean – Blonde, Frank Ocean Blonde, Frank Ocean, Blonde, Blonde Frank Ocean, Frank Ocean Blonde на вінілі, Frank Ocean на вінілі, вініл Frank Ocean Blonde, Frank Ocean Blonde вініл, платівка Frank Ocean Blonde, Frank Ocean Blonde платівка, вінілова платівка Frank Ocean Blonde, Frank Ocean Blonde вінілова платівка, вініл, платівка, вінілова платівка, Френк Оушен, Френк Оушен вініл, Френк Оушен платівка, frank ocean, blonde, not on label</keywords>
+    <keywords_ua>Frank Ocean – Blonde, Frank Ocean Blonde, Frank Ocean, Blonde, Blonde Frank Ocean, Frank Ocean Blonde на вінілі, Frank Ocean на вінілі, вініл Frank Ocean Blonde, Frank Ocean Blonde вініл, платівка Frank Ocean Blonde, Frank Ocean Blonde платівка, вінілова платівка Frank Ocean Blonde, Frank Ocean Blonde вінілова платівка, вініл, платівка, вінілова платівка, Френк Оушен, Френк Оушен вініл, Френк Оушен платівка, frank ocean, blonde, not on label</keywords_ua>
+    <param name="Виробник">Frank Ocean</param>
+    <param name="Лейбл">Not On Label</param>
+    <param name="Рік видання">2025</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">R&amp;B / Hip Hop</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">2</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="marilyn-manson-smells-like-children-643346020815" available="true">
+    <name>Marilyn Manson – Smells Like Children (LP, Vinyl)</name>
+    <name_ua>Marilyn Manson – Smells Like Children (LP, Vinyl)</name_ua>
     <categoryId>153227710</categoryId>
     <price>199</price>
     <currencyId>UAH</currencyId>
-    <picture>https://balka-book.com/files/2024/01_17/13_09/u_files_store_7_2567.jpg</picture>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/we-wish-you-a-metal-xmas_back.jpg</picture>
-    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>We Wish You A Metal Xmas And A Headbanging New Year — тематический сборник разных исполнителей, выпущенный лейблом Sony Music в 2009 году. Этот диск для тех, кто любит встречать зимние праздники под громкие гитары, а не под традиционные мелодии из радио.</p><p>По жанру сборник сочетает хард-рок и праздничную тематику, поэтому рождественское настроение в нём звучит в тяжёлом, драйвовом формате. Это хороший вариант для рок-вечеринки, подарка другу-металлисту или сезонного пополнения коллекции.</p><p>Диск выпущен на CD, поэтому его удобно слушать на любом проигрывателе, в магнитоле или на домашней стереосистеме. Состояние конкретного экземпляра смотрите на фото в карточке товара. Добавьте этот релиз на полку с сезонной музыкой от Echo UA.</p><p>Треклист:<br>Треклист не указан.</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>We Wish You A Metal Xmas And A Headbanging New Year — тематична збірка різних виконавців, яку у 2009 році випустив лейбл Sony Music. Це диск для тих, хто любить зустрічати зимові свята під гучні гітари, а не під традиційні мелодії з радіо.</p><p>Жанрово збірка поєднує хард-рок і святкову тематику, тож у ній різдвяний настрій звучить у важкому, драйвовому форматі. Це гарний варіант для рок-вечірки, подарунка другу-металісту або сезонного поповнення колекції.</p><p>Диск випущений на CD, тому його зручно слухати на будь-якому програвачі, у магнітолі чи на домашній стереосистемі. Стан конкретного примірника дивіться на фото в картці товару. Додайте цей реліз до полиці з сезонною музикою від Echo UA.</p><p>Треклист:<br>Треклист не вказано.</p>]]></description_ua>
-    <keywords>Various – We Wish You A Metal Xmas And A Headbanging New Year, Various We Wish You A Metal Xmas And A Headbanging New Year, Various, We Wish You A Metal Xmas And A Headbanging New Year, We Wish You A Metal Xmas And A Headbanging New Year Various, Various We Wish You A Metal Xmas And A Headbanging New Year на cd, Various на cd, cd Various We Wish You A Metal Xmas And A Headbanging New Year, Various We Wish You A Metal Xmas And A Headbanging New Year cd, диск Various We Wish You A Metal Xmas And A Headbanging New Year, Various We Wish You A Metal Xmas And A Headbanging New Year диск, компакт-диск Various We Wish You A Metal Xmas And A Headbanging New Year, Various We Wish You A Metal Xmas And A Headbanging New Year компакт-диск, cd, диск, компакт-диск, Various cd, Various диск, various, we wish you a metal xmas and a headbanging new year, sony music</keywords>
-    <keywords_ua>Various – We Wish You A Metal Xmas And A Headbanging New Year, Various We Wish You A Metal Xmas And A Headbanging New Year, Various, We Wish You A Metal Xmas And A Headbanging New Year, We Wish You A Metal Xmas And A Headbanging New Year Various, Various We Wish You A Metal Xmas And A Headbanging New Year на cd, Various на cd, cd Various We Wish You A Metal Xmas And A Headbanging New Year, Various We Wish You A Metal Xmas And A Headbanging New Year cd, диск Various We Wish You A Metal Xmas And A Headbanging New Year, Various We Wish You A Metal Xmas And A Headbanging New Year диск, компакт-диск Various We Wish You A Metal Xmas And A Headbanging New Year, Various We Wish You A Metal Xmas And A Headbanging New Year компакт-диск, cd, диск, компакт-диск, Various cd, Various диск, various, we wish you a metal xmas and a headbanging new year, sony music</keywords_ua>
-    <param name="Виробник">Various</param>
-    <param name="Лейбл">Sony Music</param>
-    <param name="Рік видання">2009</param>
-    <param name="Носій інформації">CD</param>
+    <barcode>643346020815</barcode>
+    <picture>https://balka-book.com/files/2026/06_17/12_34/u_files_store_1_3280359.jpg</picture>
+    <picture>https://balka-book.com/files/2026/06_17/12_37/u_files_store_1_3280362.jpg</picture>
+    <picture>https://balka-book.com/files/2024/09_26/14_50/u_files_store_50_10.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Smells Like Children от Marilyn Manson вышла на лейбле Nothing Records, а это издание на виниле датировано 2024 годом. На двух сторонах собрано 16 треков. Среди них кавер на «Sweet Dreams (Are Made Of This)», «I Put A Spell On You», несколько ремикс-версий и завершающий «Untitled». Для тех, кто любит альбомы с резким характером и театральной подачей, это отличное дополнение к полке.</p><p>Звучание здесь индустриальное, с альтернативным роком и электронными нотками. Это мрачная, дерзкая и намеренно эпатажная музыка, которая лучше всего раскрывается именно на виниле: с громкостью, с внимательным прослушиванием от первого до последнего трека и с большой обложкой в руках. Обратите внимание, что часть названий треков содержит откровенную лексику, поэтому релиз рассчитан на взрослую аудиторию.</p><p>A1 - The Hands Of Small Children<br>A2 - Diary Of A Dope Fiend<br>A3 - S****y Chicken Gang Bang<br>A4 - Kiddie Grinder<br>A5 - Sympathy For The Parents<br>A6 - Sweet Dreams (Are Made Of This)<br>A7 - Everlasting C***sucker (Remix)<br>A8 - F*** Frankie<br>B1 - I Put A Spell On You<br>B2 - May Cause Discloration Of The Urine Or Feces<br>B3 - Scabs, Guns, And Peanut Butter<br>B4 - Dance Of The Dope Hats (Remix)<br>B5 - White Trash (Remixed By Tony F. Wiggins)<br>B6 - Dancing With The One-Legged...<br>B7 - Rock 'n' Roll N*****<br>B8 - Untitled</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Smells Like Children від Marilyn Manson вийшла на лейблі Nothing Records, а це видання на вінілі датоване 2024 роком. На двох сторонах зібрано 16 треків. Серед них кавер на «Sweet Dreams (Are Made Of This)», «I Put A Spell On You», кілька ремікс-версій і завершальний «Untitled». Для тих, хто любить альбоми з різким характером і театральною подачею, це чудове доповнення до полиці.</p><p>Звучання тут індустріальне, з альтернативним роком і електронними нальотами. Це похмура, зухвала й навмисно епатажна музика, яка найкраще працює саме на вінілі: з гучністю, з уважним прослуховуванням від першої до останньої доріжки та з великим форматом обкладинки в руках. Зверніть увагу, що частина назв треків містить відверту лексику, тож реліз розрахований на дорослу аудиторію.</p><p>A1 - The Hands Of Small Children<br>A2 - Diary Of A Dope Fiend<br>A3 - S****y Chicken Gang Bang<br>A4 - Kiddie Grinder<br>A5 - Sympathy For The Parents<br>A6 - Sweet Dreams (Are Made Of This)<br>A7 - Everlasting C***sucker (Remix)<br>A8 - F*** Frankie<br>B1 - I Put A Spell On You<br>B2 - May Cause Discloration Of The Urine Or Feces<br>B3 - Scabs, Guns, And Peanut Butter<br>B4 - Dance Of The Dope Hats (Remix)<br>B5 - White Trash (Remixed By Tony F. Wiggins)<br>B6 - Dancing With The One-Legged...<br>B7 - Rock 'n' Roll N*****<br>B8 - Untitled</p>]]></description_ua>
+    <keywords>Marilyn Manson – Smells Like Children, Marilyn Manson Smells Like Children, Marilyn Manson, Smells Like Children, Smells Like Children Marilyn Manson, Marilyn Manson Smells Like Children на вінілі, Marilyn Manson на вінілі, вініл Marilyn Manson Smells Like Children, Marilyn Manson Smells Like Children вініл, платівка Marilyn Manson Smells Like Children, Marilyn Manson Smells Like Children платівка, вінілова платівка Marilyn Manson Smells Like Children, Marilyn Manson Smells Like Children вінілова платівка, вініл, платівка, вінілова платівка, Мерилін Менсон, Мерилін Менсон вініл, Мерилін Менсон платівка, marilyn manson, smells like children, nothing records</keywords>
+    <keywords_ua>Marilyn Manson – Smells Like Children, Marilyn Manson Smells Like Children, Marilyn Manson, Smells Like Children, Smells Like Children Marilyn Manson, Marilyn Manson Smells Like Children на вінілі, Marilyn Manson на вінілі, вініл Marilyn Manson Smells Like Children, Marilyn Manson Smells Like Children вініл, платівка Marilyn Manson Smells Like Children, Marilyn Manson Smells Like Children платівка, вінілова платівка Marilyn Manson Smells Like Children, Marilyn Manson Smells Like Children вінілова платівка, вініл, платівка, вінілова платівка, Мерилін Менсон, Мерилін Менсон вініл, Мерилін Менсон платівка, marilyn manson, smells like children, nothing records</keywords_ua>
+    <param name="Виробник">Marilyn Manson</param>
+    <param name="Лейбл">Nothing Records</param>
+    <param name="Рік видання">2024</param>
+    <param name="Носій інформації">Вінілова платівка</param>
     <param name="Жанр">Rock</param>
     <param name="Стан">Новий</param>
     <param name="К-сть носіїв">1</param>
-    <param name="Упаковка">Jewel Case</param>
+    <param name="Упаковка">Конверт</param>
+    <param name="Особливості видання">Unofficial Release</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="tony-bennett-snowfall-the-tony-bennett-christmas-album-194398858111" available="true">
+    <name>Tony Bennett – Snowfall (The Tony Bennett Christmas Album) (LP, Vinyl, Reissue, Remastered)</name>
+    <name_ua>Tony Bennett – Snowfall (The Tony Bennett Christmas Album) (LP, Vinyl, Reissue, Remastered)</name_ua>
+    <categoryId>153389497</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>194398858111</barcode>
+    <picture>https://balka-book.com/files/2023/08_13/11_04/u_files_store_7_4.jpg</picture>
+    <picture>https://balka-book.com/files/2026/02_04/21_49/u_files_store_1_2733133.png</picture>
+    <picture>https://balka-book.com/files/2023/08_13/11_04/u_files_store_7_5.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Snowfall (The Tony Bennett Christmas Album) – рождественская программа от Tony Bennett, исполнителя, чей бархатный вокал давно стал знаком качественной классики. Издание 2021 года вышло на Columbia Records. Пластинка собирает на двух сторонах десять позиций: от заглавной Snowfall и The Christmas Song до White Christmas, Winter Wonderland и Have Yourself A Merry Little Christmas. Отдельно стоит отметить медли из известных колядок и рождественских песен на стороне A.</p><p>В стиле пластинки сочетаются джаз и поп-вокал, а праздничное настроение передано без лишнего пафоса. Это хорошая музыка для вечера с гирляндами, тёплым напитком и неспешным прослушиванием. Винил подчёркивает тепло голоса и камерную атмосферу записи, так что пластинка станет удачным дополнением к зимней подборке дома. Её также приятно подарить тому, кто ценит классическое рождественское звучание на аналоговом носителе.</p><p>Треклист:<br>A1 - Snowfall<br>A2 - My Favorite Things<br>A3 - The Christmas Song<br>A4 - Santa Claus Is Coming To Town<br>A5 - Medley : We Wish You A Merry Christmas / Silent Night / O Come All You Faithful / Jingle Bells / Where Is Love ?<br>B1 - Christmasland<br>B2 - I Love The Winter Weather / I've Got My Love To Keep Me Warm<br>B3 - White Christmas<br>B4 - Winter Wonderland<br>B5 - Have Yourself A Merry Little Christmas</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Snowfall (The Tony Bennett Christmas Album) – різдвяна програма від Tony Bennett, виконавця, чий оксамитовий вокал давно став знаком якісної класики. Видання 2021 року побачило світ на Columbia Records. Платівка збирає на двох сторонах десять позицій: від заголовної Snowfall та The Christmas Song до White Christmas, Winter Wonderland і Have Yourself A Merry Little Christmas. Окремо варто відзначити медлей з відомих колядок і різдвяних пісень на стороні A.</p><p>У стилі платівки поєднуються джаз і поп-вокал, а святковий настрій передано без зайвого пафосу. Це добра музика для вечора з гірляндами, теплим напоєм і неквапливим прослуховуванням. Вініл підкреслює тепло голосу та камерну атмосферу запису, тож платівка стане вдалим доповненням до зимової добірки вдома. Її також приємно подарувати тому, хто цінує класичне різдвяне звучання на аналоговому носії.</p><p>Треклист:<br>A1 - Snowfall<br>A2 - My Favorite Things<br>A3 - The Christmas Song<br>A4 - Santa Claus Is Coming To Town<br>A5 - Medley : We Wish You A Merry Christmas / Silent Night / O Come All You Faithful / Jingle Bells / Where Is Love ?<br>B1 - Christmasland<br>B2 - I Love The Winter Weather / I've Got My Love To Keep Me Warm<br>B3 - White Christmas<br>B4 - Winter Wonderland<br>B5 - Have Yourself A Merry Little Christmas</p>]]></description_ua>
+    <keywords>Tony Bennett – Snowfall (The Tony Bennett Christmas Album), Tony Bennett Snowfall (The Tony Bennett Christmas Album), Tony Bennett, Snowfall (The Tony Bennett Christmas Album), Snowfall (The Tony Bennett Christmas Album) Tony Bennett, Tony Bennett Snowfall (The Tony Bennett Christmas Album) на вінілі, Tony Bennett на вінілі, вініл Tony Bennett Snowfall (The Tony Bennett Christmas Album), Tony Bennett Snowfall (The Tony Bennett Christmas Album) вініл, платівка Tony Bennett Snowfall (The Tony Bennett Christmas Album), Tony Bennett Snowfall (The Tony Bennett Christmas Album) платівка, вінілова платівка Tony Bennett Snowfall (The Tony Bennett Christmas Album), Tony Bennett Snowfall (The Tony Bennett Christmas Album) вінілова платівка, вініл, платівка, вінілова платівка, Тоні Беннетт, Тоні Беннетт вініл, Тоні Беннетт платівка, tony bennett, snowfall (the tony bennett christmas album), columbia records</keywords>
+    <keywords_ua>Tony Bennett – Snowfall (The Tony Bennett Christmas Album), Tony Bennett Snowfall (The Tony Bennett Christmas Album), Tony Bennett, Snowfall (The Tony Bennett Christmas Album), Snowfall (The Tony Bennett Christmas Album) Tony Bennett, Tony Bennett Snowfall (The Tony Bennett Christmas Album) на вінілі, Tony Bennett на вінілі, вініл Tony Bennett Snowfall (The Tony Bennett Christmas Album), Tony Bennett Snowfall (The Tony Bennett Christmas Album) вініл, платівка Tony Bennett Snowfall (The Tony Bennett Christmas Album), Tony Bennett Snowfall (The Tony Bennett Christmas Album) платівка, вінілова платівка Tony Bennett Snowfall (The Tony Bennett Christmas Album), Tony Bennett Snowfall (The Tony Bennett Christmas Album) вінілова платівка, вініл, платівка, вінілова платівка, Тоні Беннетт, Тоні Беннетт вініл, Тоні Беннетт платівка, tony bennett, snowfall (the tony bennett christmas album), columbia records</keywords_ua>
+    <param name="Виробник">Tony Bennett</param>
+    <param name="Лейбл">Columbia Records</param>
+    <param name="Рік видання">2021</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Jazz, Pop</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
     <dimensions>
       <weight unit="kg">0.5</weight>
       <width unit="cm">33.0</width>
