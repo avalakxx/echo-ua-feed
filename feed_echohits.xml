@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-11 20:26">
+<yml_catalog date="2026-12-20 19:26">
 <shop>
 <name>Echo Hits</name>
 <company>Echo Hits</company>
@@ -20,26 +20,31 @@
   <category id="157932651">СD-Диски</category>
 </categories>
 <offers>
-  <offer id="naxos-8550188-merry-christmas-vinok" available="true">
-    <name>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Вінок») (CD)</name>
-    <name_ua>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Вінок») (CD)</name_ua>
+  <offer id="maneskin-teatro-d-ira-vol-i-194398728926" available="true">
+    <name>Maneskin – Teatro D'Ira - Vol.I (CD)</name>
+    <name_ua>Maneskin – Teatro D'Ira - Vol.I (CD)</name_ua>
     <categoryId>157932651</categoryId>
     <price>199</price>
     <currencyId>UAH</currencyId>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/naxos-merry-christmas-vinok_front.jpg</picture>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/naxos-merry-christmas_back.jpg</picture>
-    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Рождественский сборник от лейбла Naxos: The Slovak Philharmonic Orchestra под управлением Alfred Walter. В записи также участвуют органист Wolfgang Ruebsam и German Boys' Choir. На диске собраны 28 рождественских и новогодних произведений, от «The First Noel», «Silent Night», «Jingle Bells» и «Joy To The World» до «Adeste Fideles» и немецких хоралов, таких как «In Dulci Jubilo» или «Vom Himmel Hoch». Это классическая музыка в праздничном формате с оркестровым звучанием, органом и хором мальчиков. Диск выходил с разными обложками. Содержимое и задняя обложка одинаковы, а у этой позиции на передней обложке изображён «Венок».</p><p>Издание Naxos, каталожный номер 8550188, обозначено как Repress. Запись сделана по технологии DDD. Диск отпечатан на CD Plant AB, Copyright HNH International Ltd. Такой CD подойдёт для рождественского плейлиста, праздничного вечера дома и для вашей коллекции классических записей.</p><p>Треклист:<br>1 - The First Noel<br>2 - Stille Nacht, Heilige Nacht (Silent Night, Holy Night)<br>3 - Good King Wenceslas<br>4 - What Child Is This<br>5 - Jesu, Joy Of Man's Desiring<br>6 - We Three Kings Of Orient Are<br>7 - O Tannenbaum<br>8 - Jingle Bells<br>9 - Jauchzet, Ihr Himmel (Rejoice, Ye Heavens)<br>10 - Away In A Manger<br>11 - It Came Upon A Midnight Clear<br>12 - Jolly Old Saint Nicholas<br>13 - Der Tag, Der Ist So Freundenreich (A Joyful Day)<br>14 - While Shepherds Watched<br>15 - God Rest Ye, Merry Gentlemen<br>16 - In Dulci Jubilo<br>17 - Up On The House Top<br>18 - O Little Town Of Bethlehem<br>19 - Es Is Ein Ros' Entsprungen (The World's Fair Rose)<br>20 - Silent Night<br>21 - Deck The Halls<br>22 - Lobt Gott, Ihr Christen Allzugleich (Praise God, Ye Christian Men)<br>23 - We Wish You A Merry Christmas<br>24 - Hark! The Herald Angels Sing<br>25 - Vom Himmel Hoch (From Heaven On High)<br>26 - Adeste Fideles<br>27 - Angels We Heard On High<br>28 - Joy To The World</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Різдвяний збірник від лейблу Naxos: The Slovak Philharmonic Orchestra під керуванням Alfred Walter. У записі також беруть участь органіст Wolfgang Ruebsam і German Boys' Choir. На диску зібрано 28 різдвяних і новорічних творів, від «The First Noel», «Silent Night», «Jingle Bells» та «Joy To The World» до «Adeste Fideles» і німецьких хоралів, як-от «In Dulci Jubilo» чи «Vom Himmel Hoch». Це класична музика в святковому форматі з оркестровим звучанням, органом і хором хлопчиків. Диск виходив з різними обкладинками. Вміст і задня обкладинка однакові, а ця позиція має на передній обкладинці «Вінок».</p><p>Видання Naxos, каталожний номер 8550188, позначене як Repress. Запис зроблено за технологією DDD. Диск віддруковано на CD Plant AB, Copyright HNH International Ltd. Такий CD підійде для різдвяного плейлиста, святкового вечора вдома і для вашої колекції класичних записів.</p><p>Треклист:<br>1 - The First Noel<br>2 - Stille Nacht, Heilige Nacht (Silent Night, Holy Night)<br>3 - Good King Wenceslas<br>4 - What Child Is This<br>5 - Jesu, Joy Of Man's Desiring<br>6 - We Three Kings Of Orient Are<br>7 - O Tannenbaum<br>8 - Jingle Bells<br>9 - Jauchzet, Ihr Himmel (Rejoice, Ye Heavens)<br>10 - Away In A Manger<br>11 - It Came Upon A Midnight Clear<br>12 - Jolly Old Saint Nicholas<br>13 - Der Tag, Der Ist So Freundenreich (A Joyful Day)<br>14 - While Shepherds Watched<br>15 - God Rest Ye, Merry Gentlemen<br>16 - In Dulci Jubilo<br>17 - Up On The House Top<br>18 - O Little Town Of Bethlehem<br>19 - Es Is Ein Ros' Entsprungen (The World's Fair Rose)<br>20 - Silent Night<br>21 - Deck The Halls<br>22 - Lobt Gott, Ihr Christen Allzugleich (Praise God, Ye Christian Men)<br>23 - We Wish You A Merry Christmas<br>24 - Hark! The Herald Angels Sing<br>25 - Vom Himmel Hoch (From Heaven On High)<br>26 - Adeste Fideles<br>27 - Angels We Heard On High<br>28 - Joy To The World</p>]]></description_ua>
-    <keywords>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Вінок»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Вінок»), The Slovak Philharmonic Orchestra, Alfred Walter, Merry Christmas (обкладинка «Вінок»), Merry Christmas (обкладинка «Вінок») The Slovak Philharmonic Orchestra, Alfred Walter, The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Вінок») на cd, The Slovak Philharmonic Orchestra, Alfred Walter на cd, cd The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Вінок»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Вінок») cd, диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Вінок»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Вінок») диск, компакт-диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Вінок»)</keywords>
-    <keywords_ua>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Вінок»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Вінок»), The Slovak Philharmonic Orchestra, Alfred Walter, Merry Christmas (обкладинка «Вінок»), Merry Christmas (обкладинка «Вінок») The Slovak Philharmonic Orchestra, Alfred Walter, The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Вінок») на cd, The Slovak Philharmonic Orchestra, Alfred Walter на cd, cd The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Вінок»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Вінок») cd, диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Вінок»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Вінок») диск, компакт-диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Вінок»)</keywords_ua>
-    <param name="Виробник">The Slovak Philharmonic Orchestra, Alfred Walter</param>
-    <param name="Лейбл">Naxos</param>
+    <barcode>194398728926</barcode>
+    <picture>https://balka-book.com/files/2024/01_22/11_28/u_files_store_21_43.jpg</picture>
+    <picture>https://balka-book.com/files/2024/01_22/11_28/u_files_store_21_44.jpg</picture>
+    <picture>https://balka-book.com/files/2024/01_22/11_28/u_files_store_21_45.jpg</picture>
+    <picture>https://balka-book.com/files/2024/01_22/11_28/u_files_store_21_46.jpg</picture>
+    <picture>https://balka-book.com/files/2024/01_22/11_28/u_files_store_21_47.jpg</picture>
+    <picture>https://balka-book.com/files/2024/01_22/11_28/u_files_store_21_48.jpg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Teatro D'Ira - Vol.I - релиз итальянской рок-группы Maneskin, выпущенный в 2021 году на лейбле Sony Music. Это тот самый период, когда группа громко вышла на международную сцену, а её энергичный, дерзкий звук услышали далеко за пределами Италии.</p><p>Maneskin играют рок с драйвом: живые гитары, плотная ритм-секция, выразительный вокал и сценическая харизма в духе классического и хард-рока с глэм-оттенком. Это музыка для громкого прослушивания, когда хочется почувствовать энергию живого концерта прямо дома.</p><p>Фирменный CD от Sony Music - это удобный формат с чистым цифровым звуком, печатным оформлением и возможностью поставить диск в проигрыватель одним движением. Отличный вариант и для коллекции физических носителей, и для ежедневного прослушивания.</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Teatro D'Ira - Vol.I - реліз італійського рок-гурту Maneskin, випущений у 2021 році на лейблі Sony Music. Це той самий період, коли гурт гучно вийшов на міжнародну сцену, а його енергійний, зухвалий звук почули далеко за межами Італії.</p><p>Maneskin грають рок із драйвом: живі гітари, щільна ритм-секція, виразний вокал і сценічна харизма в дусі класичного та хард-року з глем-відтінком. Це музика для гучного прослуховування, коли хочеться відчути енергію живого концерту просто вдома.</p><p>Фірмовий CD від Sony Music - це зручний формат із чистим цифровим звуком, друкованим оформленням і можливістю поставити диск у програвач одним рухом. Чудовий варіант і для колекції фізичних носіїв, і для щоденного прослуховування.</p>]]></description_ua>
+    <keywords>Maneskin – Teatro D'Ira - Vol.I, Maneskin Teatro D'Ira - Vol.I, Maneskin, Teatro D'Ira - Vol.I, Teatro D'Ira - Vol.I Maneskin, Maneskin Teatro D'Ira - Vol.I на cd, Maneskin на cd, cd Maneskin Teatro D'Ira - Vol.I, Maneskin Teatro D'Ira - Vol.I cd, диск Maneskin Teatro D'Ira - Vol.I, Maneskin Teatro D'Ira - Vol.I диск, компакт-диск Maneskin Teatro D'Ira - Vol.I, Maneskin Teatro D'Ira - Vol.I компакт-диск, cd, диск, компакт-диск, Манескін, Манескін cd, Манескін диск, maneskin, teatro d'ira - vol.i, sony music</keywords>
+    <keywords_ua>Maneskin – Teatro D'Ira - Vol.I, Maneskin Teatro D'Ira - Vol.I, Maneskin, Teatro D'Ira - Vol.I, Teatro D'Ira - Vol.I Maneskin, Maneskin Teatro D'Ira - Vol.I на cd, Maneskin на cd, cd Maneskin Teatro D'Ira - Vol.I, Maneskin Teatro D'Ira - Vol.I cd, диск Maneskin Teatro D'Ira - Vol.I, Maneskin Teatro D'Ira - Vol.I диск, компакт-диск Maneskin Teatro D'Ira - Vol.I, Maneskin Teatro D'Ira - Vol.I компакт-диск, cd, диск, компакт-диск, Манескін, Манескін cd, Манескін диск, maneskin, teatro d'ira - vol.i, sony music</keywords_ua>
+    <param name="Виробник">Maneskin</param>
+    <param name="Лейбл">Sony Music</param>
+    <param name="Рік видання">2021</param>
     <param name="Носій інформації">CD</param>
-    <param name="Жанр">Classical</param>
+    <param name="Жанр">Rock</param>
     <param name="Стан">Новий</param>
     <param name="К-сть носіїв">1</param>
     <param name="Упаковка">Jewel Case</param>
-    <param name="Особливості видання">Перевидання (Repress); варіант обкладинки «Вінок»; запис DDD</param>
     <dimensions>
       <weight unit="kg">0.5</weight>
       <width unit="cm">33.0</width>
@@ -47,26 +52,28 @@
       <length unit="cm">33.0</length>
     </dimensions>
   </offer>
-  <offer id="naxos-8550188-merry-christmas-kulky" available="true">
-    <name>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Ялинкові кулі») (CD)</name>
-    <name_ua>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Ялинкові кулі») (CD)</name_ua>
+  <offer id="cigarettes-after-sex-cigarettes-after-sex-720841214625" available="true">
+    <name>Cigarettes After Sex – Cigarettes After Sex (CD)</name>
+    <name_ua>Cigarettes After Sex – Cigarettes After Sex (CD)</name_ua>
     <categoryId>157932651</categoryId>
     <price>199</price>
     <currencyId>UAH</currencyId>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/naxos-merry-christmas-kulky_front.jpg</picture>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/naxos-merry-christmas_back.jpg</picture>
-    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Merry Christmas — праздничный альбом лейбла Naxos (кат. № 8550188) в исполнении The Slovak Philharmonic Orchestra под управлением дирижёра Alfred Walter. В органных партиях звучит Wolfgang Ruebsam, а в записи участвует German Boys' Choir. Это переиздание (Repress), и в нашей позиции диск имеет обложку «Ёлочные шары». Релиз выходил с несколькими вариантами передней обложки, но содержимое и задняя сторона у них одинаковы.</p><p>В программе 28 рождественских и новогодних произведений: от англоязычных carols («The First Noel», «Hark! The Herald Angels Sing», «Joy To The World») до немецких хоралов и песен («Stille Nacht, Heilige Nacht», «O Tannenbaum», «In Dulci Jubilo»). Рядом звучат и «Jingle Bells» с «Deck The Halls», и «Jesu, Joy Of Man's Desiring». Жанр — классическая музыка с религиозным и праздничным настроением: оркестр, орган и хор создают атмосферу рождественского вечера.</p><p>Диск имеет маркировку звука DDD. Отпечатан на CD Plant AB, Copyright HNH International Ltd. Это удобный вариант, чтобы включить перед праздниками дома, взять в дорогу или подарить тому, кто любит классические рождественские подборки на физическом носителе.</p><p>Треклист:<br>1 - The First Noel<br>2 - Stille Nacht, Heilige Nacht (Silent Night, Holy Night)<br>3 - Good King Wenceslas<br>4 - What Child Is This<br>5 - Jesu, Joy Of Man's Desiring<br>6 - We Three Kings Of Orient Are<br>7 - O Tannenbaum<br>8 - Jingle Bells<br>9 - Jauchzet, Ihr Himmel (Rejoice, Ye Heavens)<br>10 - Away In A Manger<br>11 - It Came Upon A Midnight Clear<br>12 - Jolly Old Saint Nicholas<br>13 - Der Tag, Der Ist So Freundenreich (A Joyful Day)<br>14 - While Shepherds Watched<br>15 - God Rest Ye, Merry Gentlemen<br>16 - In Dulci Jubilo<br>17 - Up On The House Top<br>18 - O Little Town Of Bethlehem<br>19 - Es Is Ein Ros' Entsprungen (The World's Fair Rose)<br>20 - Silent Night<br>21 - Deck The Halls<br>22 - Lobt Gott, Ihr Christen Allzugleich (Praise God, Ye Christian Men)<br>23 - We Wish You A Merry Christmas<br>24 - Hark! The Herald Angels Sing<br>25 - Vom Himmel Hoch (From Heaven On High)<br>26 - Adeste Fideles<br>27 - Angels We Heard On High<br>28 - Joy To The World</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Merry Christmas — святковий альбом від лейбла Naxos (кат. № 8550188) у виконанні The Slovak Philharmonic Orchestra під керуванням диригента Alfred Walter. В органних партіях чути Wolfgang Ruebsam, а в записі бере участь German Boys' Choir. Це перевидання (Repress), і в нашій позиції диск має обкладинку «Ялинкові кулі». Реліз виходив з кількома варіантами передньої обкладинки, але вміст і задня сторона в них однакові.</p><p>У програмі 28 різдвяних і новорічних творів: від англомовних carols («The First Noel», «Hark! The Herald Angels Sing», «Joy To The World») до німецьких хоралів і пісень («Stille Nacht, Heilige Nacht», «O Tannenbaum», «In Dulci Jubilo»). Тут поруч звучать і «Jingle Bells» та «Deck The Halls», і «Jesu, Joy Of Man's Desiring». Жанр — класична музика з релігійним і святковим настроєм: оркестр, орган і хор створюють атмосферу різдвяного вечора.</p><p>Диск має маркування звуку DDD. Віддруковано на CD Plant AB, Copyright HNH International Ltd. Це зручний варіант, щоб увімкнути перед святами вдома, взяти в дорогу або подарувати тому, хто любить класичні різдвяні добірки на фізичному носії.</p><p>Треклист:<br>1 - The First Noel<br>2 - Stille Nacht, Heilige Nacht (Silent Night, Holy Night)<br>3 - Good King Wenceslas<br>4 - What Child Is This<br>5 - Jesu, Joy Of Man's Desiring<br>6 - We Three Kings Of Orient Are<br>7 - O Tannenbaum<br>8 - Jingle Bells<br>9 - Jauchzet, Ihr Himmel (Rejoice, Ye Heavens)<br>10 - Away In A Manger<br>11 - It Came Upon A Midnight Clear<br>12 - Jolly Old Saint Nicholas<br>13 - Der Tag, Der Ist So Freundenreich (A Joyful Day)<br>14 - While Shepherds Watched<br>15 - God Rest Ye, Merry Gentlemen<br>16 - In Dulci Jubilo<br>17 - Up On The House Top<br>18 - O Little Town Of Bethlehem<br>19 - Es Is Ein Ros' Entsprungen (The World's Fair Rose)<br>20 - Silent Night<br>21 - Deck The Halls<br>22 - Lobt Gott, Ihr Christen Allzugleich (Praise God, Ye Christian Men)<br>23 - We Wish You A Merry Christmas<br>24 - Hark! The Herald Angels Sing<br>25 - Vom Himmel Hoch (From Heaven On High)<br>26 - Adeste Fideles<br>27 - Angels We Heard On High<br>28 - Joy To The World</p>]]></description_ua>
-    <keywords>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Ялинкові кулі»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинкові кулі»), The Slovak Philharmonic Orchestra, Alfred Walter, Merry Christmas (обкладинка «Ялинкові кулі»), Merry Christmas (обкладинка «Ялинкові кулі») The Slovak Philharmonic Orchestra, Alfred Walter, The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинкові кулі») на cd, The Slovak Philharmonic Orchestra, Alfred Walter на cd, cd The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинкові кулі»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинкові кулі») cd, диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинкові кулі»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинкові кулі») диск</keywords>
-    <keywords_ua>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Ялинкові кулі»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинкові кулі»), The Slovak Philharmonic Orchestra, Alfred Walter, Merry Christmas (обкладинка «Ялинкові кулі»), Merry Christmas (обкладинка «Ялинкові кулі») The Slovak Philharmonic Orchestra, Alfred Walter, The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинкові кулі») на cd, The Slovak Philharmonic Orchestra, Alfred Walter на cd, cd The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинкові кулі»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинкові кулі») cd, диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинкові кулі»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинкові кулі») диск</keywords_ua>
-    <param name="Виробник">The Slovak Philharmonic Orchestra, Alfred Walter</param>
-    <param name="Лейбл">Naxos</param>
+    <barcode>720841214625</barcode>
+    <picture>https://balka-book.com/files/2024/08_20/13_45/u_files_store_21_11.jpg</picture>
+    <picture>https://balka-book.com/files/2024/08_20/13_45/u_files_store_21_12.jpg</picture>
+    <picture>https://balka-book.com/files/2024/08_20/13_45/u_files_store_21_13.jpg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Одноимённый релиз Cigarettes After Sex, выпущенный в 2017 году на лейбле Partisan Records. Это фирменное издание на компакт-диске для тех, кто любит слушать музыку целиком: с обложкой, с буклетом и без спешки.</p><p>Стиль релиза – инди-рок с тихой, мечтательной, очень камерной подачей. Такая музыка хорошо звучит поздно вечером, под настроение, когда хочется приглушить свет и никуда не торопиться.</p><p>Диск станет хорошим дополнением к коллекции инди и рок-музыки на CD. Физический носитель позволяет услышать альбом так, как его задумали исполнители: цельно, от первой до последней композиции.</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Однойменний реліз Cigarettes After Sex, випущений 2017 року на лейблі Partisan Records. Це фірмове видання на компакт-диску для тих, хто любить слухати музику повністю: з обкладинкою, з буклетом і без поспіху.</p><p>Стиль релізу – інді-рок з тихою, мрійливою, дуже камерною подачею. Така музика добре звучить пізно ввечері, під настрій, коли хочеться пригасити світло й нікуди не поспішати.</p><p>Диск стане гарним доповненням до колекції інді та рок-музики на CD. Фізичний носій дає змогу почути альбом так, як його задумали виконавці: цілісно, від першої до останньої композиції.</p>]]></description_ua>
+    <keywords>Cigarettes After Sex – Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex на cd, Cigarettes After Sex на cd, cd Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex cd, диск Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex диск, компакт-диск Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex компакт-диск, cd, диск, компакт-диск, Сігаретс Афтер Секс, Сігаретс Афтер Секс cd, Сігаретс Афтер Секс диск, cigarettes after sex, partisan records</keywords>
+    <keywords_ua>Cigarettes After Sex – Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex на cd, Cigarettes After Sex на cd, cd Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex cd, диск Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex диск, компакт-диск Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex компакт-диск, cd, диск, компакт-диск, Сігаретс Афтер Секс, Сігаретс Афтер Секс cd, Сігаретс Афтер Секс диск, cigarettes after sex, partisan records</keywords_ua>
+    <param name="Виробник">Cigarettes After Sex</param>
+    <param name="Лейбл">Partisan Records</param>
+    <param name="Рік видання">2017</param>
     <param name="Носій інформації">CD</param>
-    <param name="Жанр">Classical</param>
+    <param name="Жанр">Rock</param>
     <param name="Стан">Новий</param>
     <param name="К-сть носіїв">1</param>
     <param name="Упаковка">Jewel Case</param>
-    <param name="Особливості видання">Перевидання (Repress); варіант передньої обкладинки «Ялинкові кулі» (диск випускався з кількома різними обкладинками)</param>
     <dimensions>
       <weight unit="kg">0.5</weight>
       <width unit="cm">33.0</width>
@@ -74,26 +81,28 @@
       <length unit="cm">33.0</length>
     </dimensions>
   </offer>
-  <offer id="naxos-8550188-merry-christmas-yalynka" available="true">
-    <name>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Ялинка») (CD)</name>
-    <name_ua>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Ялинка») (CD)</name_ua>
+  <offer id="cigarettes-after-sex-cry-720841217329" available="true">
+    <name>Cigarettes After Sex – Cry (CD)</name>
+    <name_ua>Cigarettes After Sex – Cry (CD)</name_ua>
     <categoryId>157932651</categoryId>
     <price>199</price>
     <currencyId>UAH</currencyId>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/naxos-merry-christmas-yalynka_front.jpg</picture>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/naxos-merry-christmas_back.jpg</picture>
-    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Merry Christmas – рождественский сборник лейбла Naxos на 28 произведений: колядки, гимны и новогодние песни. Играет The Slovak Philharmonic Orchestra под управлением дирижёра Alfreda Waltera. В записи также участвуют органист Wolfgang Ruebsam и German Boys' Choir. В программе «The First Noel», «Silent Night», «Jingle Bells», «Deck The Halls», «Hark! The Herald Angels Sing», «Joy To The World» и немецкие рождественские хоралы, среди них «Jesu, Joy Of Man's Desiring» и «O Tannenbaum».</p><p>Это классическая традиция рождественской музыки: оркестровое звучание, орган и мальчишеский хор. Диск хорошо подходит для праздничного вечера дома, а также как музыкальный фон для ёлки, гостей и подарков. Эта позиция – переиздание (Repress) с обложкой «Ёлка». Диск выходил с несколькими вариантами передней обложки, а содержимое и задняя сторона у них одинаковы. Запись сделана по технологии DDD. Каталожный номер Naxos 8550188, диск отпечатан на CD Plant AB, Copyright HNH International Ltd.</p><p>Треклист:<br>1 - The First Noel<br>2 - Stille Nacht, Heilige Nacht (Silent Night, Holy Night)<br>3 - Good King Wenceslas<br>4 - What Child Is This<br>5 - Jesu, Joy Of Man's Desiring<br>6 - We Three Kings Of Orient Are<br>7 - O Tannenbaum<br>8 - Jingle Bells<br>9 - Jauchzet, Ihr Himmel (Rejoice, Ye Heavens)<br>10 - Away In A Manger<br>11 - It Came Upon A Midnight Clear<br>12 - Jolly Old Saint Nicholas<br>13 - Der Tag, Der Ist So Freundenreich (A Joyful Day)<br>14 - While Shepherds Watched<br>15 - God Rest Ye, Merry Gentlemen<br>16 - In Dulci Jubilo<br>17 - Up On The House Top<br>18 - O Little Town Of Bethlehem<br>19 - Es Is Ein Ros' Entsprungen (The World's Fair Rose)<br>20 - Silent Night<br>21 - Deck The Halls<br>22 - Lobt Gott, Ihr Christen Allzugleich (Praise God, Ye Christian Men)<br>23 - We Wish You A Merry Christmas<br>24 - Hark! The Herald Angels Sing<br>25 - Vom Himmel Hoch (From Heaven On High)<br>26 - Adeste Fideles<br>27 - Angels We Heard On High<br>28 - Joy To The World</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Merry Christmas – різдвяний збірник від лейбла Naxos на 28 творів: колядки, гімни та новорічні пісні. Грає The Slovak Philharmonic Orchestra під керівництвом диригента Alfreda Waltera. До запису долучилися органіст Wolfgang Ruebsam і German Boys' Choir. У програмі «The First Noel», «Silent Night», «Jingle Bells», «Deck The Halls», «Hark! The Herald Angels Sing», «Joy To The World» та німецькі різдвяні хорали, зокрема «Jesu, Joy Of Man's Desiring» і «O Tannenbaum».</p><p>Це класична традиція різдвяної музики: оркестрове звучання, орган і хлопчачий хор. Диск добре підходить для святкового вечора вдома, а також як музичний фон для ялинки, гостей і подарунків. Ця позиція – перевидання (Repress) з обкладинкою «Ялинка». Диск виходив із кількома варіантами передньої обкладинки, а вміст і задня сторона в них однакові. Запис зроблено за технологією DDD. Каталожний номер Naxos 8550188, диск віддруковано на CD Plant AB, Copyright HNH International Ltd.</p><p>Треклист:<br>1 - The First Noel<br>2 - Stille Nacht, Heilige Nacht (Silent Night, Holy Night)<br>3 - Good King Wenceslas<br>4 - What Child Is This<br>5 - Jesu, Joy Of Man's Desiring<br>6 - We Three Kings Of Orient Are<br>7 - O Tannenbaum<br>8 - Jingle Bells<br>9 - Jauchzet, Ihr Himmel (Rejoice, Ye Heavens)<br>10 - Away In A Manger<br>11 - It Came Upon A Midnight Clear<br>12 - Jolly Old Saint Nicholas<br>13 - Der Tag, Der Ist So Freundenreich (A Joyful Day)<br>14 - While Shepherds Watched<br>15 - God Rest Ye, Merry Gentlemen<br>16 - In Dulci Jubilo<br>17 - Up On The House Top<br>18 - O Little Town Of Bethlehem<br>19 - Es Is Ein Ros' Entsprungen (The World's Fair Rose)<br>20 - Silent Night<br>21 - Deck The Halls<br>22 - Lobt Gott, Ihr Christen Allzugleich (Praise God, Ye Christian Men)<br>23 - We Wish You A Merry Christmas<br>24 - Hark! The Herald Angels Sing<br>25 - Vom Himmel Hoch (From Heaven On High)<br>26 - Adeste Fideles<br>27 - Angels We Heard On High<br>28 - Joy To The World</p>]]></description_ua>
-    <keywords>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Ялинка»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинка»), The Slovak Philharmonic Orchestra, Alfred Walter, Merry Christmas (обкладинка «Ялинка»), Merry Christmas (обкладинка «Ялинка») The Slovak Philharmonic Orchestra, Alfred Walter, The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинка») на cd, The Slovak Philharmonic Orchestra, Alfred Walter на cd, cd The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинка»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинка») cd, диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинка»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинка») диск, компакт-диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинка»)</keywords>
-    <keywords_ua>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Ялинка»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинка»), The Slovak Philharmonic Orchestra, Alfred Walter, Merry Christmas (обкладинка «Ялинка»), Merry Christmas (обкладинка «Ялинка») The Slovak Philharmonic Orchestra, Alfred Walter, The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинка») на cd, The Slovak Philharmonic Orchestra, Alfred Walter на cd, cd The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинка»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинка») cd, диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинка»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинка») диск, компакт-диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ялинка»)</keywords_ua>
-    <param name="Виробник">The Slovak Philharmonic Orchestra, Alfred Walter</param>
-    <param name="Лейбл">Naxos</param>
+    <barcode>720841217329</barcode>
+    <picture>https://balka-book.com/files/2023/09_18/16_59/u_files_store_21_18.jpg</picture>
+    <picture>https://balka-book.com/files/2023/09_18/16_59/u_files_store_21_19.jpg</picture>
+    <picture>https://balka-book.com/files/2023/09_18/16_59/u_files_store_21_20.jpg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Cry от Cigarettes After Sex – релиз, выпущенный на лейбле Partisan Records. Это группа, чья музыка звучит как ночной разговор шёпотом: медленная, нежная и немного меланхоличная. Диск 2019 года на физическом носителе позволяет слушать альбом так, как он задуман, от начала до конца и без спешки.</p><p>Стиль релиза – дрим-поп с рок-корнями. Приглушённые гитары с эффектом эхо, мягкая ритм-секция и воздушный, почти невесомый вокал создают плотную атмосферу. Такая музыка подходит вечерам с приглушённым светом, долгим дорогам и моментам, когда хочется тишины внутри.</p><p>Фирменный CD удобно поставить в проигрыватель и слушать без цифровых отвлечений. Это отличный выбор для тех, кто любит хранить любимую музыку на физических носителях и собирать собственную медиатеку из атмосферных альбомов. Диск хорошо дополнит подборку инди, дрим-попа и эмбиент-звучания.</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Cry від Cigarettes After Sex – реліз, випущений на лейблі Partisan Records. Це гурт, чия музика звучить як нічна розмова пошепки: повільна, ніжна й трохи меланхолійна. Диск 2019 року на фізичному носії дає змогу слухати альбом так, як його задумано, від початку до кінця й без поспіху.</p><p>Стиль релізу – дрім-поп із рок-корінням. Приглушені гітари з ефектом ехо, м'яка ритм-секція та м'який, майже невагомий вокал створюють густу атмосферу. Така музика пасує вечорам із приглушеним світлом, довгим дорогам і моментам, коли хочеться тиші всередині.</p><p>Фірмовий CD зручно ставити в програвач і слухати без цифрових відволікань. Це чудовий вибір для тих, хто любить зберігати улюблену музику на фізичних носіях і складати власну медіатеку з атмосферних альбомів. Диск гарно доповнить добірку інді-, дрім-попу та ambient-звучання.</p>]]></description_ua>
+    <keywords>Cigarettes After Sex – Cry, Cigarettes After Sex Cry, Cigarettes After Sex, Cry, Cry Cigarettes After Sex, Cigarettes After Sex Cry на cd, Cigarettes After Sex на cd, cd Cigarettes After Sex Cry, Cigarettes After Sex Cry cd, диск Cigarettes After Sex Cry, Cigarettes After Sex Cry диск, компакт-диск Cigarettes After Sex Cry, Cigarettes After Sex Cry компакт-диск, cd, диск, компакт-диск, Сігаретс Афтер Секс, Сігаретс Афтер Секс cd, Сігаретс Афтер Секс диск, cigarettes after sex, cry, partisan records</keywords>
+    <keywords_ua>Cigarettes After Sex – Cry, Cigarettes After Sex Cry, Cigarettes After Sex, Cry, Cry Cigarettes After Sex, Cigarettes After Sex Cry на cd, Cigarettes After Sex на cd, cd Cigarettes After Sex Cry, Cigarettes After Sex Cry cd, диск Cigarettes After Sex Cry, Cigarettes After Sex Cry диск, компакт-диск Cigarettes After Sex Cry, Cigarettes After Sex Cry компакт-диск, cd, диск, компакт-диск, Сігаретс Афтер Секс, Сігаретс Афтер Секс cd, Сігаретс Афтер Секс диск, cigarettes after sex, cry, partisan records</keywords_ua>
+    <param name="Виробник">Cigarettes After Sex</param>
+    <param name="Лейбл">Partisan Records</param>
+    <param name="Рік видання">2019</param>
     <param name="Носій інформації">CD</param>
-    <param name="Жанр">Classical</param>
+    <param name="Жанр">Pop, Rock</param>
     <param name="Стан">Новий</param>
     <param name="К-сть носіїв">1</param>
     <param name="Упаковка">Jewel Case</param>
-    <param name="Особливості видання">Перевидання (Repress); обкладинка «Ялинка» – один із кількох варіантів передньої обкладинки</param>
     <dimensions>
       <weight unit="kg">0.5</weight>
       <width unit="cm">33.0</width>
@@ -101,26 +110,28 @@
       <length unit="cm">33.0</length>
     </dimensions>
   </offer>
-  <offer id="naxos-8550188-merry-christmas-svichky" available="true">
-    <name>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Свічки») (CD)</name>
-    <name_ua>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Свічки») (CD)</name_ua>
+  <offer id="cigarettes-after-sex-x-s-720841303527" available="true">
+    <name>Cigarettes After Sex – X's (CD)</name>
+    <name_ua>Cigarettes After Sex – X's (CD)</name_ua>
     <categoryId>157932651</categoryId>
     <price>199</price>
     <currencyId>UAH</currencyId>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/naxos-merry-christmas-svichky_front.jpg</picture>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/naxos-merry-christmas_back.jpg</picture>
-    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Merry Christmas от Naxos - это 28 рождественских и новогодних композиций на одном диске. Играет The Slovak Philharmonic Orchestra под управлением Alfred Walter. В записи также участвуют органист Wolfgang Ruebsam и German Boys' Choir. Это переиздание (Repress) с каталожным номером 8550188. Диск выходил с несколькими вариантами лицевой обложки. В этой позиции обложка «Свечи», а содержимое и задняя обложка одинаковы для всех версий.</p><p>В программе сочетаются знакомые колядки и рождественские песни с немецкой хоральной традицией. Здесь и The First Noel, Silent Night, Jingle Bells, Deck The Halls, Joy To The World, и менее известные Jauchzet, Ihr Himmel, In Dulci Jubilo, Es Is Ein Ros' Entsprungen и Vom Himmel Hoch. Отдельно звучит Jesu, Joy Of Man's Desiring. Жанр - Classical с оттенками Religious и Holiday. Классическое оркестровое звучание, орган и детский хор создают праздничное настроение, которое подойдёт и для вечера у ёлки, и для тихого фона за праздничным столом.</p><p>Звуковая схема записи - DDD. Диск отпечатан на заводе CD Plant AB, Copyright HNH International Ltd. Это фирменное издание на CD, которое легко поставить в фонотеку рядом с другими классическими и сезонными записями.</p><p>Треклист:<br>1 - The First Noel<br>2 - Stille Nacht, Heilige Nacht (Silent Night, Holy Night)<br>3 - Good King Wenceslas<br>4 - What Child Is This<br>5 - Jesu, Joy Of Man's Desiring<br>6 - We Three Kings Of Orient Are<br>7 - O Tannenbaum<br>8 - Jingle Bells<br>9 - Jauchzet, Ihr Himmel (Rejoice, Ye Heavens)<br>10 - Away In A Manger<br>11 - It Came Upon A Midnight Clear<br>12 - Jolly Old Saint Nicholas<br>13 - Der Tag, Der Ist So Freundenreich (A Joyful Day)<br>14 - While Shepherds Watched<br>15 - God Rest Ye, Merry Gentlemen<br>16 - In Dulci Jubilo<br>17 - Up On The House Top<br>18 - O Little Town Of Bethlehem<br>19 - Es Is Ein Ros' Entsprungen (The World's Fair Rose)<br>20 - Silent Night<br>21 - Deck The Halls<br>22 - Lobt Gott, Ihr Christen Allzugleich (Praise God, Ye Christian Men)<br>23 - We Wish You A Merry Christmas<br>24 - Hark! The Herald Angels Sing<br>25 - Vom Himmel Hoch (From Heaven On High)<br>26 - Adeste Fideles<br>27 - Angels We Heard On High<br>28 - Joy To The World</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Merry Christmas від Naxos - це 28 різдвяних і новорічних композицій на одному диску. Грає The Slovak Philharmonic Orchestra під керівництвом Alfred Walter. У записі також беруть участь органіст Wolfgang Ruebsam і German Boys' Choir. Це перевидання (Repress) з каталожним номером 8550188. Диск виходив з кількома варіантами передньої обкладинки. У цій позиції обкладинка «Свічки», а вміст і задня обкладинка однакові для всіх версій.</p><p>У програмі поєднано знайомі колядки та різдвяні пісні з німецькою хоральною традицією. Тут і The First Noel, Silent Night, Jingle Bells, Deck The Halls, Joy To The World, і менш поширені Jauchzet, Ihr Himmel, In Dulci Jubilo, Es Is Ein Ros' Entsprungen та Vom Himmel Hoch. Окремо звучить Jesu, Joy Of Man's Desiring. Жанр - Classical з відтінками Religious та Holiday. Класичне оркестрове звучання, орган і дитячий хор створюють святковий настрій, який пасує і до вечора біля ялинки, і до тихого фону за святковим столом.</p><p>Звукова схема запису - DDD. Диск віддруковано на заводі CD Plant AB, Copyright HNH International Ltd. Це фірмове видання на CD, яке легко поставити у фонотеку поруч з іншими класичними та сезонними записами.</p><p>Треклист:<br>1 - The First Noel<br>2 - Stille Nacht, Heilige Nacht (Silent Night, Holy Night)<br>3 - Good King Wenceslas<br>4 - What Child Is This<br>5 - Jesu, Joy Of Man's Desiring<br>6 - We Three Kings Of Orient Are<br>7 - O Tannenbaum<br>8 - Jingle Bells<br>9 - Jauchzet, Ihr Himmel (Rejoice, Ye Heavens)<br>10 - Away In A Manger<br>11 - It Came Upon A Midnight Clear<br>12 - Jolly Old Saint Nicholas<br>13 - Der Tag, Der Ist So Freundenreich (A Joyful Day)<br>14 - While Shepherds Watched<br>15 - God Rest Ye, Merry Gentlemen<br>16 - In Dulci Jubilo<br>17 - Up On The House Top<br>18 - O Little Town Of Bethlehem<br>19 - Es Is Ein Ros' Entsprungen (The World's Fair Rose)<br>20 - Silent Night<br>21 - Deck The Halls<br>22 - Lobt Gott, Ihr Christen Allzugleich (Praise God, Ye Christian Men)<br>23 - We Wish You A Merry Christmas<br>24 - Hark! The Herald Angels Sing<br>25 - Vom Himmel Hoch (From Heaven On High)<br>26 - Adeste Fideles<br>27 - Angels We Heard On High<br>28 - Joy To The World</p>]]></description_ua>
-    <keywords>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Свічки»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Свічки»), The Slovak Philharmonic Orchestra, Alfred Walter, Merry Christmas (обкладинка «Свічки»), Merry Christmas (обкладинка «Свічки») The Slovak Philharmonic Orchestra, Alfred Walter, The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Свічки») на cd, The Slovak Philharmonic Orchestra, Alfred Walter на cd, cd The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Свічки»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Свічки») cd, диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Свічки»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Свічки») диск, компакт-диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Свічки»)</keywords>
-    <keywords_ua>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Свічки»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Свічки»), The Slovak Philharmonic Orchestra, Alfred Walter, Merry Christmas (обкладинка «Свічки»), Merry Christmas (обкладинка «Свічки») The Slovak Philharmonic Orchestra, Alfred Walter, The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Свічки») на cd, The Slovak Philharmonic Orchestra, Alfred Walter на cd, cd The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Свічки»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Свічки») cd, диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Свічки»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Свічки») диск, компакт-диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Свічки»)</keywords_ua>
-    <param name="Виробник">The Slovak Philharmonic Orchestra, Alfred Walter</param>
-    <param name="Лейбл">Naxos</param>
+    <barcode>720841303527</barcode>
+    <picture>https://balka-book.com/files/2024/09_04/15_16/u_files_store_21_41.jpg</picture>
+    <picture>https://balka-book.com/files/2024/09_04/15_16/u_files_store_21_42.jpg</picture>
+    <picture>https://balka-book.com/files/2024/09_04/15_16/u_files_store_21_43.jpg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>X's - релиз Cigarettes After Sex, вышедший в 2024 году на лейбле Spanish Prayers. Это физическое издание на компакт-диске для тех, кто любит слушать музыку целиком, от первой до последней минуты, и держать её на полке, а не только в стриминге.</p><p>Стиль релиза - дрим-поп и инди-поп с эфирным, мечтательным звучанием. Это музыка для позднего вечера, ночной дороги или спокойных минут наедине, когда хочется плавного темпа и мягкой атмосферы.</p><p>Оригинальный CD от лейбла Spanish Prayers станет хорошей частью коллекции для поклонников группы и эстетики дрим-попа. Диск удобно слушать дома, в авто или на любом CD-проигрывателе.</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>X's - реліз Cigarettes After Sex, який у 2024 році вийшов на лейблі Spanish Prayers. Це фізичне видання на компакт-диску для тих, хто любить слухати музику повністю, від першої до останньої хвилини, і мати її на полиці, а не лише в стримінгу.</p><p>Стиль релізу - дрім-поп та інді-поп з ефірним, мрійливим звучанням. Це музика для пізнього вечора, дороги вночі або спокійних хвилин наодинці, коли хочеться плавного темпу й м'якої атмосфери.</p><p>Оригінальний CD від лейбла Spanish Prayers стане доброю частиною колекції для шанувальників гурту та естетики дрім-попу. Диск зручно слухати вдома, в авто чи на будь-якому CD-програвачі.</p>]]></description_ua>
+    <keywords>Cigarettes After Sex – X's, Cigarettes After Sex X's, Cigarettes After Sex, X's, X's Cigarettes After Sex, Cigarettes After Sex X's на cd, Cigarettes After Sex на cd, cd Cigarettes After Sex X's, Cigarettes After Sex X's cd, диск Cigarettes After Sex X's, Cigarettes After Sex X's диск, компакт-диск Cigarettes After Sex X's, Cigarettes After Sex X's компакт-диск, cd, диск, компакт-диск, Сігаретс Афтер Секс, Сігаретс Афтер Секс cd, Сігаретс Афтер Секс диск, cigarettes after sex, x's, spanish prayers</keywords>
+    <keywords_ua>Cigarettes After Sex – X's, Cigarettes After Sex X's, Cigarettes After Sex, X's, X's Cigarettes After Sex, Cigarettes After Sex X's на cd, Cigarettes After Sex на cd, cd Cigarettes After Sex X's, Cigarettes After Sex X's cd, диск Cigarettes After Sex X's, Cigarettes After Sex X's диск, компакт-диск Cigarettes After Sex X's, Cigarettes After Sex X's компакт-диск, cd, диск, компакт-диск, Сігаретс Афтер Секс, Сігаретс Афтер Секс cd, Сігаретс Афтер Секс диск, cigarettes after sex, x's, spanish prayers</keywords_ua>
+    <param name="Виробник">Cigarettes After Sex</param>
+    <param name="Лейбл">Spanish Prayers</param>
+    <param name="Рік видання">2024</param>
     <param name="Носій інформації">CD</param>
-    <param name="Жанр">Classical</param>
+    <param name="Жанр">Pop</param>
     <param name="Стан">Новий</param>
     <param name="К-сть носіїв">1</param>
     <param name="Упаковка">Jewel Case</param>
-    <param name="Особливості видання">Перевидання (Repress); диск виходив з різними передніми обкладинками, у цій позиції - обкладинка «Свічки»</param>
     <dimensions>
       <weight unit="kg">0.5</weight>
       <width unit="cm">33.0</width>
@@ -128,26 +139,745 @@
       <length unit="cm">33.0</length>
     </dimensions>
   </offer>
-  <offer id="naxos-8550188-merry-christmas-lihtar" available="true">
-    <name>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Ліхтар») (CD)</name>
-    <name_ua>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Ліхтар») (CD)</name_ua>
-    <categoryId>157932651</categoryId>
+  <offer id="cigarettes-after-sex-x-s-720841303541" available="true">
+    <name>Cigarettes After Sex – X's (Cassette)</name>
+    <name_ua>Cigarettes After Sex – X's (Cassette)</name_ua>
+    <categoryId>153227714</categoryId>
     <price>199</price>
     <currencyId>UAH</currencyId>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/naxos-merry-christmas-lihtar_front.jpg</picture>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/naxos-merry-christmas_back.jpg</picture>
-    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Merry Christmas от Naxos (кат. № 8550188) - это сборник из 28 рождественских и новогодних произведений в исполнении The Slovak Philharmonic Orchestra под управлением Alfred Walter. В записи также участвуют органист Wolfgang Ruebsam и German Boys' Choir. Этот диск выходил с несколькими вариантами передней обложки, а в нашей позиции это обложка «Фонарь». Содержимое и задняя обложка у всех версий одинаковые.</p><p>В программе есть и хрестоматийные колядки и песни, и немецкие хоралы. Здесь звучат The First Noel, Silent Night, Jingle Bells, Joy To The World и Adeste Fideles, а рядом стоят Jesu, Joy Of Man's Desiring, O Tannenbaum и In Dulci Jubilo. Классическая стилистика с религиозным и праздничным настроением создаёт атмосферу для зимних вечеров и домашних праздников.</p><p>Издание обозначено как Repress, звук DDD. Диск отпечатан на CD Plant AB, а права принадлежат HNH International Ltd. Это удобный формат для тех, кто любит слушать музыку на физическом носителе и хочет добавить в коллекцию рождественский классический альбом.</p><p>Треклист:<br>1 - The First Noel<br>2 - Stille Nacht, Heilige Nacht (Silent Night, Holy Night)<br>3 - Good King Wenceslas<br>4 - What Child Is This<br>5 - Jesu, Joy Of Man's Desiring<br>6 - We Three Kings Of Orient Are<br>7 - O Tannenbaum<br>8 - Jingle Bells<br>9 - Jauchzet, Ihr Himmel (Rejoice, Ye Heavens)<br>10 - Away In A Manger<br>11 - It Came Upon A Midnight Clear<br>12 - Jolly Old Saint Nicholas<br>13 - Der Tag, Der Ist So Freundenreich (A Joyful Day)<br>14 - While Shepherds Watched<br>15 - God Rest Ye, Merry Gentlemen<br>16 - In Dulci Jubilo<br>17 - Up On The House Top<br>18 - O Little Town Of Bethlehem<br>19 - Es Is Ein Ros' Entsprungen (The World's Fair Rose)<br>20 - Silent Night<br>21 - Deck The Halls<br>22 - Lobt Gott, Ihr Christen Allzugleich (Praise God, Ye Christian Men)<br>23 - We Wish You A Merry Christmas<br>24 - Hark! The Herald Angels Sing<br>25 - Vom Himmel Hoch (From Heaven On High)<br>26 - Adeste Fideles<br>27 - Angels We Heard On High<br>28 - Joy To The World</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Merry Christmas від Naxos (кат. № 8550188) - це збірка із 28 різдвяних і новорічних творів у виконанні The Slovak Philharmonic Orchestra під керуванням Alfred Walter. У записі також беруть участь органіст Wolfgang Ruebsam та German Boys' Choir. Цей диск виходив із кількома варіантами передньої обкладинки, а в нашій позиції це обкладинка «Ліхтар». Вміст і задня обкладинка в усіх версій однакові.</p><p>У програмі є і хрестоматійні колядки та пісні, і німецькі хорали. Тут звучать The First Noel, Silent Night, Jingle Bells, Joy To The World та Adeste Fideles, а поруч стоять Jesu, Joy Of Man's Desiring, O Tannenbaum та In Dulci Jubilo. Класична стилістика з релігійним і святковим настроєм створює атмосферу для зимових вечорів і домашніх свят.</p><p>Видання позначене як Repress, звук DDD. Диск віддруковано на CD Plant AB, а права належать HNH International Ltd. Це зручний формат для тих, хто любить слухати музику на фізичному носії й хоче додати до колекції різдвяний класичний альбом.</p><p>Треклист:<br>1 - The First Noel<br>2 - Stille Nacht, Heilige Nacht (Silent Night, Holy Night)<br>3 - Good King Wenceslas<br>4 - What Child Is This<br>5 - Jesu, Joy Of Man's Desiring<br>6 - We Three Kings Of Orient Are<br>7 - O Tannenbaum<br>8 - Jingle Bells<br>9 - Jauchzet, Ihr Himmel (Rejoice, Ye Heavens)<br>10 - Away In A Manger<br>11 - It Came Upon A Midnight Clear<br>12 - Jolly Old Saint Nicholas<br>13 - Der Tag, Der Ist So Freundenreich (A Joyful Day)<br>14 - While Shepherds Watched<br>15 - God Rest Ye, Merry Gentlemen<br>16 - In Dulci Jubilo<br>17 - Up On The House Top<br>18 - O Little Town Of Bethlehem<br>19 - Es Is Ein Ros' Entsprungen (The World's Fair Rose)<br>20 - Silent Night<br>21 - Deck The Halls<br>22 - Lobt Gott, Ihr Christen Allzugleich (Praise God, Ye Christian Men)<br>23 - We Wish You A Merry Christmas<br>24 - Hark! The Herald Angels Sing<br>25 - Vom Himmel Hoch (From Heaven On High)<br>26 - Adeste Fideles<br>27 - Angels We Heard On High<br>28 - Joy To The World</p>]]></description_ua>
-    <keywords>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Ліхтар»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ліхтар»), The Slovak Philharmonic Orchestra, Alfred Walter, Merry Christmas (обкладинка «Ліхтар»), Merry Christmas (обкладинка «Ліхтар») The Slovak Philharmonic Orchestra, Alfred Walter, The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ліхтар») на cd, The Slovak Philharmonic Orchestra, Alfred Walter на cd, cd The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ліхтар»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ліхтар») cd, диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ліхтар»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ліхтар») диск, компакт-диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ліхтар»)</keywords>
-    <keywords_ua>The Slovak Philharmonic Orchestra, Alfred Walter – Merry Christmas (обкладинка «Ліхтар»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ліхтар»), The Slovak Philharmonic Orchestra, Alfred Walter, Merry Christmas (обкладинка «Ліхтар»), Merry Christmas (обкладинка «Ліхтар») The Slovak Philharmonic Orchestra, Alfred Walter, The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ліхтар») на cd, The Slovak Philharmonic Orchestra, Alfred Walter на cd, cd The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ліхтар»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ліхтар») cd, диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ліхтар»), The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ліхтар») диск, компакт-диск The Slovak Philharmonic Orchestra, Alfred Walter Merry Christmas (обкладинка «Ліхтар»)</keywords_ua>
-    <param name="Виробник">The Slovak Philharmonic Orchestra, Alfred Walter</param>
-    <param name="Лейбл">Naxos</param>
-    <param name="Носій інформації">CD</param>
+    <barcode>720841303541</barcode>
+    <picture>https://balka-book.com/files/2024/11_06/16_45/u_files_store_21_4.jpg</picture>
+    <picture>https://balka-book.com/files/2024/11_06/16_45/u_files_store_21_5.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная компакт-кассета (Cassette)</b></p><p>X's от Cigarettes After Sex – релиз для тех, кто любит медленную, камерную музыку, под которую хочется выключить свет и просто слушать. Дрим-поп, инди-поп и эфирная атмосфера создают мягкое, неторопливое звучание с нежным вокалом и ощущением ночной прогулки по городу. Десять треков, от titульной «X's» до финальной «Ambien Slide», складываются в единое настроение на всю кассету.</p><p>Издание 2024 года на лейбле Partisan Records в формате компакт-кассеты. Сторона A открывается треком «X's», сторона B начинается с «Dark Vacay». Кассетный формат добавляет этой музыке особенной теплоты и тактильности: нажать «play», перевернуть сторону и поставить её на полку рядом с любимыми релизами.</p><p>A1 - X's<br>A2 - Tejano Blue<br>A3 - Silver Sable<br>A4 - Hideaway<br>A5 - Holding you, Holding me<br>B1 - Dark Vacay<br>B2 - Baby Blue Movie<br>B3 - Hot<br>B4 - Dreams From Bunker Hill<br>B5 - Ambien Slide</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова компакт-касета (Cassette)</b></p><p>X's від Cigarettes After Sex – реліз для тих, хто любить повільну, камерну музику, під яку хочеться вимкнути світло й просто слухати. Дрім-поп, інді-поп і ефірна атмосфера створюють м'яке, неквапливе звучання з ніжним вокалом і відчуттям нічної прогулянки містом. Десять треків, від титульної «X's» до фінальної «Ambien Slide», складаються в єдиний настрій на всю касету.</p><p>Видання 2024 року на лейблі Partisan Records у форматі компакт-касети. Сторона A відкривається треком «X's», сторона B починається з «Dark Vacay». Касетний формат додає цій музиці особливої теплоти й тактильності: натиснути «play», перевернути сторону та поставити її на полицю поруч із улюбленими релізами.</p><p>A1 - X's<br>A2 - Tejano Blue<br>A3 - Silver Sable<br>A4 - Hideaway<br>A5 - Holding you, Holding me<br>B1 - Dark Vacay<br>B2 - Baby Blue Movie<br>B3 - Hot<br>B4 - Dreams From Bunker Hill<br>B5 - Ambien Slide</p>]]></description_ua>
+    <keywords>Cigarettes After Sex – X's, Cigarettes After Sex X's, Cigarettes After Sex, X's, X's Cigarettes After Sex, Cigarettes After Sex X's на касеті, Cigarettes After Sex на касеті, касета Cigarettes After Sex X's, Cigarettes After Sex X's касета, компакт-касета Cigarettes After Sex X's, Cigarettes After Sex X's компакт-касета, аудіокасета Cigarettes After Sex X's, Cigarettes After Sex X's аудіокасета, магнітофонна касета Cigarettes After Sex X's, Cigarettes After Sex X's магнітофонна касета, касета, компакт-касета, аудіокасета, магнітофонна касета, Сігарет Афтер Секс, Сігарет Афтер Секс касета, Сігарет Афтер Секс компакт-касета, cigarettes after sex, x's, partisan records</keywords>
+    <keywords_ua>Cigarettes After Sex – X's, Cigarettes After Sex X's, Cigarettes After Sex, X's, X's Cigarettes After Sex, Cigarettes After Sex X's на касеті, Cigarettes After Sex на касеті, касета Cigarettes After Sex X's, Cigarettes After Sex X's касета, компакт-касета Cigarettes After Sex X's, Cigarettes After Sex X's компакт-касета, аудіокасета Cigarettes After Sex X's, Cigarettes After Sex X's аудіокасета, магнітофонна касета Cigarettes After Sex X's, Cigarettes After Sex X's магнітофонна касета, касета, компакт-касета, аудіокасета, магнітофонна касета, Сігарет Афтер Секс, Сігарет Афтер Секс касета, Сігарет Афтер Секс компакт-касета, cigarettes after sex, x's, partisan records</keywords_ua>
+    <param name="Виробник">Cigarettes After Sex</param>
+    <param name="Лейбл">Partisan Records</param>
+    <param name="Рік видання">2024</param>
+    <param name="Носій інформації">Компакт-касета</param>
+    <param name="Жанр">Pop</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Коробка</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">17.0</width>
+      <height unit="cm">12.0</height>
+      <length unit="cm">9.0</length>
+    </dimensions>
+  </offer>
+  <offer id="cigarettes-after-sex-cigarettes-after-sex-720841214649" available="true">
+    <name>Cigarettes After Sex – Cigarettes After Sex (Cassette)</name>
+    <name_ua>Cigarettes After Sex – Cigarettes After Sex (Cassette)</name_ua>
+    <categoryId>153227714</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>720841214649</barcode>
+    <picture>https://balka-book.com/files/2024/05_09/13_21/u_files_store_50_9.jpg</picture>
+    <picture>https://balka-book.com/files/2024/05_09/13_21/u_files_store_50_10.jpg</picture>
+    <picture>https://balka-book.com/files/2024/05_09/13_21/u_files_store_50_11.jpg</picture>
+    <picture>https://balka-book.com/files/2024/05_09/13_21/u_files_store_50_12.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная компакт-кассета (Cassette)</b></p><p>Cigarettes After Sex – одноимённый релиз группы Cigarettes After Sex, выпущенный на лейбле Partisan Records. Носитель датирован 2017 годом. В треклисте десять композиций, среди которых «K.», «Apocalypse», «Sweet», «Truly» и «Young & Dumb». Они разделены на две стороны, по пять треков на каждой.</p><p>Стиль релиза – dream pop и indie pop. Это медленная, мечтательная музыка, которая создаёт атмосферу позднего вечера или бессонной ночи. Такая подборка подходит и для тихого прослушивания дома, и для долгой поездки с наушниками.</p><p>Кассетный формат добавляет этой музыке тёплого аналогового звучания. Первая сторона начинается с «K.» и заканчивается «Flash», вторая открывается «Sweet» и завершается «Young & Dumb». Кассету удобно слушать именно так: от начала стороны до конца, без переключения треков. Такой релиз станет хорошим дополнением к подборке инди-попа и дрим-попа на кассетах.</p><p>Треклист:<br>A1 - K.<br>A2 - Each Time You Fall In Love<br>A3 - Sunsetz<br>A4 - Apocalypse<br>A5 - Flash<br>B1 - Sweet<br>B2 - Opera House<br>B3 - Truly<br>B4 - John Wayne<br>B5 - Young & Dumb</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова компакт-касета (Cassette)</b></p><p>Cigarettes After Sex – однойменний реліз гурту Cigarettes After Sex, виданий на лейблі Partisan Records. Носій датований 2017 роком. У треклисті десять композицій, серед яких «K.», «Apocalypse», «Sweet», «Truly» та «Young & Dumb». Вони розділені на дві сторони, по п'ять треків на кожній.</p><p>Стиль релізу – dream pop та indie pop. Це повільна, мрійлива музика, яка створює атмосферу пізнього вечора або безсонної ночі. Така добірка пасує і для тихого прослуховування вдома, і для довгої поїздки з навушниками.</p><p>Касетний формат додає цій музиці теплого аналогового звучання. Перша сторона починається з «K.» і закінчується «Flash», друга відкривається «Sweet» і завершується «Young & Dumb». Касету зручно слухати саме так: від початку сторони до кінця, без перемикання треків. Такий реліз стане гарним доповненням до добірки інді-попу та дрім-попу на касетах.</p><p>Треклист:<br>A1 - K.<br>A2 - Each Time You Fall In Love<br>A3 - Sunsetz<br>A4 - Apocalypse<br>A5 - Flash<br>B1 - Sweet<br>B2 - Opera House<br>B3 - Truly<br>B4 - John Wayne<br>B5 - Young & Dumb</p>]]></description_ua>
+    <keywords>Cigarettes After Sex – Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex на касеті, Cigarettes After Sex на касеті, касета Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex касета, компакт-касета Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex компакт-касета, аудіокасета Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex аудіокасета, магнітофонна касета Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex магнітофонна касета, касета, компакт-касета, аудіокасета, магнітофонна касета, Сігаретс Афтер Секс, Сігаретс Афтер Секс касета, Сігаретс Афтер Секс компакт-касета, cigarettes after sex, partisan records</keywords>
+    <keywords_ua>Cigarettes After Sex – Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex на касеті, Cigarettes After Sex на касеті, касета Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex касета, компакт-касета Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex компакт-касета, аудіокасета Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex аудіокасета, магнітофонна касета Cigarettes After Sex Cigarettes After Sex, Cigarettes After Sex Cigarettes After Sex магнітофонна касета, касета, компакт-касета, аудіокасета, магнітофонна касета, Сігаретс Афтер Секс, Сігаретс Афтер Секс касета, Сігаретс Афтер Секс компакт-касета, cigarettes after sex, partisan records</keywords_ua>
+    <param name="Виробник">Cigarettes After Sex</param>
+    <param name="Лейбл">Partisan Records</param>
+    <param name="Рік видання">2017</param>
+    <param name="Носій інформації">Компакт-касета</param>
+    <param name="Жанр">Pop</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Коробка</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">17.0</width>
+      <height unit="cm">12.0</height>
+      <length unit="cm">9.0</length>
+    </dimensions>
+  </offer>
+  <offer id="billie-eilish-happier-than-ever-602438241392" available="true">
+    <name>Billie Eilish – Happier Than Ever (Cassette)</name>
+    <name_ua>Billie Eilish – Happier Than Ever (Cassette)</name_ua>
+    <categoryId>153227714</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>602438241392</barcode>
+    <picture>https://balka-book.com/files/2022/09_27/14_32/u_files_store_27_15812.jpg</picture>
+    <picture>https://balka-book.com/files/2022/09_27/14_32/u_files_store_27_15813.jpg</picture>
+    <picture>https://balka-book.com/files/2022/09_27/14_32/u_files_store_27_15814.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная компакт-кассета (Cassette)</b></p><p>Happier Than Ever — альбом Billie Eilish, выпущенный лейблом Interscope. Это кассетное издание 2021 года: шестнадцать треков, разделённых на две стороны по восемь композиций. Для тех, кто любит слушать альбом от начала до конца, этот формат подходит как нельзя лучше.</p><p>Музыка альбома относится к поп-жанру. Здесь есть камерные, интимные моменты вроде «Getting Older» и «Billie Bossa Nova», а также titульная композиция «Happier Than Ever», которая длится почти пять минут и закрывает первую половину записи с впечатляющим размахом. Также на альбоме есть «Your Power», «NDA», «Therefore I Am» и «Male Fantasy».</p><p>Кассета от Interscope — это возможность иметь любимый альбом в физическом виде: с обложкой, которую можно держать в руках, и с тёплым звучанием плёнки. Подойдёт и поклонникам Billie Eilish, и тем, кто собирает современные поп-релизы на кассетах.</p><p>Треклист:<br>A1 - Getting Older<br>A2 - I Didn’t Change My Number<br>A3 - Billie Bossa Nova<br>A4 - my future<br>A5 - Oxytocin<br>A6 - GOLDWING<br>A7 - Lost Cause<br>A8 - Halley’s Comet<br>B1 - Not My Responsibility<br>B2 - OverHeated<br>B3 - Everybody Dies<br>B4 - Your Power<br>B5 - NDA<br>B6 - Therefore I Am<br>B7 - Happier Than Ever<br>B8 - Male Fantasy</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова компакт-касета (Cassette)</b></p><p>Happier Than Ever — альбом Billie Eilish, випущений лейблом Interscope. Це касетне видання 2021 року: шістнадцять треків, розділених на дві сторони по вісім композицій. Для тих, хто любить слухати альбом від початку до кінця, формат підходить якнайкраще.</p><p>Музика альбому відноситься до поп-жанру. Тут є камерні, інтимні моменти на кшталт «Getting Older» та «Billie Bossa Nova», а також титульна композиція «Happier Than Ever», яка триває майже п'ять хвилин і закриває першу половину запису з вражаючим розмахом. Також на альбомі є «Your Power», «NDA», «Therefore I Am» та «Male Fantasy».</p><p>Касета від Interscope — це можливість мати улюблений альбом у фізичному вигляді: з обкладинкою, яку можна тримати в руках, і з теплим звучанням плівки. Підійде і шанувальникам Billie Eilish, і тим, хто збирає сучасні поп-релізи на касетах.</p><p>Треклист:<br>A1 - Getting Older<br>A2 - I Didn’t Change My Number<br>A3 - Billie Bossa Nova<br>A4 - my future<br>A5 - Oxytocin<br>A6 - GOLDWING<br>A7 - Lost Cause<br>A8 - Halley’s Comet<br>B1 - Not My Responsibility<br>B2 - OverHeated<br>B3 - Everybody Dies<br>B4 - Your Power<br>B5 - NDA<br>B6 - Therefore I Am<br>B7 - Happier Than Ever<br>B8 - Male Fantasy</p>]]></description_ua>
+    <keywords>Billie Eilish – Happier Than Ever, Billie Eilish Happier Than Ever, Billie Eilish, Happier Than Ever, Happier Than Ever Billie Eilish, Billie Eilish Happier Than Ever на касеті, Billie Eilish на касеті, касета Billie Eilish Happier Than Ever, Billie Eilish Happier Than Ever касета, компакт-касета Billie Eilish Happier Than Ever, Billie Eilish Happier Than Ever компакт-касета, аудіокасета Billie Eilish Happier Than Ever, Billie Eilish Happier Than Ever аудіокасета, магнітофонна касета Billie Eilish Happier Than Ever, Billie Eilish Happier Than Ever магнітофонна касета, касета, компакт-касета, аудіокасета, магнітофонна касета, Біллі Айліш, Біллі Айліш касета, Біллі Айліш компакт-касета, billie eilish, happier than ever, interscope</keywords>
+    <keywords_ua>Billie Eilish – Happier Than Ever, Billie Eilish Happier Than Ever, Billie Eilish, Happier Than Ever, Happier Than Ever Billie Eilish, Billie Eilish Happier Than Ever на касеті, Billie Eilish на касеті, касета Billie Eilish Happier Than Ever, Billie Eilish Happier Than Ever касета, компакт-касета Billie Eilish Happier Than Ever, Billie Eilish Happier Than Ever компакт-касета, аудіокасета Billie Eilish Happier Than Ever, Billie Eilish Happier Than Ever аудіокасета, магнітофонна касета Billie Eilish Happier Than Ever, Billie Eilish Happier Than Ever магнітофонна касета, касета, компакт-касета, аудіокасета, магнітофонна касета, Біллі Айліш, Біллі Айліш касета, Біллі Айліш компакт-касета, billie eilish, happier than ever, interscope</keywords_ua>
+    <param name="Виробник">Billie Eilish</param>
+    <param name="Лейбл">Interscope</param>
+    <param name="Рік видання">2021</param>
+    <param name="Носій інформації">Компакт-касета</param>
+    <param name="Жанр">Pop</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Коробка</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">17.0</width>
+      <height unit="cm">12.0</height>
+      <length unit="cm">9.0</length>
+    </dimensions>
+  </offer>
+  <offer id="c418-minecraft-volume-beta-617308074710" available="true">
+    <name>C418 – Minecraft Volume Beta (Cassette, Reissue)</name>
+    <name_ua>C418 – Minecraft Volume Beta (Cassette, Reissue)</name_ua>
+    <categoryId>153623236</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>617308074710</barcode>
+    <picture>https://balka-book.com/files/2025/07_13/18_44/u_files_store_7_5.jpg</picture>
+    <picture>https://balka-book.com/files/2025/07_13/18_44/u_files_store_7_6.jpg</picture>
+    <picture>https://balka-book.com/files/2025/07_13/18_44/u_files_store_7_7.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная компакт-кассета (Cassette)</b></p><p>Minecraft Volume Beta от C418 – музыка из вселенной Minecraft на кассете, которую выпустил лейбл Ghostly International в 2025 году. В треклисте 17 композиций: от короткой «Eleven» (1:05) до огромной «The End» более чем на 15 минут. Есть также «Alpha», «Aria Math», «Taswell», «Moog City 2», «Mellohi» и другие.</p><p>Это электронная музыка с оттенками эмбиента, чиптюна и IDM. Она подходит и для фонового прослушивания, и для внимательного погружения. Кассетный формат подчёркивает её медитативный характер: сторона A открывается треком «Ki», а сторона B завершается композицией «Intro». Подойдёт поклонникам игровых саундтреков и тем, кто собирает электронику на аналоговых носителях.</p><p>Треклист:<br>A1 - Ki<br>A2 - Alpha<br>A3 - Blind Spots<br>A4 - Mutation<br>A5 - Biome Fest<br>A6 - Aria Math<br>A7 - Taswell<br>B1 - Beginning 2<br>B2 - Moog City 2<br>B3 - The End<br>B4 - Kyoto<br>B5 - Chirp<br>B6 - Mellohi<br>B7 - Stal<br>B8 - Eleven<br>B9 - Far<br>B10 - Intro</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова компакт-касета (Cassette)</b></p><p>Minecraft Volume Beta від C418 – музика з всесвіту Minecraft на касеті, яку випустив лейбл Ghostly International у 2025 році. У треклисті 17 композицій: від короткої «Eleven» (1:05) до величезної «The End» на понад 15 хвилин. Є також «Alpha», «Aria Math», «Taswell», «Moog City 2», «Mellohi» та інші.</p><p>Це електронна музика з відтінками ембієнту, чиптюну та IDM. Вона годиться і для фонового слухання, і для уважного занурення. Касетний формат підкреслює її медитативний характер: сторона A відкривається треком «Ki», а сторона B завершується композицією «Intro». Підійде шанувальникам ігрових саундтреків і тим, хто збирає електроніку на аналогових носіях.</p><p>Треклист:<br>A1 - Ki<br>A2 - Alpha<br>A3 - Blind Spots<br>A4 - Mutation<br>A5 - Biome Fest<br>A6 - Aria Math<br>A7 - Taswell<br>B1 - Beginning 2<br>B2 - Moog City 2<br>B3 - The End<br>B4 - Kyoto<br>B5 - Chirp<br>B6 - Mellohi<br>B7 - Stal<br>B8 - Eleven<br>B9 - Far<br>B10 - Intro</p>]]></description_ua>
+    <keywords>C418 – Minecraft Volume Beta, C418 Minecraft Volume Beta, C418, Minecraft Volume Beta, Minecraft Volume Beta C418, C418 Minecraft Volume Beta на касеті, C418 на касеті, касета C418 Minecraft Volume Beta, C418 Minecraft Volume Beta касета, компакт-касета C418 Minecraft Volume Beta, C418 Minecraft Volume Beta компакт-касета, аудіокасета C418 Minecraft Volume Beta, C418 Minecraft Volume Beta аудіокасета, магнітофонна касета C418 Minecraft Volume Beta, C418 Minecraft Volume Beta магнітофонна касета, касета, компакт-касета, аудіокасета, магнітофонна касета, Сі418, Сі418 касета, Сі418 компакт-касета, c418, minecraft volume beta, ghostly international</keywords>
+    <keywords_ua>C418 – Minecraft Volume Beta, C418 Minecraft Volume Beta, C418, Minecraft Volume Beta, Minecraft Volume Beta C418, C418 Minecraft Volume Beta на касеті, C418 на касеті, касета C418 Minecraft Volume Beta, C418 Minecraft Volume Beta касета, компакт-касета C418 Minecraft Volume Beta, C418 Minecraft Volume Beta компакт-касета, аудіокасета C418 Minecraft Volume Beta, C418 Minecraft Volume Beta аудіокасета, магнітофонна касета C418 Minecraft Volume Beta, C418 Minecraft Volume Beta магнітофонна касета, касета, компакт-касета, аудіокасета, магнітофонна касета, Сі418, Сі418 касета, Сі418 компакт-касета, c418, minecraft volume beta, ghostly international</keywords_ua>
+    <param name="Виробник">C418</param>
+    <param name="Лейбл">Ghostly International</param>
+    <param name="Рік видання">2025</param>
+    <param name="Носій інформації">Компакт-касета</param>
+    <param name="Жанр">Electronic / Soundtrack</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Коробка</param>
+    <param name="Особливості видання">Coloured</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">17.0</width>
+      <height unit="cm">12.0</height>
+      <length unit="cm">9.0</length>
+    </dimensions>
+  </offer>
+  <offer id="djo-the-crux-deluxe-5056167182863" available="true">
+    <name>Djo – The Crux Deluxe (Cassette, Limited Edition)</name>
+    <name_ua>Djo – The Crux Deluxe (Cassette, Limited Edition)</name_ua>
+    <categoryId>153227710</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>5056167182863</barcode>
+    <picture>https://balka-book.com/files/2026/08_05/19_36/u_files_store_20_37.jpg</picture>
+    <picture>https://balka-book.com/files/2026/08_05/19_36/u_files_store_20_38.jpg</picture>
+    <picture>https://balka-book.com/files/2026/08_05/19_36/u_files_store_20_39.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная компакт-кассета (Cassette)</b></p><p>The Crux Deluxe – релиз исполнителя Djo, выпущенный на лейбле AWAL Recordings в 2026 году на кассетном носителе. Это расширенная Deluxe-версия релиза, которая заинтересует тех, кто следит за творчеством Djo и любит слушать новую музыку в физическом формате.</p><p>Стиль релиза – сочетание инди-рока и альтернативного попа с жанровыми чертами Pop и Rock. Такой звук хорошо подходит кассетному формату: он подчёркивает атмосферу, а прослушивание от начала до конца превращается в отдельный ритуал.</p><p>Компакт-кассета – это формат, который хочется держать в руках: обложка, коробочка, кнопка «Play» и сторона, которую нужно перевернуть. Если вы собираете кассеты или ищете новый способ слушать любимую музыку, это издание станет хорошим дополнением к вашей подборке.</p><p>Треклист: информация о списке треков в данных релиза отсутствует.</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова компакт-касета (Cassette)</b></p><p>The Crux Deluxe – реліз виконавця Djo, випущений на лейблі AWAL Recordings у 2026 році на касетному носії. Це розширена Deluxe-версія релізу, яка зацікавить тих, хто стежить за творчістю Djo і любить слухати нову музику у фізичному форматі.</p><p>Стиль релізу – поєднання інді-року та альтернативного попу з жанровими рисами Pop і Rock. Такий звук добре пасує до касетного формату: він підкреслює атмосферу, а прослуховування від початку до кінця стає окремим ритуалом.</p><p>Компакт-касета – це формат, який хочеться тримати в руках: обкладинка, коробочка, кнопка «Play» і сторона, яку треба перевернути. Якщо ви збираєте касети або шукаєте новий спосіб слухати улюблену музику, це видання стане гарним доповненням до вашої добірки.</p><p>Треклист: інформація про список треків у даних релізу відсутня.</p>]]></description_ua>
+    <keywords>Djo – The Crux Deluxe, Djo The Crux Deluxe, Djo, The Crux Deluxe, The Crux Deluxe Djo, Djo The Crux Deluxe на касеті, Djo на касеті, касета Djo The Crux Deluxe, Djo The Crux Deluxe касета, компакт-касета Djo The Crux Deluxe, Djo The Crux Deluxe компакт-касета, аудіокасета Djo The Crux Deluxe, Djo The Crux Deluxe аудіокасета, магнітофонна касета Djo The Crux Deluxe, Djo The Crux Deluxe магнітофонна касета, касета, компакт-касета, аудіокасета, магнітофонна касета, Джо, Джо касета, Джо компакт-касета, djo, the crux deluxe, awal recordings</keywords>
+    <keywords_ua>Djo – The Crux Deluxe, Djo The Crux Deluxe, Djo, The Crux Deluxe, The Crux Deluxe Djo, Djo The Crux Deluxe на касеті, Djo на касеті, касета Djo The Crux Deluxe, Djo The Crux Deluxe касета, компакт-касета Djo The Crux Deluxe, Djo The Crux Deluxe компакт-касета, аудіокасета Djo The Crux Deluxe, Djo The Crux Deluxe аудіокасета, магнітофонна касета Djo The Crux Deluxe, Djo The Crux Deluxe магнітофонна касета, касета, компакт-касета, аудіокасета, магнітофонна касета, Джо, Джо касета, Джо компакт-касета, djo, the crux deluxe, awal recordings</keywords_ua>
+    <param name="Виробник">Djo</param>
+    <param name="Лейбл">AWAL Recordings</param>
+    <param name="Рік видання">2026</param>
+    <param name="Носій інформації">Компакт-касета</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Коробка</param>
+    <param name="Особливості видання">Limited Edition</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">17.0</width>
+      <height unit="cm">12.0</height>
+      <length unit="cm">9.0</length>
+    </dimensions>
+  </offer>
+  <offer id="cigarettes-after-sex-affection-719034454764" available="true">
+    <name>Cigarettes After Sex – Affection (7", Vinyl)</name>
+    <name_ua>Cigarettes After Sex – Affection (7", Vinyl)</name_ua>
+    <categoryId>153227710</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>719034454764</barcode>
+    <picture>https://balka-book.com/files/2024/11_01/13_55/u_files_store_21_7.jpg</picture>
+    <picture>https://balka-book.com/files/2024/11_01/13_55/u_files_store_21_8.jpg</picture>
+    <picture>https://balka-book.com/files/2024/11_01/13_55/u_files_store_21_9.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Affection от Cigarettes After Sex — релиз 2017 года на лейбле Spanish Prayers, выходящий на виниле. Это хороший выбор для тех, кому ближе медленная, камерная музыка для вечеров и ночного прослушивания.</p><p>Стиль релиза — инди-рок с эфирным, мечтательным звучанием (Indie Rock, Ethereal). Ожидайте мягкую, воздушную атмосферу, спокойный темп и настроение, в котором хочется выключить свет и просто слушать.</p><p>Винил позволяет услышать эту музыку так, как её любят ценители аналогового звука: с тёплой подачей и ощутимым носителем в руках. Состояние конкретного экземпляра уточняйте у менеджера перед заказом.</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Affection від Cigarettes After Sex — реліз 2017 року на лейблі Spanish Prayers, що виходить на вінілі. Це гарний вибір для тих, кому ближча повільна, камерна музика для вечорів і нічного прослуховування.</p><p>Стиль релізу — інді-рок з ефірним, мрійливим звучанням (Indie Rock, Ethereal). Очікуйте м'яку, повітряну атмосферу, спокійний темп і настрій, у якому хочеться вимкнути світло та просто слухати.</p><p>Вініл дає змогу почути цю музику так, як її люблять колекціонери аналогового звуку: з теплою подачею та відчутним носієм у руках. Стан конкретного примірника уточнюйте в менеджера перед замовленням.</p>]]></description_ua>
+    <keywords>Cigarettes After Sex – Affection, Cigarettes After Sex Affection, Cigarettes After Sex, Affection, Affection Cigarettes After Sex, Cigarettes After Sex Affection на вінілі, Cigarettes After Sex на вінілі, вініл Cigarettes After Sex Affection, Cigarettes After Sex Affection вініл, платівка Cigarettes After Sex Affection, Cigarettes After Sex Affection платівка, вінілова платівка Cigarettes After Sex Affection, Cigarettes After Sex Affection вінілова платівка, вініл, платівка, вінілова платівка, Сігарет Афтер Секс, Сігарет Афтер Секс вініл, Сігарет Афтер Секс платівка, cigarettes after sex, affection, spanish prayers</keywords>
+    <keywords_ua>Cigarettes After Sex – Affection, Cigarettes After Sex Affection, Cigarettes After Sex, Affection, Affection Cigarettes After Sex, Cigarettes After Sex Affection на вінілі, Cigarettes After Sex на вінілі, вініл Cigarettes After Sex Affection, Cigarettes After Sex Affection вініл, платівка Cigarettes After Sex Affection, Cigarettes After Sex Affection платівка, вінілова платівка Cigarettes After Sex Affection, Cigarettes After Sex Affection вінілова платівка, вініл, платівка, вінілова платівка, Сігарет Афтер Секс, Сігарет Афтер Секс вініл, Сігарет Афтер Секс платівка, cigarettes after sex, affection, spanish prayers</keywords_ua>
+    <param name="Виробник">Cigarettes After Sex</param>
+    <param name="Лейбл">Spanish Prayers</param>
+    <param name="Рік видання">2017</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Rock / Indie Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="gojira-magma-016861747916" available="true">
+    <name>Gojira – Magma (LP, Vinyl)</name>
+    <name_ua>Gojira – Magma (LP, Vinyl)</name_ua>
+    <categoryId>153227710</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>016861747916</barcode>
+    <picture>https://balka-book.com/files/2021/08_11/18_01/u_files_store_37_70524.jpg</picture>
+    <picture>https://balka-book.com/files/2025/09_30/13_58/u_files_store_1_2430239.jpg</picture>
+    <picture>https://balka-book.com/files/2025/09_30/13_58/u_files_store_1_2430241.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Magma — альбом Gojira, изданный на виниле в 2016 году лейблом Roadrunner Records. Десять треков разделены поровну: пять на стороне A и пять на стороне B. От The Shooting Star до Liberation альбом слушается как единая история, в которую лучше погружаться без переключения треков.</p><p>Стиль релиза — death metal с прогрессивным металлическим подходом. Это тяжёлые риффы, более сложная структура композиций и плотная атмосфера, которую приятно слушать именно с большого конверта и чёрного винила. Пластинка подойдёт и поклонникам Gojira, и тем, кто собирает подборку современного тяжёлого рока на аналоговом носителе.</p><p>A1 - The Shooting Star<br>A2 - Silvera<br>A3 - The Cell<br>A4 - Stranded<br>A5 - Yellow Stone<br>B1 - Magma<br>B2 - Pray<br>B3 - Only Pain<br>B4 - Low Lands<br>B5 - Liberation</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Magma — альбом Gojira, виданий на вінілі у 2016 році лейблом Roadrunner Records. Десять треків розділені порівну: п'ять на стороні A і п'ять на стороні B. Від The Shooting Star до Liberation альбом слухається як єдина історія, до якої найкраще занурюватися без перемикання треків.</p><p>Стиль релізу — death metal із прогресивним металевим підходом. Це важкі рифи, складніша структура композицій і густа атмосфера, яку приємно слухати саме на великому конверті й чорному вінілі. Платівка підійде і шанувальникам Gojira, і тим, хто будує добірку сучасного важкого року на аналоговому носії.</p><p>A1 - The Shooting Star<br>A2 - Silvera<br>A3 - The Cell<br>A4 - Stranded<br>A5 - Yellow Stone<br>B1 - Magma<br>B2 - Pray<br>B3 - Only Pain<br>B4 - Low Lands<br>B5 - Liberation</p>]]></description_ua>
+    <keywords>Gojira – Magma, Gojira Magma, Gojira, Magma, Magma Gojira, Gojira Magma на вінілі, Gojira на вінілі, вініл Gojira Magma, Gojira Magma вініл, платівка Gojira Magma, Gojira Magma платівка, вінілова платівка Gojira Magma, Gojira Magma вінілова платівка, вініл, платівка, вінілова платівка, Годжира, Годжира вініл, Годжира платівка, gojira, magma, roadranner records</keywords>
+    <keywords_ua>Gojira – Magma, Gojira Magma, Gojira, Magma, Magma Gojira, Gojira Magma на вінілі, Gojira на вінілі, вініл Gojira Magma, Gojira Magma вініл, платівка Gojira Magma, Gojira Magma платівка, вінілова платівка Gojira Magma, Gojira Magma вінілова платівка, вініл, платівка, вінілова платівка, Годжира, Годжира вініл, Годжира платівка, gojira, magma, roadranner records</keywords_ua>
+    <param name="Виробник">Gojira</param>
+    <param name="Лейбл">Roadranner Records</param>
+    <param name="Рік видання">2016</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="nelson-riddle-lolita-8719039000715" available="true">
+    <name>Nelson Riddle – Lolita (LP, Vinyl, Reissue, Remastered)</name>
+    <name_ua>Nelson Riddle – Lolita (LP, Vinyl, Reissue, Remastered)</name_ua>
+    <categoryId>153623236</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>8719039000715</barcode>
+    <picture>https://balka-book.com/files/2021/10_22/14_45/u_files_store_37_72120.jpg</picture>
+    <picture>https://balka-book.com/files/2025/10_12/17_35/u_files_store_1_2468873.png</picture>
+    <picture>https://balka-book.com/files/2025/10_12/17_35/u_files_store_1_2468875.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>«Lolita» — музыка Nelson Riddle к фильму «Лолита», выпущенная на лейбле Vinyl Passion в 2016 году. Названия треков отсылают к сюжету: «Quilty's Theme», «Arrival In Town», «Discovery Of A Diary», «Humbert Contemplates Killing Me». Слушаешь и как будто листаешь кадры. Главная мелодия, Love Theme From Lolita, звучит на пластинке несколько раз в разных версиях.</p><p>Жанр — джаз на стыке с саундтреком и лёгкой оркестровой музыкой (Stage &amp; Screen, Easy Listening, Score). Здесь есть лиричные темы, танцевальные номера вроде «School Dance» и «Lolita Ya Ya», а также камерные эпизоды, написанные под настроение конкретных сцен. Вторую сторону дополняют бонус-треки Nelson Riddle &amp; His Orchestra: темы из телесериалов «Route 66», «Naked City», «The Untouchables» и тема из фильма «The Proud Ones».</p><p>Издание 2016 года — удобный способ добавить в коллекцию классический оркестровый саундтрек на виниле. Для поклонников киномузыки, джазовых аранжировок и винтажного оркестрового звучания. Перед отправкой пластинку проверяем и аккуратно упаковываем.</p><p>Треклист:<br>A1 - Love Theme From Lolita<br>A2 - Quilty's Theme<br>A3 - Arrival In Town<br>A4 - Lolita Ya Ya<br>A5 - Love Theme From Lolita<br>A6 - Humbert Contemplates Killing Me<br>A7 - Discovery Of A Diary<br>A8 - Two Beat Society<br>B1 - Thoughts Of Lolita<br>B2 - School Dance<br>B3 - Mother And Humbert At Dinner<br>B4 - Love Theme From Lolita<br>B5 - Lolita Ya Ya (Single Version)<br>B6 - Route 66 Theme<br>B7 - Naked City Theme<br>B8 - The Untouchables<br>B9 - Theme From "The Proud Ones"</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>«Lolita» — музика Nelson Riddle до фільму «Лоліта», видана на лейблі Vinyl Passion у 2016 році. Назви треків відсилають до сюжету: «Quilty's Theme», «Arrival In Town», «Discovery Of A Diary», «Humbert Contemplates Killing Me». Слухаєш і ніби гортаєш кадри. Центральна мелодія, Love Theme From Lolita, звучить на платівці кілька разів у різних версіях.</p><p>Жанр — джаз на межі з саундтреком і легкою оркестровою музикою (Stage &amp; Screen, Easy Listening, Score). Тут є ліричні теми, танцювальні номери на кшталт «School Dance» та «Lolita Ya Ya», а також камерні епізоди, написані під настрій конкретних сцен. Другу сторону доповнюють бонус-треки Nelson Riddle &amp; His Orchestra: теми з телесеріалів «Route 66», «Naked City», «The Untouchables» і теми з фільму «The Proud Ones».</p><p>Видання 2016 року — зручний спосіб додати до колекції класичний оркестровий саундтрек у вінілі. Для шанувальників кіномузики, джазових аранжувань і вінтажного оркестрового звучання. Перед відправкою платівку перевіряємо й акуратно пакуємо.</p><p>Треклист:<br>A1 - Love Theme From Lolita<br>A2 - Quilty's Theme<br>A3 - Arrival In Town<br>A4 - Lolita Ya Ya<br>A5 - Love Theme From Lolita<br>A6 - Humbert Contemplates Killing Me<br>A7 - Discovery Of A Diary<br>A8 - Two Beat Society<br>B1 - Thoughts Of Lolita<br>B2 - School Dance<br>B3 - Mother And Humbert At Dinner<br>B4 - Love Theme From Lolita<br>B5 - Lolita Ya Ya (Single Version)<br>B6 - Route 66 Theme<br>B7 - Naked City Theme<br>B8 - The Untouchables<br>B9 - Theme From "The Proud Ones"</p>]]></description_ua>
+    <keywords>Nelson Riddle – Lolita, Nelson Riddle Lolita, Nelson Riddle, Lolita, Lolita Nelson Riddle, Nelson Riddle Lolita на вінілі, Nelson Riddle на вінілі, вініл Nelson Riddle Lolita, Nelson Riddle Lolita вініл, платівка Nelson Riddle Lolita, Nelson Riddle Lolita платівка, вінілова платівка Nelson Riddle Lolita, Nelson Riddle Lolita вінілова платівка, вініл, платівка, вінілова платівка, Нельсон Рідл, Нельсон Рідл вініл, Нельсон Рідл платівка, nelson riddle, lolita, vinyl passion</keywords>
+    <keywords_ua>Nelson Riddle – Lolita, Nelson Riddle Lolita, Nelson Riddle, Lolita, Lolita Nelson Riddle, Nelson Riddle Lolita на вінілі, Nelson Riddle на вінілі, вініл Nelson Riddle Lolita, Nelson Riddle Lolita вініл, платівка Nelson Riddle Lolita, Nelson Riddle Lolita платівка, вінілова платівка Nelson Riddle Lolita, Nelson Riddle Lolita вінілова платівка, вініл, платівка, вінілова платівка, Нельсон Рідл, Нельсон Рідл вініл, Нельсон Рідл платівка, nelson riddle, lolita, vinyl passion</keywords_ua>
+    <param name="Виробник">Nelson Riddle</param>
+    <param name="Лейбл">Vinyl Passion</param>
+    <param name="Рік видання">2016</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Jazz, Soundtrack, Easy Listening</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="tkay-maidza-last-year-was-weird-vol-3-191400039216" available="true">
+    <name>Tkay Maidza – Last Year Was Weird, Vol. 3 (LP, Vinyl)</name>
+    <name_ua>Tkay Maidza – Last Year Was Weird, Vol. 3 (LP, Vinyl)</name_ua>
+    <categoryId>153279478</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>191400039216</barcode>
+    <picture>https://balka-book.com/files/2024/11_08/16_05/u_files_store_21_13.jpg</picture>
+    <picture>https://balka-book.com/files/2026/02_11/13_29/u_files_store_1_2768614.png</picture>
+    <picture>https://balka-book.com/files/2024/11_08/16_05/u_files_store_21_14.jpg</picture>
+    <picture>https://balka-book.com/files/2026/02_11/13_29/u_files_store_1_2768616.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Last Year Was Weird, Vol. 3 — релиз Tkay Maidza, вышедший в 2021 году на лейбле 4AD. Название указывает на то, что это третья часть серии Last Year Was Weird. Восемь треков распределены между двумя сторонами: от открывающего «Eden» до финального «Breathe». Слушать всё это лучше именно с иглы, от начала до конца стороны.</p><p>Музыка сочетает поп и хип-хоп, а также ощущение современного R&B и поп-рэпа. В ней есть ритм, легко запоминающиеся мелодии и энергия, которая подходит и для вечернего прослушивания, и для громкого плейлиста дома. Виниловый формат добавляет звуку глубины, а большая обложка и пластинка в руках возвращают медленное, внимательное слушание. Это хороший выбор для тех, кто собирает современный поп и хип-хоп на виниле.</p><p>Треклист:<br>A1 - Eden<br>A2 - Onto Me<br>A3 - So Cold<br>A4 - Syrup<br>B1 - Kim<br>B2 - High Beams<br>B3 - Cashmere<br>B4 - Breathe</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Last Year Was Weird, Vol. 3 — реліз Tkay Maidza, що вийшов 2021 року на лейблі 4AD. Назва вказує на те, що це третя частина серії Last Year Was Weird. Вісім треків розподілені між двома сторонами: від відкривального «Eden» до фінального «Breathe». Слухати все це найкраще саме з голки, від початку до кінця сторони.</p><p>Музика поєднує поп і хіп-хоп, а також відчуття сучасного R&B та поп-репу. У ній є ритм, мелодії, які легко запам'ятати, і енергія, що підходить і для вечірнього прослуховування, і для голосного плейлиста вдома. Вініловий формат додає звуку глибини, а велика обкладинка та платівка у руках повертають повільне, уважне слухання. Це хороший вибір для тих, хто збирає сучасний поп і хіп-хоп на вінілі.</p><p>Треклист:<br>A1 - Eden<br>A2 - Onto Me<br>A3 - So Cold<br>A4 - Syrup<br>B1 - Kim<br>B2 - High Beams<br>B3 - Cashmere<br>B4 - Breathe</p>]]></description_ua>
+    <keywords>Tkay Maidza – Last Year Was Weird, Vol. 3, Tkay Maidza Last Year Was Weird, Vol. 3, Tkay Maidza, Last Year Was Weird, Vol. 3, Last Year Was Weird, Vol. 3 Tkay Maidza, Tkay Maidza Last Year Was Weird, Vol. 3 на вінілі, Tkay Maidza на вінілі, вініл Tkay Maidza Last Year Was Weird, Vol. 3, Tkay Maidza Last Year Was Weird, Vol. 3 вініл, платівка Tkay Maidza Last Year Was Weird, Vol. 3, Tkay Maidza Last Year Was Weird, Vol. 3 платівка, вінілова платівка Tkay Maidza Last Year Was Weird, Vol. 3, Tkay Maidza Last Year Was Weird, Vol. 3 вінілова платівка, вініл, платівка, вінілова платівка, Ткей Майдза, Ткей Майдза вініл, Ткей Майдза платівка, tkay maidza, last year was weird, vol. 3, 4ad</keywords>
+    <keywords_ua>Tkay Maidza – Last Year Was Weird, Vol. 3, Tkay Maidza Last Year Was Weird, Vol. 3, Tkay Maidza, Last Year Was Weird, Vol. 3, Last Year Was Weird, Vol. 3 Tkay Maidza, Tkay Maidza Last Year Was Weird, Vol. 3 на вінілі, Tkay Maidza на вінілі, вініл Tkay Maidza Last Year Was Weird, Vol. 3, Tkay Maidza Last Year Was Weird, Vol. 3 вініл, платівка Tkay Maidza Last Year Was Weird, Vol. 3, Tkay Maidza Last Year Was Weird, Vol. 3 платівка, вінілова платівка Tkay Maidza Last Year Was Weird, Vol. 3, Tkay Maidza Last Year Was Weird, Vol. 3 вінілова платівка, вініл, платівка, вінілова платівка, Ткей Майдза, Ткей Майдза вініл, Ткей Майдза платівка, tkay maidza, last year was weird, vol. 3, 4ad</keywords_ua>
+    <param name="Виробник">Tkay Maidza</param>
+    <param name="Лейбл">4AD</param>
+    <param name="Рік видання">2021</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Hip Hop / Pop</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="smashing-pumpkins-gish-5099990959615" available="true">
+    <name>Smashing Pumpkins – Gish (LP, Vinyl, Gatefold, Reissue, Remastered)</name>
+    <name_ua>Smashing Pumpkins – Gish (LP, Vinyl, Gatefold, Reissue, Remastered)</name_ua>
+    <categoryId>153227710</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>5099990959615</barcode>
+    <picture>https://balka-book.com/files/2025/07_23/16_17/u_files_store_50_8.jpg</picture>
+    <picture>https://balka-book.com/files/2025/07_23/16_17/u_files_store_50_9.jpg</picture>
+    <picture>https://balka-book.com/files/2025/07_23/16_17/u_files_store_50_10.jpg</picture>
+    <picture>https://balka-book.com/files/2025/07_23/16_17/u_files_store_50_11.jpg</picture>
+    <picture>https://balka-book.com/files/2025/07_23/16_17/u_files_store_50_12.jpg</picture>
+    <picture>https://balka-book.com/files/2025/07_23/16_18/u_files_store_50_13.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Gish — дебютный альбом американской группы Smashing Pumpkins из Чикаго, с которого началась история одной из самых узнаваемых рок-групп 90-х. Это издание на виниле вышло на лейбле Virgin в 2021 году.</p><p>Это гитарный рок, в котором много драйва и настроения. Пластинку открывает «I Am One», а на стороне B вас ждут «Tristessa», «Window Paine» и «I'm Going Crazy». Альбом приятно слушать от первого до последнего трека.</p><p>Пластинка разделена на две стороны: пять треков на стороне A и шесть на стороне B. Это удобно, если вы любите слушать музыку «по-настоящему»: достать диск, опустить иглу и погрузиться в альбом. Издание 2021 года подойдёт и для вашей коллекции, и для ежедневного прослушивания.</p><p>A1 - I Am One<br>A2 - Siva<br>A3 - Rhinoceros<br>A4 - Bury Me<br>A5 - Crush<br>B1 - Suffer<br>B2 - Snail<br>B3 - Tristessa<br>B4 - Window Paine<br>B5 - Daydream<br>B6 - I'm Going Crazy</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Gish — дебютний альбом американського гурту Smashing Pumpkins із Чикаго, з якого почалася історія однієї з найвпізнаваніших рок-груп 90-х. Це видання на вінілі вийшло на лейблі Virgin у 2021 році.</p><p>Це гітарний рок, у якому багато драйву й настрою. Платівку відкриває «I Am One», а на стороні B на вас чекають «Tristessa», «Window Paine» та «I'm Going Crazy». Альбом приємно слухати від першого до останнього треку.</p><p>Платівка поділена на дві сторони: п'ять треків на стороні A і шість на стороні B. Це зручно, якщо ви любите слухати музику «по-справжньому»: дістати диск, поставити голку й заглибитися в альбом. Видання 2021 року підійде і для вашої колекції, і для щоденного прослуховування.</p><p>A1 - I Am One<br>A2 - Siva<br>A3 - Rhinoceros<br>A4 - Bury Me<br>A5 - Crush<br>B1 - Suffer<br>B2 - Snail<br>B3 - Tristessa<br>B4 - Window Paine<br>B5 - Daydream<br>B6 - I'm Going Crazy</p>]]></description_ua>
+    <keywords>Smashing Pumpkins – Gish, Smashing Pumpkins Gish, Smashing Pumpkins, Gish, Gish Smashing Pumpkins, Smashing Pumpkins Gish на вінілі, Smashing Pumpkins на вінілі, вініл Smashing Pumpkins Gish, Smashing Pumpkins Gish вініл, платівка Smashing Pumpkins Gish, Smashing Pumpkins Gish платівка, вінілова платівка Smashing Pumpkins Gish, Smashing Pumpkins Gish вінілова платівка, вініл, платівка, вінілова платівка, Смашинг Пампкінс, Смашинг Пампкінс вініл, Смашинг Пампкінс платівка, smashing pumpkins, gish, virgin</keywords>
+    <keywords_ua>Smashing Pumpkins – Gish, Smashing Pumpkins Gish, Smashing Pumpkins, Gish, Gish Smashing Pumpkins, Smashing Pumpkins Gish на вінілі, Smashing Pumpkins на вінілі, вініл Smashing Pumpkins Gish, Smashing Pumpkins Gish вініл, платівка Smashing Pumpkins Gish, Smashing Pumpkins Gish платівка, вінілова платівка Smashing Pumpkins Gish, Smashing Pumpkins Gish вінілова платівка, вініл, платівка, вінілова платівка, Смашинг Пампкінс, Смашинг Пампкінс вініл, Смашинг Пампкінс платівка, smashing pumpkins, gish, virgin</keywords_ua>
+    <param name="Виробник">Smashing Pumpkins</param>
+    <param name="Лейбл">Virgin</param>
+    <param name="Рік видання">2021</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="n-e-r-d-live-at-the-babylon-803341462182" available="true">
+    <name>N*E*R*D – Live At The Babylon (2LP, Vinyl)</name>
+    <name_ua>N*E*R*D – Live At The Babylon (2LP, Vinyl)</name_ua>
+    <categoryId>153279478</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>803341462182</barcode>
+    <picture>https://balka-book.com/files/2022/01_16/14_14/u_files_store_37_98818.jpg</picture>
+    <picture>https://balka-book.com/files/2022/01_16/14_14/u_files_store_37_98819.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Live At The Babylon – концертный релиз N*E*R*D, выпущенный на виниле в 2018 году. Это живой звук группы: треки из выступления идут один за другим, а между ними звучат интерлюдии. Именно они создают ощущение настоящего концерта.</p><p>В треклисте есть «Preservation», «Fly Or Die», «Brain», «She Wants To Move», «Provider», «Maybe», «Breakout», «Bobby James», «Rockstar», «Thrasher» и «Lapdance». N*E*R*D известны сочетанием хип-хопа и рок-энергии, и здесь эти два направления звучат в живом исполнении.</p><p>Четыре стороны (A–D) позволяют слушать концерт в классическом виниловом формате: ставите иглу, переворачиваете пластинку и возвращаетесь к живому драйву. Хороший выбор для тех, кто любит слушать альбомы целиком, а не отдельные треки.</p><p>Треклист:<br>A1 - Preservation<br>A2 - Interlude<br>A3 - Fly Or Die<br>A4 - Brain<br>B1 - Interlude<br>B2 - She Wants To Move<br>B3 - Provider<br>B4 - Maybe<br>C1 - Breakout<br>C2 - Bobby James<br>C3 - Interlude<br>C4 - Rockstar<br>D1 - Interlude<br>D2 - Thrasher<br>D3 - Interlude<br>D4 - Lapdance</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Live At The Babylon – концертний реліз N*E*R*D, виданий на вінілі у 2018 році. Це живий звук гурту: треки з виступу йдуть один за одним, а між ними звучать інтерлюдії. Саме вони створюють відчуття справжнього концерту.</p><p>У треклисті є «Preservation», «Fly Or Die», «Brain», «She Wants To Move», «Provider», «Maybe», «Breakout», «Bobby James», «Rockstar», «Thrasher» і «Lapdance». N*E*R*D відомі сумішшю хіп-хопу та рок-енергії, і тут ці два напрямки звучать у живому виконанні.</p><p>Чотири сторони (A–D) дають змогу слухати концерт у класичному вініловому форматі: ставите голку, перевертаєте платівку й повертаєтеся до живого драйву. Хороший вибір для тих, хто любить слухати альбоми повністю, а не окремі треки.</p><p>Треклист:<br>A1 - Preservation<br>A2 - Interlude<br>A3 - Fly Or Die<br>A4 - Brain<br>B1 - Interlude<br>B2 - She Wants To Move<br>B3 - Provider<br>B4 - Maybe<br>C1 - Breakout<br>C2 - Bobby James<br>C3 - Interlude<br>C4 - Rockstar<br>D1 - Interlude<br>D2 - Thrasher<br>D3 - Interlude<br>D4 - Lapdance</p>]]></description_ua>
+    <keywords>N*E*R*D – Live At The Babylon, N*E*R*D Live At The Babylon, N*E*R*D, Live At The Babylon, Live At The Babylon N*E*R*D, N*E*R*D Live At The Babylon на вінілі, N*E*R*D на вінілі, вініл N*E*R*D Live At The Babylon, N*E*R*D Live At The Babylon вініл, платівка N*E*R*D Live At The Babylon, N*E*R*D Live At The Babylon платівка, вінілова платівка N*E*R*D Live At The Babylon, N*E*R*D Live At The Babylon вінілова платівка, вініл, платівка, вінілова платівка, Нерд, Нерд вініл, Нерд платівка, n*e*r*d, live at the babylon</keywords>
+    <keywords_ua>N*E*R*D – Live At The Babylon, N*E*R*D Live At The Babylon, N*E*R*D, Live At The Babylon, Live At The Babylon N*E*R*D, N*E*R*D Live At The Babylon на вінілі, N*E*R*D на вінілі, вініл N*E*R*D Live At The Babylon, N*E*R*D Live At The Babylon вініл, платівка N*E*R*D Live At The Babylon, N*E*R*D Live At The Babylon платівка, вінілова платівка N*E*R*D Live At The Babylon, N*E*R*D Live At The Babylon вінілова платівка, вініл, платівка, вінілова платівка, Нерд, Нерд вініл, Нерд платівка, n*e*r*d, live at the babylon</keywords_ua>
+    <param name="Виробник">N*E*R*D</param>
+    <param name="Рік видання">2018</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Hip Hop / Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">2</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="thom-yorke-not-the-news-rmx-191404099216" available="true">
+    <name>Thom Yorke – Not The News Rmx (LP, Vinyl, Limited Edition)</name>
+    <name_ua>Thom Yorke – Not The News Rmx (LP, Vinyl, Limited Edition)</name_ua>
+    <categoryId>153256936</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>191404099216</barcode>
+    <picture>https://balka-book.com/files/2026/02_02/11_45/u_files_store_21_5.jpg</picture>
+    <picture>https://balka-book.com/files/2026/02_02/11_45/u_files_store_21_6.jpg</picture>
+    <picture>https://balka-book.com/files/2026/02_02/11_45/u_files_store_21_7.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Thom Yorke, известный как солист Radiohead, в релизе Not The News Rmx отдаёт свой трек на переосмысление трём артистам: Mark Pritchard, Equiknoxx и Clark. Пластинку 2019 года выпустил лейбл XL Recordings. На первой стороне звучит Extendo Mix, дальше идут три ремикса, и у каждого свой характер.</p><p>Звучание здесь электронное: от электро до экспериментальных и IDM-ходов. Знакомый материал получает новую ритмику, фактуру и настроение. Это интересный выбор для тех, кто любит, когда песня предстаёт в разных аранжировках. Винил позволяет услышать эти электронные детали в тёплом аналоговом звучании.</p><p>Четыре трека на двух сторонах делают пластинку компактной и цельной. Её удобно слушать от начала до конца, а потом ставить снова. Это хорошее дополнение к подборке электроники и к коллекции фанатов Thom Yorke и Radiohead.</p><p>Треклист:<br>A1 - Not The News (Extendo Mix)<br>A2 - Not The News (Mark Pritchard Remix)<br>B1 - Not The News (Equiknoxx Remix)<br>B2 - Not The News (Clark Remix)</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Thom Yorke, відомий як соліст Radiohead, у релізі Not The News Rmx віддає свій трек на переосмислення трьом артистам: Mark Pritchard, Equiknoxx та Clark. Платівку 2019 року випустив лейбл XL Recordings. На першій стороні грає Extendo Mix, далі три ремікси, кожен зі своїм характером.</p><p>Звучання тут електронне: від електро до експериментальних і IDM-ходів. Знайомий матеріал отримує нову ритміку, фактуру і настрій. Це цікавий вибір для тих, хто любить, коли пісня постає в різних аранжуваннях. Вініл дає змогу почути ці електронні деталі в теплому аналоговому звучанні.</p><p>Чотири треки на двох сторонах роблять платівку компактною і цілісною. Її зручно слухати від початку до кінця, а потім ставити знову. Це гарне доповнення до добірки електроніки та до колекції фанів Thom Yorke і Radiohead.</p><p>Треклист:<br>A1 - Not The News (Extendo Mix)<br>A2 - Not The News (Mark Pritchard Remix)<br>B1 - Not The News (Equiknoxx Remix)<br>B2 - Not The News (Clark Remix)</p>]]></description_ua>
+    <keywords>Thom Yorke – Not The News Rmx, Thom Yorke Not The News Rmx, Thom Yorke, Not The News Rmx, Not The News Rmx Thom Yorke, Thom Yorke Not The News Rmx на вінілі, Thom Yorke на вінілі, вініл Thom Yorke Not The News Rmx, Thom Yorke Not The News Rmx вініл, платівка Thom Yorke Not The News Rmx, Thom Yorke Not The News Rmx платівка, вінілова платівка Thom Yorke Not The News Rmx, Thom Yorke Not The News Rmx вінілова платівка, вініл, платівка, вінілова платівка, Том Йорк, Том Йорк вініл, Том Йорк платівка, thom yorke, not the news rmx, xl recordings</keywords>
+    <keywords_ua>Thom Yorke – Not The News Rmx, Thom Yorke Not The News Rmx, Thom Yorke, Not The News Rmx, Not The News Rmx Thom Yorke, Thom Yorke Not The News Rmx на вінілі, Thom Yorke на вінілі, вініл Thom Yorke Not The News Rmx, Thom Yorke Not The News Rmx вініл, платівка Thom Yorke Not The News Rmx, Thom Yorke Not The News Rmx платівка, вінілова платівка Thom Yorke Not The News Rmx, Thom Yorke Not The News Rmx вінілова платівка, вініл, платівка, вінілова платівка, Том Йорк, Том Йорк вініл, Том Йорк платівка, thom yorke, not the news rmx, xl recordings</keywords_ua>
+    <param name="Виробник">Thom Yorke</param>
+    <param name="Лейбл">XL Recordings</param>
+    <param name="Рік видання">2019</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Electronic</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <param name="Особливості видання">Limited Edition</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="placebo-meds-5056167110460" available="true">
+    <name>Placebo – Meds (LP, Vinyl, Gatefold, Reissue)</name>
+    <name_ua>Placebo – Meds (LP, Vinyl, Gatefold, Reissue)</name_ua>
+    <categoryId>153227710</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>5056167110460</barcode>
+    <picture>https://balka-book.com/files/2024/11_06/13_15/u_files_store_21_12.jpg</picture>
+    <picture>https://balka-book.com/files/2024/11_06/13_15/u_files_store_21_13.jpg</picture>
+    <picture>https://balka-book.com/files/2024/11_06/13_15/u_files_store_21_14.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Meds от Placebo в издании лейбла Elevator Music 2019 года. Это альбом из тринадцати треков: от заглавной «Meds» и «Infra-Red» до «Space Monkey», «Because I Want You» и финальной «Song To Say Goodbye». На каждой стороне по шесть-семь композиций, так что слушать можно без спешки, переходя от одной сцены к другой.</p><p>Стиль: альтернативный рок. В нём гитарное напряжение, выразительный вокал и настроение, которое цепляет с первых минут. На виниле такой звук особенно благодарно слушать: внимательно, с начала стороны и до последней дорожки. Пластинка станет яркым акцентом в вашей подборке альтернативного рока.</p><p>Треклист:<br>Сторона A<br>A1 - Meds<br>A2 - Infra-Red<br>A3 - Drag<br>A4 - Space Monkey<br>A5 - Follow The Cops Back Home<br>A6 - Post Blue<br>A7 - Because I Want You<br>Сторона B<br>B1 - Blind<br>B2 - Pierrot The Clown<br>B3 - Broken Promise<br>B4 - One Of A Kind<br>B5 - In The Cold Light Of Morning<br>B6 - Song To Say Goodbye</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Meds від Placebo у виданні лейбла Elevator Music 2019 року. Це альбом із тринадцяти треків: від заголовної «Meds» і «Infra-Red» до «Space Monkey», «Because I Want You» та фінальної «Song To Say Goodbye». На кожній стороні по шість-сім композицій, тож слухати можна без поспіху, переходячи від однієї сцени до іншої.</p><p>Стиль: альтернативний рок. У ньому гітарна напруга, виразний вокал і настрій, який чіпляє з перших хвилин. На вінілі такий звук особливо вдячно слухати: уважно, від початку сторони й до останньої доріжки. Платівка стане яскравим акцентом у вашій добірці альтернативного року.</p><p>Треклист:<br>Сторона A<br>A1 - Meds<br>A2 - Infra-Red<br>A3 - Drag<br>A4 - Space Monkey<br>A5 - Follow The Cops Back Home<br>A6 - Post Blue<br>A7 - Because I Want You<br>Сторона B<br>B1 - Blind<br>B2 - Pierrot The Clown<br>B3 - Broken Promise<br>B4 - One Of A Kind<br>B5 - In The Cold Light Of Morning<br>B6 - Song To Say Goodbye</p>]]></description_ua>
+    <keywords>Placebo – Meds, Placebo Meds, Placebo, Meds, Meds Placebo, Placebo Meds на вінілі, Placebo на вінілі, вініл Placebo Meds, Placebo Meds вініл, платівка Placebo Meds, Placebo Meds платівка, вінілова платівка Placebo Meds, Placebo Meds вінілова платівка, вініл, платівка, вінілова платівка, Плейсбо, Плейсбо вініл, Плейсбо платівка, placebo, meds, elevator music</keywords>
+    <keywords_ua>Placebo – Meds, Placebo Meds, Placebo, Meds, Meds Placebo, Placebo Meds на вінілі, Placebo на вінілі, вініл Placebo Meds, Placebo Meds вініл, платівка Placebo Meds, Placebo Meds платівка, вінілова платівка Placebo Meds, Placebo Meds вінілова платівка, вініл, платівка, вінілова платівка, Плейсбо, Плейсбо вініл, Плейсбо платівка, placebo, meds, elevator music</keywords_ua>
+    <param name="Виробник">Placebo</param>
+    <param name="Лейбл">Elevator Music</param>
+    <param name="Рік видання">2019</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="marilyn-monroe-the-very-best-of-marilyn-monroe-8436559469876" available="true">
+    <name>Marilyn Monroe – The Very Best Of Marilyn Monroe (LP, Vinyl)</name>
+    <name_ua>Marilyn Monroe – The Very Best Of Marilyn Monroe (LP, Vinyl)</name_ua>
+    <categoryId>153623236</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>8436559469876</barcode>
+    <picture>https://balka-book.com/files/2024/06_21/12_20/u_files_store_21_15.jpg</picture>
+    <picture>https://balka-book.com/files/2024/06_21/12_20/u_files_store_21_16.jpg</picture>
+    <picture>https://balka-book.com/files/2024/06_21/12_20/u_files_store_21_17.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>The Very Best Of Marilyn Monroe — сборник из 19 композиций в исполнении Мэрилин Монро, выпущенный лейблом WaxTime в 2023 году. В трек-листе есть «I Wanna Be Loved By You», «Diamonds Are A Girl's Best Friend», «Some Like It Hot», «The River Of No Return» и «My Heart Belongs To Daddy». Вторую сторону завершает «Happy Birthday Mr. President / Thanks For The Memory».</p><p>Это подборка вокальных номеров в духе сцены и кино: лёгких, кокетливых, с голливудским шармом. Пластинка подойдёт тем, кто любит классические шлягеры, мюзиклы и саундтреки. Виниловое издание позволяет услышать эти песни в оригинальном формате, с тёплым аналоговым звучанием и большой обложкой. Девять треков на стороне A и десять на стороне B удобно слушать от начала до конца.</p><p>A1 - I Wanna Be Loved By You<br>A2 - You'd Be Surprised<br>A3 - I'm Through With Love<br>A4 - Do It Again<br>A5 - Some Like It Hot<br>A6 - Running Wild<br>A7 - After You Get What You Want You Won't Want It<br>A8 - Let's Make Love<br>A9 - My Heart Belongs To Daddy<br>B1 - Diamonds Are A Girl's Best Friend<br>B2 - The River Of No Return<br>B3 - A Fine Romance<br>B4 - One Silver Dollar<br>B5 - Specialization<br>B6 - Incurably Romantic<br>B7 - Kiss<br>B8 - I'm Gonna File My Claim<br>B9 - Every Baby Needs A Da Da Daddy<br>B10 - Happy Birthday Mr. President / Thanks For The Memory</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>The Very Best Of Marilyn Monroe — збірка з 19 композицій у виконанні Мерилін Монро, випущена лейблом WaxTime у 2023 році. У треклисті є «I Wanna Be Loved By You», «Diamonds Are A Girl's Best Friend», «Some Like It Hot», «The River Of No Return» і «My Heart Belongs To Daddy». Завершує другу сторону «Happy Birthday Mr. President / Thanks For The Memory».</p><p>Це добірка вокальних номерів у дусі сцени й кіно: легких, кокетливих, з голлівудським шармом. Платівка підійде тим, хто любить класичні шлягери, мюзикли та саундтреки. Вінілове видання дає змогу послухати ці пісні в оригінальному форматі, з теплим аналоговим звучанням і великою обкладинкою. Дев'ять треків на стороні A і десять на стороні B зручно слухати від початку до кінця.</p><p>A1 - I Wanna Be Loved By You<br>A2 - You'd Be Surprised<br>A3 - I'm Through With Love<br>A4 - Do It Again<br>A5 - Some Like It Hot<br>A6 - Running Wild<br>A7 - After You Get What You Want You Won't Want It<br>A8 - Let's Make Love<br>A9 - My Heart Belongs To Daddy<br>B1 - Diamonds Are A Girl's Best Friend<br>B2 - The River Of No Return<br>B3 - A Fine Romance<br>B4 - One Silver Dollar<br>B5 - Specialization<br>B6 - Incurably Romantic<br>B7 - Kiss<br>B8 - I'm Gonna File My Claim<br>B9 - Every Baby Needs A Da Da Daddy<br>B10 - Happy Birthday Mr. President / Thanks For The Memory</p>]]></description_ua>
+    <keywords>Marilyn Monroe – The Very Best Of Marilyn Monroe, Marilyn Monroe The Very Best Of Marilyn Monroe, Marilyn Monroe, The Very Best Of Marilyn Monroe, The Very Best Of Marilyn Monroe Marilyn Monroe, Marilyn Monroe The Very Best Of Marilyn Monroe на вінілі, Marilyn Monroe на вінілі, вініл Marilyn Monroe The Very Best Of Marilyn Monroe, Marilyn Monroe The Very Best Of Marilyn Monroe вініл, платівка Marilyn Monroe The Very Best Of Marilyn Monroe, Marilyn Monroe The Very Best Of Marilyn Monroe платівка, вінілова платівка Marilyn Monroe The Very Best Of Marilyn Monroe, Marilyn Monroe The Very Best Of Marilyn Monroe вінілова платівка, вініл, платівка, вінілова платівка, Мерилін Монро, Мерилін Монро вініл, Мерилін Монро платівка, marilyn monroe, the very best of marilyn monroe, waxtime</keywords>
+    <keywords_ua>Marilyn Monroe – The Very Best Of Marilyn Monroe, Marilyn Monroe The Very Best Of Marilyn Monroe, Marilyn Monroe, The Very Best Of Marilyn Monroe, The Very Best Of Marilyn Monroe Marilyn Monroe, Marilyn Monroe The Very Best Of Marilyn Monroe на вінілі, Marilyn Monroe на вінілі, вініл Marilyn Monroe The Very Best Of Marilyn Monroe, Marilyn Monroe The Very Best Of Marilyn Monroe вініл, платівка Marilyn Monroe The Very Best Of Marilyn Monroe, Marilyn Monroe The Very Best Of Marilyn Monroe платівка, вінілова платівка Marilyn Monroe The Very Best Of Marilyn Monroe, Marilyn Monroe The Very Best Of Marilyn Monroe вінілова платівка, вініл, платівка, вінілова платівка, Мерилін Монро, Мерилін Монро вініл, Мерилін Монро платівка, marilyn monroe, the very best of marilyn monroe, waxtime</keywords_ua>
+    <param name="Виробник">Marilyn Monroe</param>
+    <param name="Лейбл">WaxTime</param>
+    <param name="Рік видання">2023</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Stage &amp; Screen / Soundtrack</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="taylor-swift-midnights-602448119230" available="true">
+    <name>Taylor Swift – Midnights (LP, Coloured Vinyl, Special Edition)</name>
+    <name_ua>Taylor Swift – Midnights (LP, Coloured Vinyl, Special Edition)</name_ua>
+    <categoryId>153227714</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>602448119230</barcode>
+    <picture>https://balka-book.com/files/2025/06_27/17_02/u_files_store_68_8.jpg</picture>
+    <picture>https://balka-book.com/files/2025/06_27/17_02/u_files_store_68_9.jpg</picture>
+    <picture>https://balka-book.com/files/2025/06_27/17_02/u_files_store_68_10.jpg</picture>
+    <picture>https://balka-book.com/files/2025/06_27/17_02/u_files_store_68_11.jpg</picture>
+    <picture>https://balka-book.com/files/2025/06_27/17_02/u_files_store_68_12.jpg</picture>
+    <picture>https://balka-book.com/files/2025/06_27/17_02/u_files_store_68_13.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Midnights от Taylor Swift — альбом, выпущенный на лейбле Republic Records. Этот винил 2022 года выпуска идеально подойдёт тем, кто любит слушать музыку именно на пластинке. В трек-листе есть Anti-Hero, а в Snow On The Beach к записи присоединилась Lana Del Rey. Над песнями Taylor работала вместе с Jack Antonoff, а в одной из композиций — с Zoe Kravitz и другими соавторами.</p><p>Стиль альбома — поп с электронным, синти-поповым оттенком. Здесь есть вокал, выделяющийся на фоне мягких синтезаторных фактур, ночная атмосфера и камерная, интимная подача. От мечтательного Lavender Haze до Mastermind — это музыка для поздних вечеров и прослушивания от начала до конца.</p><p>Пластинка разделена на две стороны: на стороне A шесть треков, на стороне B — семь. Винил позволяет слушать альбом так, как он задуман: с паузой, чтобы перевернуть пластинку, и с тёплым аналоговым звучанием. Отличное дополнение к коллекции и к домашней проигрывающей системе.</p><p>A1 - Lavender Haze<br>A2 - Maroon<br>A3 - Anti-Hero<br>A4 - Snow On The Beach (feat. Lana Del Rey)<br>A5 - You're On Your Own, Kid<br>A6 - Midnight Rain<br>B1 - Question...?<br>B2 - Vigilante Shit<br>B3 - Bejeweled<br>B4 - Labyrinth<br>B5 - Karma<br>B6 - Sweet Nothing<br>B7 - Mastermind</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Midnights від Taylor Swift — альбом, випущений на лейблі Republic Records. Цей вініл — 2022 року випуску, і він ідеально підійде тим, хто любить слухати музику саме на платівці. До треклиста входить Anti-Hero, а в Snow On The Beach до запису долучилася Lana Del Rey. Над піснями Taylor працювала разом із Jack Antonoff, а в одній із композицій — із Zoe Kravitz та іншими співавторами.</p><p>Стиль альбому — поп із електронним, синті-поповим відтінком. Тут є вокал, що вирізняється на тлі м'яких синтезаторних фактур, нічна атмосфера та камерна, інтимна подача. Від мрійливого Lavender Haze до Mastermind — це музика для пізніх вечорів і прослуховування від початку до кінця.</p><p>Платівка поділена на дві сторони: на стороні A шість треків, на стороні B — сім. Вініл дає змогу слухати альбом так, як його задумано: з паузою, щоб перевернути пластинку, і з теплим аналоговим звучанням. Гарне доповнення до колекції та до домашньої програвальної системи.</p><p>A1 - Lavender Haze<br>A2 - Maroon<br>A3 - Anti-Hero<br>A4 - Snow On The Beach (feat. Lana Del Rey)<br>A5 - You're On Your Own, Kid<br>A6 - Midnight Rain<br>B1 - Question...?<br>B2 - Vigilante Shit<br>B3 - Bejeweled<br>B4 - Labyrinth<br>B5 - Karma<br>B6 - Sweet Nothing<br>B7 - Mastermind</p>]]></description_ua>
+    <keywords>Taylor Swift – Midnights, Taylor Swift Midnights, Taylor Swift, Midnights, Midnights Taylor Swift, Taylor Swift Midnights на вінілі, Taylor Swift на вінілі, вініл Taylor Swift Midnights, Taylor Swift Midnights вініл, платівка Taylor Swift Midnights, Taylor Swift Midnights платівка, вінілова платівка Taylor Swift Midnights, Taylor Swift Midnights вінілова платівка, вініл, платівка, вінілова платівка, Тейлор Свіфт, Тейлор Свіфт вініл, Тейлор Свіфт платівка, taylor swift, midnights, republic records</keywords>
+    <keywords_ua>Taylor Swift – Midnights, Taylor Swift Midnights, Taylor Swift, Midnights, Midnights Taylor Swift, Taylor Swift Midnights на вінілі, Taylor Swift на вінілі, вініл Taylor Swift Midnights, Taylor Swift Midnights вініл, платівка Taylor Swift Midnights, Taylor Swift Midnights платівка, вінілова платівка Taylor Swift Midnights, Taylor Swift Midnights вінілова платівка, вініл, платівка, вінілова платівка, Тейлор Свіфт, Тейлор Свіфт вініл, Тейлор Свіфт платівка, taylor swift, midnights, republic records</keywords_ua>
+    <param name="Виробник">Taylor Swift</param>
+    <param name="Лейбл">Republic Records</param>
+    <param name="Рік видання">2022</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Pop</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <param name="Особливості видання">Coloured</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="cigarettes-after-sex-ep1-655003842340" available="true">
+    <name>Cigarettes After Sex – EP1 (LP, Vinyl)</name>
+    <name_ua>Cigarettes After Sex – EP1 (LP, Vinyl)</name_ua>
+    <categoryId>153227710</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>655003842340</barcode>
+    <picture>https://balka-book.com/files/2024/10_30/17_28/u_files_store_21_8.jpg</picture>
+    <picture>https://balka-book.com/files/2024/10_30/17_28/u_files_store_21_10.jpg</picture>
+    <picture>https://balka-book.com/files/2024/10_30/17_28/u_files_store_21_9.jpg</picture>
+    <picture>https://balka-book.com/files/2026/03_05/14_48/u_files_store_1_2804069.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>EP1 – мини-альбом группы Cigarettes After Sex, изданный на виниле в 2017 году на лейбле Holland. Четыре трека, среди которых «Nothing's Gonna Hurt You Baby» и «Dreaming Of You», размещены на двух сторонах. Это компактный релиз, который легко прослушать от начала до конца за один вечер.</p><p>Стиль релиза – инди-рок с медленным, мечтательным настроением: это музыка для тихих вечеров, ночных прогулок и неспешного прослушивания. Виниловый формат усиливает атмосферу, ведь классическая пластинка с делением на стороны A и B задаёт другой темп прослушивания. Такая пластинка станет хорошим дополнением к коллекции инди-рока или подарком для поклонников группы.</p><p>Треклист:<br>A1 - Nothing's Gonna Hurt You Baby<br>A2 - I'm A Firefighter<br>B1 - Dreaming Of You<br>B2 - Starry Eyes</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>EP1 – міні-альбом гурту Cigarettes After Sex, виданий на вінілі 2017 року на лейблі Holland. Чотири треки, серед яких «Nothing's Gonna Hurt You Baby» і «Dreaming Of You», вміщені на двох сторонах. Це компактний реліз, який легко прослухати від початку до кінця за один вечір.</p><p>Стиль релізу – інді-рок із повільним, мрійливим настроєм: це музика для тихих вечорів, нічних прогулянок і неспішного слухання. Вініловий формат підсилює атмосферу, адже класична платівка з поділом на сторони A і B задає інший темп прослуховування. Така платівка стане гарним доповненням до колекції інді-року або подарунком для шанувальників гурту.</p><p>Треклист:<br>A1 - Nothing's Gonna Hurt You Baby<br>A2 - I'm A Firefighter<br>B1 - Dreaming Of You<br>B2 - Starry Eyes</p>]]></description_ua>
+    <keywords>Cigarettes After Sex – EP1, Cigarettes After Sex EP1, Cigarettes After Sex, EP1, EP1 Cigarettes After Sex, Cigarettes After Sex EP1 на вінілі, Cigarettes After Sex на вінілі, вініл Cigarettes After Sex EP1, Cigarettes After Sex EP1 вініл, платівка Cigarettes After Sex EP1, Cigarettes After Sex EP1 платівка, вінілова платівка Cigarettes After Sex EP1, Cigarettes After Sex EP1 вінілова платівка, вініл, платівка, вінілова платівка, Сігаретс Афтер Секс, Сігаретс Афтер Секс вініл, Сігаретс Афтер Секс платівка, cigarettes after sex, ep1, holland</keywords>
+    <keywords_ua>Cigarettes After Sex – EP1, Cigarettes After Sex EP1, Cigarettes After Sex, EP1, EP1 Cigarettes After Sex, Cigarettes After Sex EP1 на вінілі, Cigarettes After Sex на вінілі, вініл Cigarettes After Sex EP1, Cigarettes After Sex EP1 вініл, платівка Cigarettes After Sex EP1, Cigarettes After Sex EP1 платівка, вінілова платівка Cigarettes After Sex EP1, Cigarettes After Sex EP1 вінілова платівка, вініл, платівка, вінілова платівка, Сігаретс Афтер Секс, Сігаретс Афтер Секс вініл, Сігаретс Афтер Секс платівка, cigarettes after sex, ep1, holland</keywords_ua>
+    <param name="Виробник">Cigarettes After Sex</param>
+    <param name="Лейбл">Holland</param>
+    <param name="Рік видання">2017</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="cigarettes-after-sex-cry-720841217381" available="true">
+    <name>Cigarettes After Sex – Cry (LP, Vinyl, Gatefold, Limited Edition, Deluxe Edition)</name>
+    <name_ua>Cigarettes After Sex – Cry (LP, Vinyl, Gatefold, Limited Edition, Deluxe Edition)</name_ua>
+    <categoryId>153227710</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>720841217381</barcode>
+    <picture>https://balka-book.com/files/2024/10_30/17_35/u_files_store_21_14.jpg</picture>
+    <picture>https://balka-book.com/files/2024/10_30/17_35/u_files_store_21_16.jpg</picture>
+    <picture>https://balka-book.com/files/2024/10_30/17_35/u_files_store_21_15.jpg</picture>
+    <picture>https://balka-book.com/files/2026/02_02/19_25/u_files_store_1_2730229.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Cry от Cigarettes After Sex в издании Partisan Records 2019 года. Это альбом для вечеров, когда хочется выключить свет, оставить только лампу и слушать музыку неспешно, от первой до последней минуты. На первой стороне звучат «Don't Let Me Go», «Kiss It Off Me» и «Heavenly», а вторая сторона ведёт к финальной «Pure».</p><p>Стиль релиза: dream pop и alternative rock. Звучание здесь мягкое и туманное, с неторопливым ритмом, а мелодии похожи на воспоминания, которые не хочется отпускать. Такая музыка хорошо подходит для ночного прослушивания и для тех, кто любит, когда настроение в треках важнее громкости.</p><p>Винил даёт альбому то, чего ему часто не хватает в стриминге: тёплое аналоговое звучание, физический носитель и ритуал переворачивания пластинки между сторонами A и B. Такой формат помогает слушать Cry от начала до конца без переключения треков. Это хороший выбор и для коллекции, и как подарок ценителю атмосферной музыки.</p><p>Треклист:<br>A1 - Don't Let Me Go<br>A2 - Kiss It Off Me<br>A3 - Heavenly<br>A4 - You're The Only Good Thing In My Life<br>B5 - Touch<br>B6 - Hentai<br>B7 - Cry<br>B8 - Falling In Love<br>B9 - Pure</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Cry від Cigarettes After Sex у виданні Partisan Records 2019 року. Це альбом для вечорів, коли хочеться вимкнути світло, залишити тільки лампу та слухати музику повільно, від першої до останньої хвилини. На першій стороні відкривають «Don't Let Me Go», «Kiss It Off Me» і «Heavenly», а друга сторона веде до фінальної «Pure».</p><p>Стиль релізу: dream pop та alternative rock. Звучання тут м'яке й туманне, з неспішним ритмом, а мелодії схожі на спогади, які не хочеться відпускати. Така музика добре підходить для нічного прослуховування та для тих, хто любить, щоб настрій у треках був важливіший за гучність.</p><p>Вініл дає альбому те, чого йому часто бракує у стрімінгу: тепле аналогове звучання, фізичний носій і ритуал перегортання платівки між сторонами A та B. Такий формат допомагає слухати Cry від початку до кінця без перемикання треків. Це хороший вибір і для колекції, і як подарунок поціновувачу атмосферної музики.</p><p>Треклист:<br>A1 - Don't Let Me Go<br>A2 - Kiss It Off Me<br>A3 - Heavenly<br>A4 - You're The Only Good Thing In My Life<br>B5 - Touch<br>B6 - Hentai<br>B7 - Cry<br>B8 - Falling In Love<br>B9 - Pure</p>]]></description_ua>
+    <keywords>Cigarettes After Sex – Cry, Cigarettes After Sex Cry, Cigarettes After Sex, Cry, Cry Cigarettes After Sex, Cigarettes After Sex Cry на вінілі, Cigarettes After Sex на вінілі, вініл Cigarettes After Sex Cry, Cigarettes After Sex Cry вініл, платівка Cigarettes After Sex Cry, Cigarettes After Sex Cry платівка, вінілова платівка Cigarettes After Sex Cry, Cigarettes After Sex Cry вінілова платівка, вініл, платівка, вінілова платівка, Сігаретс Афтер Секс, Сігаретс Афтер Секс вініл, Сігаретс Афтер Секс платівка, cigarettes after sex, cry, partisan records</keywords>
+    <keywords_ua>Cigarettes After Sex – Cry, Cigarettes After Sex Cry, Cigarettes After Sex, Cry, Cry Cigarettes After Sex, Cigarettes After Sex Cry на вінілі, Cigarettes After Sex на вінілі, вініл Cigarettes After Sex Cry, Cigarettes After Sex Cry вініл, платівка Cigarettes After Sex Cry, Cigarettes After Sex Cry платівка, вінілова платівка Cigarettes After Sex Cry, Cigarettes After Sex Cry вінілова платівка, вініл, платівка, вінілова платівка, Сігаретс Афтер Секс, Сігаретс Афтер Секс вініл, Сігаретс Афтер Секс платівка, cigarettes after sex, cry, partisan records</keywords_ua>
+    <param name="Виробник">Cigarettes After Sex</param>
+    <param name="Лейбл">Partisan Records</param>
+    <param name="Рік видання">2019</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="cigarettes-after-sex-cry-720841217312" available="true">
+    <name>Cigarettes After Sex – Cry (LP, Vinyl)</name>
+    <name_ua>Cigarettes After Sex – Cry (LP, Vinyl)</name_ua>
+    <categoryId>153227710</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>720841217312</barcode>
+    <picture>https://balka-book.com/files/2023/10_23/15_02/u_files_store_21_10.jpg</picture>
+    <picture>https://balka-book.com/files/2025/02_03/13_43/u_files_store_21_6.jpg</picture>
+    <picture>https://balka-book.com/files/2026/01_23/21_34/u_files_store_1_2714338.jpg</picture>
+    <picture>https://balka-book.com/files/2025/02_03/13_43/u_files_store_21_7.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Cry от Cigarettes After Sex вышла в 2019 году на лейбле Partisan Records. Это музыка для неспешных вечеров: мягкие гитары, плавный ритм и нежный вокал, звучащий почти шёпотом. Dream pop с атмосферой ночного города, фонарей за окном и тишины между двумя людьми. Такие треки, как Don't Let Me Go, Kiss It Off Me, Heavenly и Cry, на виниле звучат особенно тепло.</p><p>Пластинка на 9 треков разделена на две стороны, A и B. Каждая длится ровно столько, чтобы погрузиться в настроение и не заметить, как она закончилась. Винил подчёркивает глубину и пространство этого звучания. Опускайте иглу, приглушите свет и включайте альбом целиком.</p><p>Треклист:<br>A1 - Don't Let Me Go<br>A2 - Kiss It Off Me<br>A3 - Heavenly<br>A4 - You're The Only Good Thing In My Life<br>A5 - Touch<br>B1 - Hentai<br>B2 - Cry<br>B3 - Falling In Love<br>B4 - Pure</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Cry від Cigarettes After Sex вийшла 2019 року на лейблі Partisan Records. Це музика для повільних вечорів: м'які гітари, плавний ритм і ніжний вокал, що звучить майже пошепки. Dream pop з атмосферою нічного міста, ліхтарів за вікном і тиші між двома людьми. Такі треки, як Don't Let Me Go, Kiss It Off Me, Heavenly і Cry, звучать на вінілі особливо тепло.</p><p>Платівка на 9 треків розділена на дві сторони, A та B. Кожна триває рівно стільки, щоб зануритися в настрій і не помітити, як вона закінчилась. Вініл підкреслює глибину та простір цього звучання. Ставте голку, приглушіть світло й вмикайте альбом цілком.</p><p>Треклист:<br>A1 - Don't Let Me Go<br>A2 - Kiss It Off Me<br>A3 - Heavenly<br>A4 - You're The Only Good Thing In My Life<br>A5 - Touch<br>B1 - Hentai<br>B2 - Cry<br>B3 - Falling In Love<br>B4 - Pure</p>]]></description_ua>
+    <keywords>Cigarettes After Sex – Cry, Cigarettes After Sex Cry, Cigarettes After Sex, Cry, Cry Cigarettes After Sex, Cigarettes After Sex Cry на вінілі, Cigarettes After Sex на вінілі, вініл Cigarettes After Sex Cry, Cigarettes After Sex Cry вініл, платівка Cigarettes After Sex Cry, Cigarettes After Sex Cry платівка, вінілова платівка Cigarettes After Sex Cry, Cigarettes After Sex Cry вінілова платівка, вініл, платівка, вінілова платівка, Сигаретс Афтер Секс, Сигаретс Афтер Секс вініл, Сигаретс Афтер Секс платівка, cigarettes after sex, cry, partisan records</keywords>
+    <keywords_ua>Cigarettes After Sex – Cry, Cigarettes After Sex Cry, Cigarettes After Sex, Cry, Cry Cigarettes After Sex, Cigarettes After Sex Cry на вінілі, Cigarettes After Sex на вінілі, вініл Cigarettes After Sex Cry, Cigarettes After Sex Cry вініл, платівка Cigarettes After Sex Cry, Cigarettes After Sex Cry платівка, вінілова платівка Cigarettes After Sex Cry, Cigarettes After Sex Cry вінілова платівка, вініл, платівка, вінілова платівка, Сигаретс Афтер Секс, Сигаретс Афтер Секс вініл, Сигаретс Афтер Секс платівка, cigarettes after sex, cry, partisan records</keywords_ua>
+    <param name="Виробник">Cigarettes After Sex</param>
+    <param name="Лейбл">Partisan Records</param>
+    <param name="Рік видання">2019</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Dream Pop, Pop, Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="cigarettes-after-sex-x-s-720841303534" available="true">
+    <name>Cigarettes After Sex – X's (LP, Clear Vinyl)</name>
+    <name_ua>Cigarettes After Sex – X's (LP, Clear Vinyl)</name_ua>
+    <categoryId>153227714</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>720841303534</barcode>
+    <picture>https://balka-book.com/files/2024/07_16/18_00/u_files_store_21_5.jpg</picture>
+    <picture>https://balka-book.com/files/2024/07_16/18_00/u_files_store_21_6.jpg</picture>
+    <picture>https://balka-book.com/files/2024/07_16/18_00/u_files_store_21_7.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>X's от Cigarettes After Sex в издании 2024 года на лейбле Partisan Records. Десять треков разделены на две стороны по пять композиций. Это альбом для долгих вечеров, когда хочется выключить верхний свет, опустить иглу на пластинку и слушать от первой до последней композиции. Открывает его titular-трек «X's», а завершает «Ambien Slide».</p><p>Стиль релиза: дрим-поп с элементами инди-попа и эфирным, бархатным настроением. Медленные темпы, мягкие мелодии и словно расфокусированная атмосфера делают эту запись хорошим выбором для уютного вечера дома. Виниловый формат позволяет слушать её так, как задумано: двумя сторонами, без переключения треков, с паузой, чтобы перевернуть пластинку.</p><p>Пластинка подойдёт и тем, кто уже знаком с группой, и тем, кто только открывает для себя дрим-поп. Фирменное издание формата Vinyl хорошо смотрится на полке и в виниловых подборках.</p><p>ТРЕКЛИСТ:<br>A1 - X's<br>A2 - Tejano Blue<br>A3 - Silver Sable<br>A4 - Hideaway<br>A5 - Holding you, Holding me<br>B1 - Dark Vacay<br>B2 - Baby Blue Movie<br>B3 - Hot<br>B4 - Dreams From Bunker Hill<br>B5 - Ambien Slide</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>X's від Cigarettes After Sex у виданні 2024 року на лейблі Partisan Records. Десять треків розділені на дві сторони по п'ять композицій. Це альбом для довгих вечорів, коли хочеться вимкнути верхнє світло, поставити голку на платівку та слухати від першої до останньої композиції. Відкриває його titular-трек «X's», а завершує «Ambien Slide».</p><p>Стиль релізу: дрім-поп з елементами інді-попу та ефірним, оксамитовим настроєм. Повільні темпи, м'які мелодії та м'яка, наче розфокусована атмосфера роблять цей запис гарним вибором для затишного вечора вдома. Вініловий формат дає змогу слухати його так, як задумано: двома сторонами, без перемикання треків, з паузою, щоб перевернути платівку.</p><p>Платівка підійде і тим, хто вже знає гурт, і тим, хто тільки відкриває для себе дрім-поп. Фірмове видання формату Vinyl добре виглядає на полиці та у вінілових добірках.</p><p>ТРЕКЛИСТ:<br>A1 - X's<br>A2 - Tejano Blue<br>A3 - Silver Sable<br>A4 - Hideaway<br>A5 - Holding you, Holding me<br>B1 - Dark Vacay<br>B2 - Baby Blue Movie<br>B3 - Hot<br>B4 - Dreams From Bunker Hill<br>B5 - Ambien Slide</p>]]></description_ua>
+    <keywords>Cigarettes After Sex – X's, Cigarettes After Sex X's, Cigarettes After Sex, X's, X's Cigarettes After Sex, Cigarettes After Sex X's на вінілі, Cigarettes After Sex на вінілі, вініл Cigarettes After Sex X's, Cigarettes After Sex X's вініл, платівка Cigarettes After Sex X's, Cigarettes After Sex X's платівка, вінілова платівка Cigarettes After Sex X's, Cigarettes After Sex X's вінілова платівка, вініл, платівка, вінілова платівка, Сігаретс Афтер Секс, Сігаретс Афтер Секс вініл, Сігаретс Афтер Секс платівка, cigarettes after sex, x's, partisan records</keywords>
+    <keywords_ua>Cigarettes After Sex – X's, Cigarettes After Sex X's, Cigarettes After Sex, X's, X's Cigarettes After Sex, Cigarettes After Sex X's на вінілі, Cigarettes After Sex на вінілі, вініл Cigarettes After Sex X's, Cigarettes After Sex X's вініл, платівка Cigarettes After Sex X's, Cigarettes After Sex X's платівка, вінілова платівка Cigarettes After Sex X's, Cigarettes After Sex X's вінілова платівка, вініл, платівка, вінілова платівка, Сігаретс Афтер Секс, Сігаретс Афтер Секс вініл, Сігаретс Афтер Секс платівка, cigarettes after sex, x's, partisan records</keywords_ua>
+    <param name="Виробник">Cigarettes After Sex</param>
+    <param name="Лейбл">Partisan Records</param>
+    <param name="Рік видання">2024</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Pop</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <param name="Особливості видання">Clear Vinyl</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="cigarettes-after-sex-x-s-720841303510" available="true">
+    <name>Cigarettes After Sex – X's (LP, Vinyl)</name>
+    <name_ua>Cigarettes After Sex – X's (LP, Vinyl)</name_ua>
+    <categoryId>153227714</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>720841303510</barcode>
+    <picture>https://balka-book.com/files/2024/07_17/15_46/u_files_store_21_12.jpg</picture>
+    <picture>https://balka-book.com/files/2024/07_17/15_46/u_files_store_21_13.jpg</picture>
+    <picture>https://balka-book.com/files/2024/07_17/15_46/u_files_store_21_14.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>X's — релиз группы Cigarettes After Sex, выпущенный на лейбле Partisan Records. Это издание на виниле 2024 года с десятью треками, по пять на каждой стороне. Пластинка открывается titular-композицией «X's» и завершается песней «Ambien Slide».</p><p>Cigarettes After Sex — это территория dream pop, indie pop и ethereal-звучания: неспешные композиции, воздушная атмосфера и мягкая, задумчивая подача. Такие треки, как «Tejano Blue», «Silver Sable» или «Dreams From Bunker Hill», созданы для вечернего прослушивания, когда хочется остановить время и просто слушать.</p><p>Винил — формат, в котором музыку слушают внимательно: опустить иглу, перевернуть пластинку на сторону B и пройти альбом от начала до конца так, как он задуман. Для поклонников дрим-попа это возможность добавить в коллекцию X's в физическом формате, с большой обложкой и ритуалом, который невозможно воспроизвести в стриминге.</p><p>Треклист:<br>A1 - X's<br>A2 - Tejano Blue<br>A3 - Silver Sable<br>A4 - Hideaway<br>A5 - Holding you, Holding me<br>B1 - Dark Vacay<br>B2 - Baby Blue Movie<br>B3 - Hot<br>B4 - Dreams From Bunker Hill<br>B5 - Ambien Slide</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>X's — реліз гурту Cigarettes After Sex, випущений на лейблі Partisan Records. Це видання на вінілі 2024 року з десятьма треками, по п'ять на кожній стороні. Платівка відкривається titular-композицією «X's» і завершується піснею «Ambien Slide».</p><p>Cigarettes After Sex — це територія dream pop, indie pop та ethereal-звучання: неквапливі композиції, повітряна атмосфера і м'яка, задумлива подача. Такі треки, як «Tejano Blue», «Silver Sable» чи «Dreams From Bunker Hill», створені для вечірнього прослуховування, коли хочеться зупинити час і просто слухати.</p><p>Вініл — формат, у якому музику слухають уважно: поставити голку, перевернути платівку на сторону B і пройти альбом від початку до кінця так, як його задумано. Для шанувальників дрім-попу це можливість додати до колекції X's у фізичному форматі, з великою обкладинкою та ритуалом, який неможливо відтворити в стримінгу.</p><p>Треклист:<br>A1 - X's<br>A2 - Tejano Blue<br>A3 - Silver Sable<br>A4 - Hideaway<br>A5 - Holding you, Holding me<br>B1 - Dark Vacay<br>B2 - Baby Blue Movie<br>B3 - Hot<br>B4 - Dreams From Bunker Hill<br>B5 - Ambien Slide</p>]]></description_ua>
+    <keywords>Cigarettes After Sex – X's, Cigarettes After Sex X's, Cigarettes After Sex, X's, X's Cigarettes After Sex, Cigarettes After Sex X's на вінілі, Cigarettes After Sex на вінілі, вініл Cigarettes After Sex X's, Cigarettes After Sex X's вініл, платівка Cigarettes After Sex X's, Cigarettes After Sex X's платівка, вінілова платівка Cigarettes After Sex X's, Cigarettes After Sex X's вінілова платівка, вініл, платівка, вінілова платівка, Сигаретс Афтер Секс, Сигаретс Афтер Секс вініл, Сигаретс Афтер Секс платівка, cigarettes after sex, x's, partisan records</keywords>
+    <keywords_ua>Cigarettes After Sex – X's, Cigarettes After Sex X's, Cigarettes After Sex, X's, X's Cigarettes After Sex, Cigarettes After Sex X's на вінілі, Cigarettes After Sex на вінілі, вініл Cigarettes After Sex X's, Cigarettes After Sex X's вініл, платівка Cigarettes After Sex X's, Cigarettes After Sex X's платівка, вінілова платівка Cigarettes After Sex X's, Cigarettes After Sex X's вінілова платівка, вініл, платівка, вінілова платівка, Сигаретс Афтер Секс, Сигаретс Афтер Секс вініл, Сигаретс Афтер Секс платівка, cigarettes after sex, x's, partisan records</keywords_ua>
+    <param name="Виробник">Cigarettes After Sex</param>
+    <param name="Лейбл">Partisan Records</param>
+    <param name="Рік видання">2024</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Pop</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="various-guardians-of-the-galaxy-050087310882" available="true">
+    <name>Various – Guardians Of The Galaxy (2LP, Vinyl, Deluxe Edition)</name>
+    <name_ua>Various – Guardians Of The Galaxy (2LP, Vinyl, Deluxe Edition)</name_ua>
+    <categoryId>153623236</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>050087310882</barcode>
+    <picture>https://balka-book.com/files/2025/09_09/12_14/u_files_store_21_47.jpg</picture>
+    <picture>https://balka-book.com/files/2025/09_09/12_14/u_files_store_21_48.jpg</picture>
+    <picture>https://balka-book.com/files/2025/09_09/12_14/u_files_store_21_49.jpg</picture>
+    <picture>https://balka-book.com/files/2025/09_09/12_14/u_files_store_21_50.jpg</picture>
+    <picture>https://balka-book.com/files/2025/09_09/12_14/u_files_store_21_51.jpg</picture>
+    <picture>https://balka-book.com/files/2025/09_09/12_14/u_files_store_21_52.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Guardians Of The Galaxy - саундтрек, объединяющий два настроения: сборник классических хитов и оригинальную музыку Тайлера Бейтса. На пластинке собраны песни Blue Swede, Raspberries, Norman Greenbaum, David Bowie, The Jackson 5, 10cc, Redbone, The Runaways, Marvin Gaye & Tammi Terrell и других исполнителей. Издание 2016 года выпустил лейбл Hollywood Records.</p><p>Первые две стороны - подборка соул-, поп- и рок-композиций: от «Hooked On A Feeling» и «Spirit In The Sky» до «Moonage Daydream», «I Want You Back» и «Ain't No Mountain High Enough». Стороны C и D отданы оригинальному скору Тайлера Бейтса: здесь есть динамичные эпизоды вроде «The Pod Chase» и «The Kyln Escape», более короткие сцены, а также бонус-трек «Losers». Четыре стороны позволяют прослушать и песни, и композитора в том порядке, в котором они представлены на релизе. Пластинка станет хорошим дополнением к коллекции саундтреков и ретро-рока.</p><p>A1 - Blue Swede – Hooked On A Feeling<br>A2 - Raspberries – Go All The Way<br>A3 - Norman Greenbaum – Spirit In The Sky<br>A4 - David Bowie – Moonage Daydream<br>A5 - Elvin Bishop – Fooled Around And Fell In Love<br>A6 - The Jackson 5 – I Want You Back<br>B1 - 10cc – I'm Not In Love<br>B2 - Redbone – Come And Get Your Love<br>B3 - The Runaways – Cherry Bomb<br>B4 - Rupert Holmes – Escape (The Piña Colada Song)<br>B5 - The Five Stairsteps – O-o-h Child<br>B6 - Marvin Gaye & Tammi Terrell – Ain't No Mountain High Enough<br>C1 - Tyler Bates – The Final Battles Begins<br>C2 - Tyler Bates – Morag<br>C3 - Tyler Bates – Everyone's An Idiot<br>C4 - Tyler Bates – What A Bunch Of A- Holes<br>C5 - Tyler Bates – Sacrifice<br>C6 - Tyler Bates – The New Meat<br>C7 - Tyler Bates – The Pod Chase<br>C8 - Tyler Bates – Don't Mess With My Walkman<br>C9 - Tyler Bates – Losers (Bonus Track)<br>D1 - Tyler Bates – The Ballad Of The Nova Corps (Instrumental)<br>D2 - Tyler Bates – The Kyln Escape<br>D3 - Tyler Bates – Groot Spores<br>D4 - Tyler Bates – Guardians United<br>D5 - Tyler Bates – The Big Blast<br>D6 - Tyler Bates – Black Tears<br>D7 - Tyler Bates – A Nova Upgrade</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Guardians Of The Galaxy - саундтрек, що поєднує два настрої: збірку класичних хітів і оригінальну музику Тайлера Бейтса. На платівці зібрано пісні Blue Swede, Raspberries, Norman Greenbaum, David Bowie, The Jackson 5, 10cc, Redbone, The Runaways, Marvin Gaye & Tammi Terrell та інших виконавців. Видання 2016 року випустив лейбл Hollywood Records.</p><p>Перші дві сторони - добірка соул-, поп- та рок-композицій: від «Hooked On A Feeling» і «Spirit In The Sky» до «Moonage Daydream», «I Want You Back» та «Ain't No Mountain High Enough». Сторони C і D віддані оригінальному скору Тайлера Бейтса: тут є динамічні епізоди на кшталт «The Pod Chase» та «The Kyln Escape», коротші сцени, а також бонус-трек «Losers». Чотири сторони дають змогу прослухати і пісні, і композитора в тому порядку, в якому їх подано на релізі. Платівка стане гарним доповненням до добірки саундтреків і ретро-рока.</p><p>A1 - Blue Swede – Hooked On A Feeling<br>A2 - Raspberries – Go All The Way<br>A3 - Norman Greenbaum – Spirit In The Sky<br>A4 - David Bowie – Moonage Daydream<br>A5 - Elvin Bishop – Fooled Around And Fell In Love<br>A6 - The Jackson 5 – I Want You Back<br>B1 - 10cc – I'm Not In Love<br>B2 - Redbone – Come And Get Your Love<br>B3 - The Runaways – Cherry Bomb<br>B4 - Rupert Holmes – Escape (The Piña Colada Song)<br>B5 - The Five Stairsteps – O-o-h Child<br>B6 - Marvin Gaye & Tammi Terrell – Ain't No Mountain High Enough<br>C1 - Tyler Bates – The Final Battles Begins<br>C2 - Tyler Bates – Morag<br>C3 - Tyler Bates – Everyone's An Idiot<br>C4 - Tyler Bates – What A Bunch Of A- Holes<br>C5 - Tyler Bates – Sacrifice<br>C6 - Tyler Bates – The New Meat<br>C7 - Tyler Bates – The Pod Chase<br>C8 - Tyler Bates – Don't Mess With My Walkman<br>C9 - Tyler Bates – Losers (Bonus Track)<br>D1 - Tyler Bates – The Ballad Of The Nova Corps (Instrumental)<br>D2 - Tyler Bates – The Kyln Escape<br>D3 - Tyler Bates – Groot Spores<br>D4 - Tyler Bates – Guardians United<br>D5 - Tyler Bates – The Big Blast<br>D6 - Tyler Bates – Black Tears<br>D7 - Tyler Bates – A Nova Upgrade</p>]]></description_ua>
+    <keywords>Various – Guardians Of The Galaxy, Various Guardians Of The Galaxy, Various, Guardians Of The Galaxy, Guardians Of The Galaxy Various, Various Guardians Of The Galaxy на вінілі, Various на вінілі, вініл Various Guardians Of The Galaxy, Various Guardians Of The Galaxy вініл, платівка Various Guardians Of The Galaxy, Various Guardians Of The Galaxy платівка, вінілова платівка Various Guardians Of The Galaxy, Various Guardians Of The Galaxy вінілова платівка, вініл, платівка, вінілова платівка, Різні виконавці, Різні виконавці вініл, Різні виконавці платівка, various, guardians of the galaxy, hollywood records</keywords>
+    <keywords_ua>Various – Guardians Of The Galaxy, Various Guardians Of The Galaxy, Various, Guardians Of The Galaxy, Guardians Of The Galaxy Various, Various Guardians Of The Galaxy на вінілі, Various на вінілі, вініл Various Guardians Of The Galaxy, Various Guardians Of The Galaxy вініл, платівка Various Guardians Of The Galaxy, Various Guardians Of The Galaxy платівка, вінілова платівка Various Guardians Of The Galaxy, Various Guardians Of The Galaxy вінілова платівка, вініл, платівка, вінілова платівка, Різні виконавці, Різні виконавці вініл, Різні виконавці платівка, various, guardians of the galaxy, hollywood records</keywords_ua>
+    <param name="Виробник">Various</param>
+    <param name="Лейбл">Hollywood Records</param>
+    <param name="Рік видання">2016</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Soundtrack</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">2</param>
+    <param name="Упаковка">Конверт</param>
+    <param name="Особливості видання">Deluxe Edition</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="amadeus-the-best-of-mozart-0190296514838" available="true">
+    <name>Amadeus: The Best Of Mozart (LP, Vinyl)</name>
+    <name_ua>Amadeus: The Best Of Mozart (LP, Vinyl)</name_ua>
+    <categoryId>153708511</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>0190296514838</barcode>
+    <picture>https://balka-book.com/files/2024/08_26/17_51/u_files_store_21_17.jpg</picture>
+    <picture>https://balka-book.com/files/2024/08_26/17_51/u_files_store_21_18.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Amadeus: The Best Of Mozart — сборник музыки Вольфганга Амадея Моцарта, выпущенный лейблом Warner Music в 2021 году на виниле. На двух сторонах собраны 14 произведений: от симфоний и концертов до оперных арий, фортепианных сонат и Реквиема.</p><p>Здесь есть Симфония №40 соль минор, Адажио из Концерта для кларнета, «Маленькая ночная серенада» и знаменитый «Турецкий марш». Оперную линию представляют фрагменты из «Свадьбы Фигаро», «Так поступают все», «Дон Жуана» и «Волшебной флейты», в том числе ария «Der Holle Rache». Пластинка хорошо подойдёт для знакомства с Моцартом и для вечернего прослушивания на виниле.</p><p>A1 - Symphony No. 40 In G Minor, K. 550: I. Molto Allegro<br>A2 - Clarinet Concerto In A Major, K. 622: II. Adagio<br>A3 - Piano Concerto No. 21 In C Major, K. 467: II. Andante<br>A4 - Le Nozze Di Figaro, K. 492, Act 1: “Non Piu Andrai, Farfallone Amoroso”<br>A5 - Requiem In D Minor, K. 626: VIII. Lacrimosa (Compl. Beyer)<br>A6 - Le Nozze Di Figaro, K. 492, Act 2: “Voi, Che Sapete Che Cosa E Amor”<br>B1 - Requiem In D Minor, K. 626: Introitus<br>B2 - Cosi Fan Tutte, K. 588, Act 1: “Soave Sia Il Vento”<br>B3 - Symphony No. 25 In G Minor, K. 183: I. Allegro Con Brio (Excerpt)<br>B4 - Don Giovanni, K. 527, Act 1: “Finch'han Dal Vino”<br>B5 - Piano Sonata No. 16 In C Major, K. 545 “Semplice”: I. Allegro<br>B6 - Eine Kleine Nachtmusik, K. 525: II. Romance. Andante<br>B7 - Piano Sonata No. 11 In A Major, K. 331 “Alla Turca”: III. Allegretto. Turkish March<br>B8 - Die Zauberflote, K. 620, Act II: “Der Holle Rache”</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Amadeus: The Best Of Mozart — збірка музики Вольфганга Амадея Моцарта, випущена лейблом Warner Music у 2021 році на вінілі. На двох сторонах зібрано 14 творів: від симфоній і концертів до оперних арій, фортепіанних сонат і Реквієму.</p><p>Тут є Симфонія №40 соль мінор, Адажіо з Концерту для кларнета, «Маленька нічна серенада» та відомий «Турецький марш». Оперну лінію представляють уривки з «Весілля Фігаро», «Так чинять усі», «Дон Жуана» і «Чарівної флейти», зокрема арія «Der Holle Rache». Платівка добре підійде для знайомства з Моцартом і для вечірнього прослуховування на вінілі.</p><p>A1 - Symphony No. 40 In G Minor, K. 550: I. Molto Allegro<br>A2 - Clarinet Concerto In A Major, K. 622: II. Adagio<br>A3 - Piano Concerto No. 21 In C Major, K. 467: II. Andante<br>A4 - Le Nozze Di Figaro, K. 492, Act 1: “Non Piu Andrai, Farfallone Amoroso”<br>A5 - Requiem In D Minor, K. 626: VIII. Lacrimosa (Compl. Beyer)<br>A6 - Le Nozze Di Figaro, K. 492, Act 2: “Voi, Che Sapete Che Cosa E Amor”<br>B1 - Requiem In D Minor, K. 626: Introitus<br>B2 - Cosi Fan Tutte, K. 588, Act 1: “Soave Sia Il Vento”<br>B3 - Symphony No. 25 In G Minor, K. 183: I. Allegro Con Brio (Excerpt)<br>B4 - Don Giovanni, K. 527, Act 1: “Finch'han Dal Vino”<br>B5 - Piano Sonata No. 16 In C Major, K. 545 “Semplice”: I. Allegro<br>B6 - Eine Kleine Nachtmusik, K. 525: II. Romance. Andante<br>B7 - Piano Sonata No. 11 In A Major, K. 331 “Alla Turca”: III. Allegretto. Turkish March<br>B8 - Die Zauberflote, K. 620, Act II: “Der Holle Rache”</p>]]></description_ua>
+    <keywords>Amadeus: The Best Of Mozart, Amadeus: The Best Of Mozart на вінілі, вініл Amadeus: The Best Of Mozart, Amadeus: The Best Of Mozart вініл, платівка Amadeus: The Best Of Mozart, Amadeus: The Best Of Mozart платівка, вінілова платівка Amadeus: The Best Of Mozart, Amadeus: The Best Of Mozart вінілова платівка, вініл, платівка, вінілова платівка, amadeus: the best of mozart, warner music</keywords>
+    <keywords_ua>Amadeus: The Best Of Mozart, Amadeus: The Best Of Mozart на вінілі, вініл Amadeus: The Best Of Mozart, Amadeus: The Best Of Mozart вініл, платівка Amadeus: The Best Of Mozart, Amadeus: The Best Of Mozart платівка, вінілова платівка Amadeus: The Best Of Mozart, Amadeus: The Best Of Mozart вінілова платівка, вініл, платівка, вінілова платівка, amadeus: the best of mozart, warner music</keywords_ua>
+    <param name="Лейбл">Warner Music</param>
+    <param name="Рік видання">2021</param>
+    <param name="Носій інформації">Вінілова платівка</param>
     <param name="Жанр">Classical</param>
     <param name="Стан">Новий</param>
     <param name="К-сть носіїв">1</param>
-    <param name="Упаковка">Jewel Case</param>
-    <param name="Особливості видання">Перевидання (Repress); одна з кількох версій передньої обкладинки - обкладинка «Ліхтар»</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="muse-the-wow-signal-5026854665764" available="true">
+    <name>Muse – The Wow! Signal (LP, Vinyl, Limited Edition)</name>
+    <name_ua>Muse – The Wow! Signal (LP, Vinyl, Limited Edition)</name_ua>
+    <categoryId>153227710</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>5026854665764</barcode>
+    <picture>https://balka-book.com/files/2026/07_27/19_51/u_files_store_20_24.jpg</picture>
+    <picture>https://balka-book.com/files/2026/07_27/19_51/u_files_store_20_25.jpg</picture>
+    <picture>https://balka-book.com/files/2026/07_27/19_51/u_files_store_20_26.jpg</picture>
+    <picture>https://balka-book.com/files/2026/07_27/19_51/u_files_store_20_27.jpg</picture>
+    <picture>https://balka-book.com/files/2026/07_27/19_51/u_files_store_20_28.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>The Wow! Signal — релиз группы Muse, выпущенный на лейбле Warner Records в 2026 году. Это полноформатный альбом на виниле: десять треков распределены на две стороны, от The Dark Forest в начале стороны A до Space Debris, которым завершается сторона B.</p><p>Музыка Muse относится к альтернативному року, инди-року и спейс-року. Такое направление хорошо подходит альбому с космическим названием, а сама пластинка создана для внимательного прослушивания от первой до последней дорожки.</p><p>Фирменное издание от Warner Records на виниле позволяет услышать альбом в классическом формате со сменой сторон. Это хороший выбор и для тех, кто давно следит за творчеством Muse, и для тех, кто собирает коллекцию современного рока на виниле.</p><p>Треклист:<br>A1 - The Dark Forest (5:15)<br>A2 - Nightshift Superstar (4:07)<br>A3 - Shimmering Scars (4:28)<br>A4 - Cryogen (5:01)<br>A5 - Be With You (3:35)<br>B1 - Hexagons (5:26)<br>B2 - The Sickness In You & I (4:17)<br>B3 - Unravelling (3:57)<br>B4 - Hush (3:55)<br>B5 - Space Debris (5:23)</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>The Wow! Signal — реліз гурту Muse, випущений на лейблі Warner Records у 2026 році. Це повноформатний альбом на вінілі: десять треків розподілені на дві сторони, від The Dark Forest на початку сторони A до Space Debris, яким завершується сторона B.</p><p>Музика Muse належить до альтернативного року, інді-року та спейс-року. Такий напрям добре пасує до альбому з космічною назвою, а сама платівка створена для уважного прослуховування від першої до останньої доріжки.</p><p>Фірмове видання від Warner Records на вінілі дає змогу почути альбом у класичному форматі зі зміною сторін. Це хороший вибір і для тих, хто давно слідкує за творчістю Muse, і для тих, хто будує колекцію сучасного року на вінілі.</p><p>Треклист:<br>A1 - The Dark Forest (5:15)<br>A2 - Nightshift Superstar (4:07)<br>A3 - Shimmering Scars (4:28)<br>A4 - Cryogen (5:01)<br>A5 - Be With You (3:35)<br>B1 - Hexagons (5:26)<br>B2 - The Sickness In You & I (4:17)<br>B3 - Unravelling (3:57)<br>B4 - Hush (3:55)<br>B5 - Space Debris (5:23)</p>]]></description_ua>
+    <keywords>Muse – The Wow! Signal, Muse The Wow! Signal, Muse, The Wow! Signal, The Wow! Signal Muse, Muse The Wow! Signal на вінілі, Muse на вінілі, вініл Muse The Wow! Signal, Muse The Wow! Signal вініл, платівка Muse The Wow! Signal, Muse The Wow! Signal платівка, вінілова платівка Muse The Wow! Signal, Muse The Wow! Signal вінілова платівка, вініл, платівка, вінілова платівка, Мьюз, Мьюз вініл, Мьюз платівка, muse, the wow! signal, warner records</keywords>
+    <keywords_ua>Muse – The Wow! Signal, Muse The Wow! Signal, Muse, The Wow! Signal, The Wow! Signal Muse, Muse The Wow! Signal на вінілі, Muse на вінілі, вініл Muse The Wow! Signal, Muse The Wow! Signal вініл, платівка Muse The Wow! Signal, Muse The Wow! Signal платівка, вінілова платівка Muse The Wow! Signal, Muse The Wow! Signal вінілова платівка, вініл, платівка, вінілова платівка, Мьюз, Мьюз вініл, Мьюз платівка, muse, the wow! signal, warner records</keywords_ua>
+    <param name="Виробник">Muse</param>
+    <param name="Лейбл">Warner Records</param>
+    <param name="Рік видання">2026</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="foals-what-went-down-5021732733139" available="true">
+    <name>Foals – What Went Down (LP, Vinyl, Reissue)</name>
+    <name_ua>Foals – What Went Down (LP, Vinyl, Reissue)</name_ua>
+    <categoryId>153227710</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>5021732733139</barcode>
+    <picture>https://balka-book.com/files/2026/03_05/11_59/u_files_store_68_14.jpg</picture>
+    <picture>https://balka-book.com/files/2026/03_05/11_59/u_files_store_68_15.jpg</picture>
+    <picture>https://balka-book.com/files/2026/03_05/11_59/u_files_store_68_16.jpg</picture>
+    <picture>https://balka-book.com/files/2026/03_05/11_59/u_files_store_68_17.jpg</picture>
+    <picture>https://balka-book.com/files/2026/03_05/11_59/u_files_store_68_18.jpg</picture>
+    <picture>https://balka-book.com/files/2026/03_05/11_59/u_files_store_68_19.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>What Went Down — альбом группы Foals в виниловом издании 2025 года от Transgressive Records. Десять треков разделены между двумя сторонами: поставить иглу, дослушать до конца, перевернуть пластинку и погрузиться во вторую половину. Альбом открывает титульный трек What Went Down, а завершает A Knife In The Ocean.</p><p>Музыка здесь — альтернативный и инди-рок: гитарный драйв, выразительный ритм и настроение, которое хорошо раскрывается в аналоговом звучании. В треклисте есть Mountain At My Gates, Birch Tree, Give It All, Albatross, Snake Oil, Night Swimmers, London Thunder и Lonely Hunter. Фирменный виниловый формат от Transgressive Records — это ещё и возможность иметь альбом в большом формате с обложкой, которую приятно держать в руках.</p><p>A1 - What Went Down<br>A2 - Mountain At My Gates<br>A3 - Birch Tree<br>A4 - Give It All<br>A5 - Albatross<br>B6 - Snake Oil<br>B7 - Night Swimmers<br>B8 - London Thunder<br>B9 - Lonely Hunter<br>B10 - A Knife In The Ocean</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>What Went Down — альбом гурту Foals у вініловому виданні 2025 року від Transgressive Records. Десять треків розділені між двома сторонами: поставити голку, дослухати до кінця, перевернути платівку й зануритися в другу половину. Альбом відкриває titanic-трек What Went Down, а завершує A Knife In The Ocean.</p><p>Музика тут — альтернативний та інді-рок: гітарний драйв, виразний ритм і настрій, який добре розкривається на аналоговому звучанні. У треклисті є Mountain At My Gates, Birch Tree, Give It All, Albatross, Snake Oil, Night Swimmers, London Thunder та Lonely Hunter. Фірмовий вініловий формат від Transgressive Records — це ще й можливість мати альбом у великому форматі з обкладинкою, яку приємно тримати в руках.</p><p>A1 - What Went Down<br>A2 - Mountain At My Gates<br>A3 - Birch Tree<br>A4 - Give It All<br>A5 - Albatross<br>B6 - Snake Oil<br>B7 - Night Swimmers<br>B8 - London Thunder<br>B9 - Lonely Hunter<br>B10 - A Knife In The Ocean</p>]]></description_ua>
+    <keywords>Foals – What Went Down, Foals What Went Down, Foals, What Went Down, What Went Down Foals, Foals What Went Down на вінілі, Foals на вінілі, вініл Foals What Went Down, Foals What Went Down вініл, платівка Foals What Went Down, Foals What Went Down платівка, вінілова платівка Foals What Went Down, Foals What Went Down вінілова платівка, вініл, платівка, вінілова платівка, Фоулз, Фоулз вініл, Фоулз платівка, foals, what went down, transgressive records</keywords>
+    <keywords_ua>Foals – What Went Down, Foals What Went Down, Foals, What Went Down, What Went Down Foals, Foals What Went Down на вінілі, Foals на вінілі, вініл Foals What Went Down, Foals What Went Down вініл, платівка Foals What Went Down, Foals What Went Down платівка, вінілова платівка Foals What Went Down, Foals What Went Down вінілова платівка, вініл, платівка, вінілова платівка, Фоулз, Фоулз вініл, Фоулз платівка, foals, what went down, transgressive records</keywords_ua>
+    <param name="Виробник">Foals</param>
+    <param name="Лейбл">Transgressive Records</param>
+    <param name="Рік видання">2025</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="a-ha-headlines-and-deadlines-the-hits-of-a-ha-0603497860173" available="true">
+    <name>A-Ha – Headlines And Deadlines the hits of A-Ha (LP, Vinyl, Reissue)</name>
+    <name_ua>A-Ha – Headlines And Deadlines the hits of A-Ha (LP, Vinyl, Reissue)</name_ua>
+    <categoryId>153227714</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>0603497860173</barcode>
+    <picture>https://balka-book.com/files/2024/07_06/13_25/u_files_store_21_28.jpg</picture>
+    <picture>https://balka-book.com/files/2024/07_06/13_25/u_files_store_21_29.jpg</picture>
+    <picture>https://balka-book.com/files/2024/07_06/13_25/u_files_store_21_30.jpg</picture>
+    <picture>https://balka-book.com/files/2024/07_06/13_25/u_files_store_21_31.jpg</picture>
+    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Headlines And Deadlines — The Hits of A-Ha — сборник хитов A-Ha на виниле, выпущенный лейблом Warner Music в 2018 году. На двух сторонах собрано 14 композиций: от «Take On Me» и «The Sun Always Shines On TV» до «The Living Daylights», «Crying In The Rain» и «Stay On These Roads». Отдельно стоит отметить ремиксы «You Are The One» и «Hunting High And Low». Это синти-поп и новая волна с мелодичными припевами и характерным вокалом, под которые легко вспомнить вечера с любимыми песнями 80-х.</p><p>Виниловая версия позволяет услышать эти песни в аналоговом формате. Клавишные и чистый вокал лучше всего звучат именно на пластинке. Стороны A и B рассчитаны на два последовательных сеанса прослушивания. Такая пластинка станет хорошей частью коллекции любителей поп-музыки, синти-попа и новой волны.</p><p>Треклист:<br>Сторона A<br>A1 - Take On Me<br>A2 - Cry Wolf<br>A3 - Touchy<br>A4 - You Are The One (Remix)<br>A5 - Manhattan Skyline<br>A6 - The Blood That Moves The Body<br>A7 - Hunting High And Low (Remix)<br>Сторона B<br>B1 - Move To Memphis<br>B2 - I've Been Losing You<br>B3 - The Living Daylights<br>B4 - Crying In The Rain<br>B5 - I Call Your Name<br>B6 - Stay On These Roads<br>B7 - The Sun Always Shines On TV</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Headlines And Deadlines — The Hits of A-Ha — збірка хітів A-Ha на вінілі, яку випустив лейбл Warner Music у 2018 році. На двох сторонах зібрано 14 композицій: від «Take On Me» і «The Sun Always Shines On TV» до «The Living Daylights», «Crying In The Rain» та «Stay On These Roads». Окремо варто відзначити ремікси «You Are The One» і «Hunting High And Low». Це синті-поп і нова хвиля з мелодійними приспівами та характерним вокалом, під які легко згадати вечори з улюбленими піснями 80-х.</p><p>Вінілова версія дає змогу почути ці пісні в аналоговому форматі. Плівка клавішних і чистий вокал найкраще звучать саме на платівці. Сторони A і B розраховані на два послідовні сеанси прослуховування. Така платівка буде доброю частиною колекції любителів поп-музики, синті-попу й нової хвилі.</p><p>Треклист:<br>Сторона A<br>A1 - Take On Me<br>A2 - Cry Wolf<br>A3 - Touchy<br>A4 - You Are The One (Remix)<br>A5 - Manhattan Skyline<br>A6 - The Blood That Moves The Body<br>A7 - Hunting High And Low (Remix)<br>Сторона B<br>B1 - Move To Memphis<br>B2 - I've Been Losing You<br>B3 - The Living Daylights<br>B4 - Crying In The Rain<br>B5 - I Call Your Name<br>B6 - Stay On These Roads<br>B7 - The Sun Always Shines On TV</p>]]></description_ua>
+    <keywords>A-Ha – Headlines And Deadlines the hits of A-Ha, A-Ha Headlines And Deadlines the hits of A-Ha, A-Ha, Headlines And Deadlines the hits of A-Ha, Headlines And Deadlines the hits of A-Ha A-Ha, A-Ha Headlines And Deadlines the hits of A-Ha на вінілі, A-Ha на вінілі, вініл A-Ha Headlines And Deadlines the hits of A-Ha, A-Ha Headlines And Deadlines the hits of A-Ha вініл, платівка A-Ha Headlines And Deadlines the hits of A-Ha, A-Ha Headlines And Deadlines the hits of A-Ha платівка, вінілова платівка A-Ha Headlines And Deadlines the hits of A-Ha, A-Ha Headlines And Deadlines the hits of A-Ha вінілова платівка, вініл, платівка, вінілова платівка, А-ха, А-ха вініл, А-ха платівка, a-ha, headlines and deadlines the hits of a-ha, warner music</keywords>
+    <keywords_ua>A-Ha – Headlines And Deadlines the hits of A-Ha, A-Ha Headlines And Deadlines the hits of A-Ha, A-Ha, Headlines And Deadlines the hits of A-Ha, Headlines And Deadlines the hits of A-Ha A-Ha, A-Ha Headlines And Deadlines the hits of A-Ha на вінілі, A-Ha на вінілі, вініл A-Ha Headlines And Deadlines the hits of A-Ha, A-Ha Headlines And Deadlines the hits of A-Ha вініл, платівка A-Ha Headlines And Deadlines the hits of A-Ha, A-Ha Headlines And Deadlines the hits of A-Ha платівка, вінілова платівка A-Ha Headlines And Deadlines the hits of A-Ha, A-Ha Headlines And Deadlines the hits of A-Ha вінілова платівка, вініл, платівка, вінілова платівка, А-ха, А-ха вініл, А-ха платівка, a-ha, headlines and deadlines the hits of a-ha, warner music</keywords_ua>
+    <param name="Виробник">A-Ha</param>
+    <param name="Лейбл">Warner Music</param>
+    <param name="Рік видання">2018</param>
+    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Жанр">Pop / Synth-pop / New Wave</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Конверт</param>
     <dimensions>
       <weight unit="kg">0.5</weight>
       <width unit="cm">33.0</width>
