@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-21 19:53">
+<yml_catalog date="2026-12-25 11:53">
 <shop>
 <name>Echo Hits</name>
 <company>Echo Hits</company>
@@ -20,290 +20,116 @@
   <category id="157932651">СD-Диски</category>
 </categories>
 <offers>
-  <offer id="cigarettes-after-sex-cry-720841217343" available="true">
-    <name>Cigarettes After Sex – Cry (Cassette, Limited Edition)</name>
-    <name_ua>Cigarettes After Sex – Cry (Cassette, Limited Edition)</name_ua>
-    <categoryId>153227714</categoryId>
+  <offer id="siouxsie-and-the-banshees-kaleidoscope-602498435106" available="true">
+    <name>Siouxsie And The Banshees – Kaleidoscope (CD)</name>
+    <name_ua>Siouxsie And The Banshees – Kaleidoscope (CD)</name_ua>
+    <categoryId>157932651</categoryId>
     <price>199</price>
     <currencyId>UAH</currencyId>
-    <barcode>720841217343</barcode>
-    <picture>https://balka-book.com/files/2026/01_07/15_26/u_files_store_21_15.jpg</picture>
-    <picture>https://balka-book.com/files/2026/01_07/15_26/u_files_store_21_16.jpg</picture>
-    <picture>https://balka-book.com/files/2026/01_07/15_26/u_files_store_21_17.jpg</picture>
-    <picture>https://balka-book.com/files/2026/01_07/15_26/u_files_store_21_18.jpg</picture>
-    <picture>https://balka-book.com/files/2026/01_07/15_26/u_files_store_21_19.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная компакт-кассета (Cassette)</b></p><p>Cigarettes After Sex – Cry: релиз на легендарном лейбле Partisan Records, выпущенный на кассете в 2019 году. Для тех, кто любит слушать музыку неспешно, с паузами между сторонами и ритуалом переворачивания кассеты.</p><p>Стиль релиза – дрим-поп с оттенками рока: приглушённые гитары, размытое мягкое звучание и камерная, интимная атмосфера. Это музыка для позднего вечера, дождя за окном и долгих размышлений.</p><p>Кассетный формат добавляет звучанию тёплый аналоговый характер, который отлично сочетается с меланхоличной эстетикой группы. Фирменное издание от Partisan Records – отличное дополнение к коллекции и хороший вариант для прослушивания на кассетном плеере.</p><p>Треклист:<br>1 - Don't Let Me Go<br>2 - Kiss It Off Me<br>3 - Heavenly<br>4 - You're The Only Good Thing In My Life<br>5 - Touch<br>6 - Hentai<br>7 - Cry<br>8 - Falling In Love<br>9 - Pure</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова компакт-касета (Cassette)</b></p><p>Cigarettes After Sex – Cry: реліз на легендарному лейблі Partisan Records, випущений на касеті у 2019 році. Для тих, хто любить слухати музику повільно, з паузами між сторонами та ритуалом перевертання касети.</p><p>Стиль релізу – дрім-поп із відтінками року: приглушені гітари, розмите м'яке звучання та камерна, інтимна атмосфера. Це музика для пізнього вечора, дощу за вікном і довгих думок.</p><p>Касетний формат додає звучанню теплого аналогового характеру, який чудово пасує до меланхолійної естетики гурту. Фірмове видання від Partisan Records – гарний додаток до колекції та відмінний варіант для прослуховування на касетному програвачі.</p><p>Треклист:<br>1 - Don't Let Me Go<br>2 - Kiss It Off Me<br>3 - Heavenly<br>4 - You're The Only Good Thing In My Life<br>5 - Touch<br>6 - Hentai<br>7 - Cry<br>8 - Falling In Love<br>9 - Pure</p>]]></description_ua>
-    <keywords>Cigarettes After Sex – Cry, Cigarettes After Sex Cry, Cigarettes After Sex, Cry, Cry Cigarettes After Sex, Cigarettes After Sex Cry на касеті, Cigarettes After Sex на касеті, касета Cigarettes After Sex Cry, Cigarettes After Sex Cry касета, компакт-касета Cigarettes After Sex Cry, Cigarettes After Sex Cry компакт-касета, аудіокасета Cigarettes After Sex Cry, Cigarettes After Sex Cry аудіокасета, магнітофонна касета Cigarettes After Sex Cry, Cigarettes After Sex Cry магнітофонна касета, касета, компакт-касета, аудіокасета, магнітофонна касета, Сигаретс Афтер Секс, Сигаретс Афтер Секс касета, Сигаретс Афтер Секс компакт-касета, cigarettes after sex, cry, partisan records</keywords>
-    <keywords_ua>Cigarettes After Sex – Cry, Cigarettes After Sex Cry, Cigarettes After Sex, Cry, Cry Cigarettes After Sex, Cigarettes After Sex Cry на касеті, Cigarettes After Sex на касеті, касета Cigarettes After Sex Cry, Cigarettes After Sex Cry касета, компакт-касета Cigarettes After Sex Cry, Cigarettes After Sex Cry компакт-касета, аудіокасета Cigarettes After Sex Cry, Cigarettes After Sex Cry аудіокасета, магнітофонна касета Cigarettes After Sex Cry, Cigarettes After Sex Cry магнітофонна касета, касета, компакт-касета, аудіокасета, магнітофонна касета, Сигаретс Афтер Секс, Сигаретс Афтер Секс касета, Сигаретс Афтер Секс компакт-касета, cigarettes after sex, cry, partisan records</keywords_ua>
-    <param name="Виробник">Cigarettes After Sex</param>
-    <param name="Лейбл">Partisan Records</param>
+    <barcode>602498435106</barcode>
+    <picture>https://balka-book.com/files/2024/12_18/20_11/u_files_store_21_5.jpg</picture>
+    <picture>https://balka-book.com/files/2024/12_18/20_11/u_files_store_21_6.jpg</picture>
+    <picture>https://balka-book.com/files/2024/12_18/20_11/u_files_store_21_7.jpg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Kaleidoscope - релиз Siouxsie And The Banshees, одного из самых узнаваемых имён британской пост-панк сцены. Этот компакт-диск вышел на лейбле Polydor в 2020 году. Он станет достойным дополнением к подборке классического пост-панка и новой волны.</p><p>Музыка в стилях New Wave и Post-Punk - это острые гитарные фактуры, напряжённый ритм и холодная атмосферность, за которые любили Banshees. Альбом для тех, кто ценит мрачную элегантность, экспериментальный дух и энергию конца 70-х и начала 80-х.</p><p>Фирменный CD от Polydor удобно слушать и дома, и в дороге, а компактный формат легко впишется в любую коллекцию. Диск подойдёт и для знакомства с группой, и для пополнения уже собранной подборки.</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Kaleidoscope - реліз Siouxsie And The Banshees, одного з найвпізнаваніших імен британської пост-панк сцени. Цей компакт-диск вийшов на лейблі Polydor у 2020 році. Він стане гідним доповненням до добірки класичного пост-панку і нової хвилі.</p><p>Музика в стилях New Wave та Post-Punk - це гострі гітарні фактури, напружений ритм і холодна атмосферність, за які любили Banshees. Альбом для тих, хто цінує похмуру елегантність, експериментальний дух та енергію кінця 70-х і початку 80-х.</p><p>Фірмовий CD від Polydor зручно слухати і вдома, і в дорозі, а компактний формат легко вписується в будь-яку колекцію. Диск вдалий і для знайомства з гуртом, і для поповнення вже зібраної добірки.</p>]]></description_ua>
+    <keywords>Siouxsie And The Banshees – Kaleidoscope, Siouxsie And The Banshees Kaleidoscope, Siouxsie And The Banshees, Kaleidoscope, Kaleidoscope Siouxsie And The Banshees, Siouxsie And The Banshees Kaleidoscope на cd, Siouxsie And The Banshees на cd, cd Siouxsie And The Banshees Kaleidoscope, Siouxsie And The Banshees Kaleidoscope cd, диск Siouxsie And The Banshees Kaleidoscope, Siouxsie And The Banshees Kaleidoscope диск, компакт-диск Siouxsie And The Banshees Kaleidoscope, Siouxsie And The Banshees Kaleidoscope компакт-диск, cd, диск, компакт-диск, Сьюзі енд зе Бенші, Сьюзі енд зе Бенші cd, Сьюзі енд зе Бенші диск, siouxsie and the banshees, kaleidoscope, polydor</keywords>
+    <keywords_ua>Siouxsie And The Banshees – Kaleidoscope, Siouxsie And The Banshees Kaleidoscope, Siouxsie And The Banshees, Kaleidoscope, Kaleidoscope Siouxsie And The Banshees, Siouxsie And The Banshees Kaleidoscope на cd, Siouxsie And The Banshees на cd, cd Siouxsie And The Banshees Kaleidoscope, Siouxsie And The Banshees Kaleidoscope cd, диск Siouxsie And The Banshees Kaleidoscope, Siouxsie And The Banshees Kaleidoscope диск, компакт-диск Siouxsie And The Banshees Kaleidoscope, Siouxsie And The Banshees Kaleidoscope компакт-диск, cd, диск, компакт-диск, Сьюзі енд зе Бенші, Сьюзі енд зе Бенші cd, Сьюзі енд зе Бенші диск, siouxsie and the banshees, kaleidoscope, polydor</keywords_ua>
+    <param name="Виробник">Siouxsie And The Banshees</param>
+    <param name="Лейбл">Polydor</param>
+    <param name="Рік видання">2020</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Jewel Case</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="rammstein-mutter-0602435837994" available="true">
+    <name>Rammstein – Mutter (CD)</name>
+    <name_ua>Rammstein – Mutter (CD)</name_ua>
+    <categoryId>157932651</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>0602435837994</barcode>
+    <picture>https://balka-book.com/files/2025/01_27/15_09/u_files_store_21_6.jpg</picture>
+    <picture>https://balka-book.com/files/2025/01_27/15_09/u_files_store_21_7.jpg</picture>
+    <picture>https://balka-book.com/files/2025/01_27/15_09/u_files_store_21_8.jpg</picture>
+    <picture>https://balka-book.com/files/2025/01_27/15_09/u_files_store_21_9.jpg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Mutter - один из самых узнаваемых альбомов Rammstein, немецкой группы, чьё звучание давно стало визитной карточкой индастриал-метала. Это издание на CD вышло на лейбле Universal Music в 2021 году. Оно подойдёт и тем, кто собирает дискографию группы, и тем, кто хочет слушать альбом на полноценном физическом носителе.</p><p>Стиль - Industrial Metal в рамках рок-жанра. На Mutter тяжёлые гитарные риффы сочетаются с механическим, индустриальным ритмом. Добавьте к этому глубокий вокал на немецком - и получится атмосфера, которую трудно спутать с чем-либо другим. Альбом хорошо звучит и громко, и на полной концентрации в наушниках.</p><p>CD - это удобный формат: диск и буклет, которые приятно держать в руках, чёткое цифровое звучание без лишних хлопот с настройкой и полноценное прослушивание альбома от первой до последней композиции. Такая позиция станет достойным дополнением к коллекции рок- и метал-релизов.</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Mutter - один із найвпізнаваніших альбомів Rammstein, німецької групи, чиє звучання давно стало візитівкою індастріал-металу. Це видання на CD вийшло на лейблі Universal Music у 2021 році. Воно підійде і тим, хто збирає дискографію гурту, і тим, хто хоче слухати альбом на повноцінному фізичному носії.</p><p>Стиль - Industrial Metal у рамках рок-жанру. На Mutter важкі гітарні рифи поєднуються з механічним, індустріальним ритмом. Додайте до цього глибокий вокал німецькою - і вийде атмосфера, яку важко сплутати з будь-чим іншим. Альбом добре звучить і гучно, і на повній концентрації у навушниках.</p><p>CD - це зручний формат: диск і буклет, які приємно тримати в руках, чітке цифрове звучання без зайвих клопотів з налаштуванням і повноцінне прослуховування альбому від першої до останньої композиції. Така позиція стане гідним доповненням до колекції рок- та метал-релізів.</p>]]></description_ua>
+    <keywords>Rammstein – Mutter, Rammstein Mutter, Rammstein, Mutter, Mutter Rammstein, Rammstein Mutter на cd, Rammstein на cd, cd Rammstein Mutter, Rammstein Mutter cd, диск Rammstein Mutter, Rammstein Mutter диск, компакт-диск Rammstein Mutter, Rammstein Mutter компакт-диск, cd, диск, компакт-диск, Рамштайн, Рамштайн cd, Рамштайн диск, rammstein, mutter, universal music</keywords>
+    <keywords_ua>Rammstein – Mutter, Rammstein Mutter, Rammstein, Mutter, Mutter Rammstein, Rammstein Mutter на cd, Rammstein на cd, cd Rammstein Mutter, Rammstein Mutter cd, диск Rammstein Mutter, Rammstein Mutter диск, компакт-диск Rammstein Mutter, Rammstein Mutter компакт-диск, cd, диск, компакт-диск, Рамштайн, Рамштайн cd, Рамштайн диск, rammstein, mutter, universal music</keywords_ua>
+    <param name="Виробник">Rammstein</param>
+    <param name="Лейбл">Universal Music</param>
+    <param name="Рік видання">2021</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Jewel Case</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="nine-inch-nails-the-downward-spiral-731452212627" available="true">
+    <name>Nine Inch Nails – The Downward Spiral (CD, Repress)</name>
+    <name_ua>Nine Inch Nails – The Downward Spiral (CD, Repress)</name_ua>
+    <categoryId>157932651</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>731452212627</barcode>
+    <picture>https://balka-book.com/files/2024/12_20/13_38/u_files_store_21_6.jpg</picture>
+    <picture>https://balka-book.com/files/2024/12_20/13_38/u_files_store_21_7.jpg</picture>
+    <picture>https://balka-book.com/files/2024/12_20/13_38/u_files_store_21_8.jpg</picture>
+    <picture>https://balka-book.com/files/2024/12_20/13_38/u_files_store_21_9.jpg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>The Downward Spiral — альбом Nine Inch Nails, проекта, с которым ассоциируется индустриальный звук в рок-музыке. Это издание вышло на лейбле Island Records в 2020 году, так что вам не придётся искать старые диски с потёртыми коробками.</p><p>Здесь сочетаются индастриал, экспериментальная электроника и элементы даунтемпо. Тяжёлые гитары, холодные синтезаторные фактуры, ритмы, которые то давят, то рассыпаются, и мрачная атмосфера создают цельный, напряжённый и очень личный звуковой мир. Альбом хорошо слушать целиком, от начала до конца, как единую историю.</p><p>Фирменный CD от Island Records подойдёт и тем, кто хочет иметь этот материал на удобном и надёжном носителе, и тем, кто собирает полку тяжёлой альтернативной электроники. Диск легко добавить в коллекцию рядом с другими классическими индастриал-релизами.</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>The Downward Spiral — альбом Nine Inch Nails, проєкту, з яким асоціюється індустріальний звук у рок-музиці. Це видання вийшло на лейблі Island Records у 2020 році, тож вам не доведеться шукати старі диски з потертими коробками.</p><p>Тут поєднуються індастріал, експериментальна електроніка та елементи даунтемпо. Важкі гітари, холодні синтезаторні фактури, ритми, що то тиснуть, то розсипаються, і похмура атмосфера створюють цілісний, напружений і дуже особистий звуковий світ. Альбом добре слухати повністю, від початку до кінця, як єдину історію.</p><p>Фірмовий CD від Island Records підійде і тим, хто хоче мати цей матеріал на зручному та надійному носії, і тим, хто збирає полицю з важкої альтернативної електроніки. Диск легко додати до колекції поруч з іншими класичними індастріал-релізами.</p>]]></description_ua>
+    <keywords>Nine Inch Nails – The Downward Spiral, Nine Inch Nails The Downward Spiral, Nine Inch Nails, The Downward Spiral, The Downward Spiral Nine Inch Nails, Nine Inch Nails The Downward Spiral на cd, Nine Inch Nails на cd, cd Nine Inch Nails The Downward Spiral, Nine Inch Nails The Downward Spiral cd, диск Nine Inch Nails The Downward Spiral, Nine Inch Nails The Downward Spiral диск, компакт-диск Nine Inch Nails The Downward Spiral, Nine Inch Nails The Downward Spiral компакт-диск, cd, диск, компакт-диск, Найн Інч Нейлз, Найн Інч Нейлз cd, Найн Інч Нейлз диск, nine inch nails, the downward spiral, island records</keywords>
+    <keywords_ua>Nine Inch Nails – The Downward Spiral, Nine Inch Nails The Downward Spiral, Nine Inch Nails, The Downward Spiral, The Downward Spiral Nine Inch Nails, Nine Inch Nails The Downward Spiral на cd, Nine Inch Nails на cd, cd Nine Inch Nails The Downward Spiral, Nine Inch Nails The Downward Spiral cd, диск Nine Inch Nails The Downward Spiral, Nine Inch Nails The Downward Spiral диск, компакт-диск Nine Inch Nails The Downward Spiral, Nine Inch Nails The Downward Spiral компакт-диск, cd, диск, компакт-диск, Найн Інч Нейлз, Найн Інч Нейлз cd, Найн Інч Нейлз диск, nine inch nails, the downward spiral, island records</keywords_ua>
+    <param name="Виробник">Nine Inch Nails</param>
+    <param name="Лейбл">Island Records</param>
+    <param name="Рік видання">2020</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Jewel Case</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="nine-inch-nails-the-fragile-606949047320" available="true">
+    <name>Nine Inch Nails – The Fragile (2CD)</name>
+    <name_ua>Nine Inch Nails – The Fragile (2CD)</name_ua>
+    <categoryId>157932651</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>606949047320</barcode>
+    <picture>https://balka-book.com/files/2025/02_04/14_59/u_files_store_21_4.jpg</picture>
+    <picture>https://balka-book.com/files/2025/02_04/14_59/u_files_store_21_5.jpg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>The Fragile – один из самых амбициозных альбомов Nine Inch Nails, проекта Трента Резнора. Первоначально пластинка вышла в 1999 году как масштабный двойной альбом. Это издание на лейбле Nothing Records датировано 2019 годом и позволяет поставить этот релиз на полку в удобном формате CD.</p><p>Звучание относится к индастриалу с выразительным влиянием эмбиента, электроники и альтернативного рока. Холодные фактурные текстуры, тяжёлые гитары и атмосферные электронные слои создают плотную, кинематографичную картину. Это музыка для внимательного прослушивания от начала до конца.</p><p>Диск подойдёт как поклонникам Nine Inch Nails, так и тем, кто собирает подборку индастриал-рока и электронной музыки на физических носителях. Перед отправкой мы проверяем состояние носителя и упаковки, чтобы вы получили именно тот диск, который видите на фото.</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>The Fragile – один із найамбітніших альбомів Nine Inch Nails, проєкту Трента Резнора. Первісно платівка вийшла 1999 року як масштабний подвійний альбом. Це видання на лейблі Nothing Records датоване 2019 роком і дає змогу поставити цей реліз на полицю в зручному форматі CD.</p><p>Звучання належить до індастріалу з виразним впливом ембієнту, електроніки та альтернативного року. Холодні фактурні текстури, важкі гітари та атмосферні електронні шари створюють щільну, кінематографічну картину. Це музика для уважного прослуховування від початку до кінця.</p><p>Диск підійде як шанувальникам Nine Inch Nails, так і тим, хто будує добірку індастріал-року та електронної музики на фізичних носіях. Перед відправкою ми перевіряємо стан носія та упаковки, щоб ви отримали саме той диск, який бачите на фото.</p>]]></description_ua>
+    <keywords>Nine Inch Nails – The Fragile, Nine Inch Nails The Fragile, Nine Inch Nails, The Fragile, The Fragile Nine Inch Nails, Nine Inch Nails The Fragile на cd, Nine Inch Nails на cd, cd Nine Inch Nails The Fragile, Nine Inch Nails The Fragile cd, диск Nine Inch Nails The Fragile, Nine Inch Nails The Fragile диск, компакт-диск Nine Inch Nails The Fragile, Nine Inch Nails The Fragile компакт-диск, cd, диск, компакт-диск, Найн Інч Нейлз, Найн Інч Нейлз cd, Найн Інч Нейлз диск, nine inch nails, the fragile, nothing records</keywords>
+    <keywords_ua>Nine Inch Nails – The Fragile, Nine Inch Nails The Fragile, Nine Inch Nails, The Fragile, The Fragile Nine Inch Nails, Nine Inch Nails The Fragile на cd, Nine Inch Nails на cd, cd Nine Inch Nails The Fragile, Nine Inch Nails The Fragile cd, диск Nine Inch Nails The Fragile, Nine Inch Nails The Fragile диск, компакт-диск Nine Inch Nails The Fragile, Nine Inch Nails The Fragile компакт-диск, cd, диск, компакт-диск, Найн Інч Нейлз, Найн Інч Нейлз cd, Найн Інч Нейлз диск, nine inch nails, the fragile, nothing records</keywords_ua>
+    <param name="Виробник">Nine Inch Nails</param>
+    <param name="Лейбл">Nothing Records</param>
     <param name="Рік видання">2019</param>
-    <param name="Носій інформації">Компакт-касета</param>
-    <param name="Жанр">Pop/Rock</param>
-    <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">1</param>
-    <param name="Упаковка">Коробка</param>
-    <param name="Особливості видання">Limited Edition</param>
-    <dimensions>
-      <weight unit="kg">0.5</weight>
-      <width unit="cm">17.0</width>
-      <height unit="cm">12.0</height>
-      <length unit="cm">9.0</length>
-    </dimensions>
-  </offer>
-  <offer id="joe-hisaishi-the-mystery-of-the-flying-stone-castle-in-the-s-4988008085815" available="true">
-    <name>Joe Hisaishi – The Mystery of the Flying Stone: Castle in the Sky Soundtrack (LP, Vinyl, Gatefold, Limited Edition, Reissue)</name>
-    <name_ua>Joe Hisaishi – The Mystery of the Flying Stone: Castle in the Sky Soundtrack (LP, Vinyl, Gatefold, Limited Edition, Reissue)</name_ua>
-    <categoryId>153623236</categoryId>
-    <price>199</price>
-    <currencyId>UAH</currencyId>
-    <barcode>4988008085815</barcode>
-    <picture>https://balka-book.com/files/2023/11_13/19_58/u_files_store_21_100.jpg</picture>
-    <picture>https://balka-book.com/files/2026/03_26/12_02/u_files_store_1_2848764.png</picture>
-    <picture>https://balka-book.com/files/2023/11_13/19_58/u_files_store_21_101.jpg</picture>
-    <picture>https://balka-book.com/files/2026/03_26/12_02/u_files_store_1_2848766.png</picture>
-    <picture>https://balka-book.com/files/2023/11_13/19_58/u_files_store_21_102.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Саундтрек к аниме «Castle in the Sky» в исполнении Joe Hisaishi, выпущенный на Studio Ghibli Records в 2018 году. Это 14 композиций на двух сторонах: от нежной «Girl who fell from the sky» и бодрой «Fun fight» до величественной titular-темы «Castle in the Sky» и драматичной «Collapse of Laputa». Музыка объединяет кинематографические оркестровые темы, лиричные мелодии и вокальные номера, в частности «Put you on top».</p><p>Винил подчёркивает тёплую фактуру струнных и духовых и глубину оркестрового звучания, которую так любят в саундтреках к анимации. Пластинка подойдёт для вечернего прослушивания от первого до последнего трека и станет хорошим дополнением к подборке киномузыки.</p><p>Треклист:<br>A1 - Girl who fell from the sky<br>A2 - Slug Valley Morning<br>A3 - Fun fight<br>A4 - Memories of Gondoa<br>A5 - Puzzle of Disappointment<br>A6 - Robot Soldier<br>A7 - Chorus Put you on top<br>B1 - Theta's Determination<br>B2 - On the Tiger Moth<br>B3 - Omen of destruction<br>B4 - Moonlight Sea of Clouds<br>B5 - Castle in the Sky<br>B6 - Collapse of Laputa<br>B7 - Put you on top</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Саундтрек до аніме «Castle in the Sky» у виконанні Joe Hisaishi, виданий на Studio Ghibli Records у 2018 році. Це 14 композицій на двох сторонах: від ніжної «Girl who fell from the sky» і бадьорої «Fun fight» до величної титульної «Castle in the Sky» та драматичної «Collapse of Laputa». Музика поєднає кінематографічні оркестрові теми, ліричні мелодії та вокальні номери, зокрема «Put you on top».</p><p>Вініл підкреслює теплу фактуру струнних і духових та глибину оркестрового звучання, яку так люблять у саундтреках до анімації. Платівка добре підійде для вечірнього прослуховування від першого до останнього треку та стане гарним доповненням до добірки кіномузики.</p><p>Треклист:<br>A1 - Girl who fell from the sky<br>A2 - Slug Valley Morning<br>A3 - Fun fight<br>A4 - Memories of Gondoa<br>A5 - Puzzle of Disappointment<br>A6 - Robot Soldier<br>A7 - Chorus Put you on top<br>B1 - Theta's Determination<br>B2 - On the Tiger Moth<br>B3 - Omen of destruction<br>B4 - Moonlight Sea of Clouds<br>B5 - Castle in the Sky<br>B6 - Collapse of Laputa<br>B7 - Put you on top</p>]]></description_ua>
-    <keywords>Joe Hisaishi – The Mystery of the Flying Stone: Castle in the Sky Soundtrack, Joe Hisaishi The Mystery of the Flying Stone: Castle in the Sky Soundtrack, Joe Hisaishi, The Mystery of the Flying Stone: Castle in the Sky Soundtrack, The Mystery of the Flying Stone: Castle in the Sky Soundtrack Joe Hisaishi, Joe Hisaishi The Mystery of the Flying Stone: Castle in the Sky Soundtrack на вінілі, Joe Hisaishi на вінілі, вініл Joe Hisaishi The Mystery of the Flying Stone: Castle in the Sky Soundtrack, Joe Hisaishi The Mystery of the Flying Stone: Castle in the Sky Soundtrack вініл, платівка Joe Hisaishi The Mystery of the Flying Stone: Castle in the Sky Soundtrack, Joe Hisaishi The Mystery of the Flying Stone: Castle in the Sky Soundtrack платівка, вінілова платівка Joe Hisaishi The Mystery of the Flying Stone: Castle in the Sky Soundtrack, Joe Hisaishi The Mystery of the Flying Stone: Castle in the Sky Soundtrack вінілова платівка, вініл, платівка, вінілова платівка, Джо Хісаїші, Джо Хісаїші вініл</keywords>
-    <keywords_ua>Joe Hisaishi – The Mystery of the Flying Stone: Castle in the Sky Soundtrack, Joe Hisaishi The Mystery of the Flying Stone: Castle in the Sky Soundtrack, Joe Hisaishi, The Mystery of the Flying Stone: Castle in the Sky Soundtrack, The Mystery of the Flying Stone: Castle in the Sky Soundtrack Joe Hisaishi, Joe Hisaishi The Mystery of the Flying Stone: Castle in the Sky Soundtrack на вінілі, Joe Hisaishi на вінілі, вініл Joe Hisaishi The Mystery of the Flying Stone: Castle in the Sky Soundtrack, Joe Hisaishi The Mystery of the Flying Stone: Castle in the Sky Soundtrack вініл, платівка Joe Hisaishi The Mystery of the Flying Stone: Castle in the Sky Soundtrack, Joe Hisaishi The Mystery of the Flying Stone: Castle in the Sky Soundtrack платівка, вінілова платівка Joe Hisaishi The Mystery of the Flying Stone: Castle in the Sky Soundtrack, Joe Hisaishi The Mystery of the Flying Stone: Castle in the Sky Soundtrack вінілова платівка, вініл, платівка, вінілова платівка, Джо Хісаїші, Джо Хісаїші вініл</keywords_ua>
-    <param name="Виробник">Joe Hisaishi</param>
-    <param name="Лейбл">Studio Ghibli Records</param>
-    <param name="Рік видання">2018</param>
-    <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Soundtrack / Classical</param>
-    <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">1</param>
-    <param name="Упаковка">Конверт</param>
-    <param name="Особливості видання">Limited Edition</param>
-    <dimensions>
-      <weight unit="kg">0.5</weight>
-      <width unit="cm">33.0</width>
-      <height unit="cm">3.0</height>
-      <length unit="cm">33.0</length>
-    </dimensions>
-  </offer>
-  <offer id="joe-hisaishi-kiki-s-delivery-service-soundtrack-4988008087314" available="true">
-    <name>Joe Hisaishi – Kiki’s Delivery Service Soundtrack (LP, Vinyl, Reissue, Remastered)</name>
-    <name_ua>Joe Hisaishi – Kiki’s Delivery Service Soundtrack (LP, Vinyl, Reissue, Remastered)</name_ua>
-    <categoryId>153623236</categoryId>
-    <price>199</price>
-    <currencyId>UAH</currencyId>
-    <barcode>4988008087314</barcode>
-    <picture>https://balka-book.com/files/2026/02_16/19_20/u_files_store_1_2778229.jpg</picture>
-    <picture>https://balka-book.com/files/2026/02_16/19_20/u_files_store_1_2778232.png</picture>
-    <picture>https://balka-book.com/files/2023/09_20/15_28/u_files_store_21_195.jpg</picture>
-    <picture>https://balka-book.com/files/2026/02_16/19_20/u_files_store_1_2778234.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Kiki's Delivery Service Soundtrack – музыка к анимационному фильму Studio Ghibli, которую написал Joe Hisaishi. Издание 2020 года вышло на лейбле Studio Ghibli Records. Названия треков рассказывают историю: от первого вылета из дома («Departure») и города с видом на море («Town with a view of the sea») до полётов, работы в пекарне и летнего приключения над городом.</p><p>Это саундтрек из мира анимации: 21 композиция на двух сторонах пластинки. Здесь есть и лёгкие, светлые темы для солнечных дней, и более лиричные эпизоды вроде «Heartbroken Kiki», и финальная «If you are surrounded by kindness». Формат винила позволяет слушать эту музыку целиком, от первого трека стороны A до последнего трека стороны B. Пластинка станет хорошим дополнением к подборке саундтреков и музыки студии Ghibli.</p><p>A1 - On a sunny day ...<br>A2 - Departure<br>A3 - Town with a view of the sea<br>A4 - Flying courier service<br>A5 - Bakery helper<br>A6 - Starting work<br>A7 - Substitute Gigi<br>A8 - Jeff<br>A9 - Kiki is very busy<br>A10 - I Can't Make it to the party<br>B1 - Things for Mr . Osono ...<br>B2 - Propeller bicycle<br>B3 - I can't fly !<br>B4 - Heartbroken Kiki<br>B5 - To Ursula's hut<br>B6 - Mysterious Picture<br>B7 - Wild Flying Freedom Adventure<br>B8 - Grandpa's deck brush<br>B9 - Rendezvous with deck brush<br>B10 - Rouge's message<br>B11 - If you are surrounded by kindness</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Kiki's Delivery Service Soundtrack – музика до анімаційного фільму Studio Ghibli, яку написав Joe Hisaishi. Видання 2020 року вийшло на лейблі Studio Ghibli Records. Назви треків розповідають історію: від першого вильоту з дому («Departure») і міста з видом на море («Town with a view of the sea») до польотів, роботи в пекарні та літньої пригоди над містом.</p><p>Це саундтрек зі світу анімації: 21 композиція на двох сторонах платівки. Тут є і легкі, світлі теми для сонячних днів, і ліричніші епізоди на кшталт «Heartbroken Kiki», і фінальна «If you are surrounded by kindness». Формат вінілу дає змогу слухати цю музику повністю, від першого треку сторони A до останнього треку сторони B. Платівка стане гарним доповненням до добірки саундтреків і музики зі студії Ghibli.</p><p>A1 - On a sunny day ...<br>A2 - Departure<br>A3 - Town with a view of the sea<br>A4 - Flying courier service<br>A5 - Bakery helper<br>A6 - Starting work<br>A7 - Substitute Gigi<br>A8 - Jeff<br>A9 - Kiki is very busy<br>A10 - I Can't Make it to the party<br>B1 - Things for Mr . Osono ...<br>B2 - Propeller bicycle<br>B3 - I can't fly !<br>B4 - Heartbroken Kiki<br>B5 - To Ursula's hut<br>B6 - Mysterious Picture<br>B7 - Wild Flying Freedom Adventure<br>B8 - Grandpa's deck brush<br>B9 - Rendezvous with deck brush<br>B10 - Rouge's message<br>B11 - If you are surrounded by kindness</p>]]></description_ua>
-    <keywords>Joe Hisaishi – Kiki’s Delivery Service Soundtrack, Joe Hisaishi Kiki’s Delivery Service Soundtrack, Joe Hisaishi, Kiki’s Delivery Service Soundtrack, Kiki’s Delivery Service Soundtrack Joe Hisaishi, Joe Hisaishi Kiki’s Delivery Service Soundtrack на вінілі, Joe Hisaishi на вінілі, вініл Joe Hisaishi Kiki’s Delivery Service Soundtrack, Joe Hisaishi Kiki’s Delivery Service Soundtrack вініл, платівка Joe Hisaishi Kiki’s Delivery Service Soundtrack, Joe Hisaishi Kiki’s Delivery Service Soundtrack платівка, вінілова платівка Joe Hisaishi Kiki’s Delivery Service Soundtrack, Joe Hisaishi Kiki’s Delivery Service Soundtrack вінілова платівка, вініл, платівка, вінілова платівка, Джо Хісаїші, Джо Хісаїші вініл, Джо Хісаїші платівка, joe hisaishi, kiki’s delivery service soundtrack, studio ghibli records</keywords>
-    <keywords_ua>Joe Hisaishi – Kiki’s Delivery Service Soundtrack, Joe Hisaishi Kiki’s Delivery Service Soundtrack, Joe Hisaishi, Kiki’s Delivery Service Soundtrack, Kiki’s Delivery Service Soundtrack Joe Hisaishi, Joe Hisaishi Kiki’s Delivery Service Soundtrack на вінілі, Joe Hisaishi на вінілі, вініл Joe Hisaishi Kiki’s Delivery Service Soundtrack, Joe Hisaishi Kiki’s Delivery Service Soundtrack вініл, платівка Joe Hisaishi Kiki’s Delivery Service Soundtrack, Joe Hisaishi Kiki’s Delivery Service Soundtrack платівка, вінілова платівка Joe Hisaishi Kiki’s Delivery Service Soundtrack, Joe Hisaishi Kiki’s Delivery Service Soundtrack вінілова платівка, вініл, платівка, вінілова платівка, Джо Хісаїші, Джо Хісаїші вініл, Джо Хісаїші платівка, joe hisaishi, kiki’s delivery service soundtrack, studio ghibli records</keywords_ua>
-    <param name="Виробник">Joe Hisaishi</param>
-    <param name="Лейбл">Studio Ghibli Records</param>
-    <param name="Рік видання">2020</param>
-    <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Soundtrack</param>
-    <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">1</param>
-    <param name="Упаковка">Конверт</param>
-    <dimensions>
-      <weight unit="kg">0.5</weight>
-      <width unit="cm">33.0</width>
-      <height unit="cm">3.0</height>
-      <length unit="cm">33.0</length>
-    </dimensions>
-  </offer>
-  <offer id="joe-hisaishi-porco-rosso-soundtrack-4988008087512" available="true">
-    <name>Joe Hisaishi – Porco Rosso Soundtrack (LP, Vinyl, Reissue)</name>
-    <name_ua>Joe Hisaishi – Porco Rosso Soundtrack (LP, Vinyl, Reissue)</name_ua>
-    <categoryId>153623236</categoryId>
-    <price>199</price>
-    <currencyId>UAH</currencyId>
-    <barcode>4988008087512</barcode>
-    <picture>https://balka-book.com/files/2023/09_15/15_49/u_files_store_21_74.jpg</picture>
-    <picture>https://balka-book.com/files/2026/02_13/13_43/u_files_store_1_2772580.png</picture>
-    <picture>https://balka-book.com/files/2023/09_15/15_49/u_files_store_21_75.jpg</picture>
-    <picture>https://balka-book.com/files/2023/09_15/15_49/u_files_store_21_76.jpg</picture>
-    <picture>https://balka-book.com/files/2023/09_15/15_49/u_files_store_21_77.jpg</picture>
-    <picture>https://balka-book.com/files/2023/09_15/15_49/u_files_store_21_78.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Саундтрек к анимационному фильму «Порко Россо» от Studio Ghibli в исполнении Joe Hisaishi (Джо Хисаиси). Этот композитор давно ассоциируется с музыкой к фильмам студии. Пластинка вышла в 2020 году на лейбле Studio Ghibli Records.</p><p>В музыке есть и мелодичные оркестровые темы, и более живые, танцевальные номера. Среди треков «Wind of the times», «Flying Boatmen», «Dog Fight» и «Porco E Bella». В конце звучат две вокальные композиции в исполнении Tokiko Kato: «When the cherries ripen» и «Sometimes stories from the past». Слушать это лучше всего не спеша, сторона за стороной, от первого трека до последнего.</p><p>Это полноформатный винил на 23 композиции, распределённые между двумя сторонами. Он подойдёт и поклонникам аниме и киномузыки, и тем, кто собирает саундтреки Studio Ghibli на виниле. Перед отправкой мы проверяем состояние пластинки и обложки.</p><p>Треклист:<br>A1 - Wind of the times - When people can still be people<br>A2 - Mammaiuto<br>A3 - Addio !<br>A4 - Days of no return<br>A5 - Sepia Photo<br>A6 - Serbian march<br>A7 - Flying Boatmen<br>A8 - Doom<br>A9 - Porco E Bella<br>A10 - Fio-Seventeen<br>A11 - Piccolo Women<br>A12 - Friend<br>A13 - Partner Ship<br>A14 - Insanity<br>B1 - To the Adriatic Sea<br>B2 - In search of a distant era<br>B3 - Love at first sight in the wilderness<br>B4 - In Late Summer<br>B5 - Soul Lost<br>B6 - Dog Fight<br>B7 - Porco E Bella-Ending<br>B8 - Tokiko Kato – When the cherries ripen<br>B9 - Tokiko Kato – Sometimes stories from the past</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Саундтрек до анімаційного фільму «Порко Россо» від Studio Ghibli у виконанні Joe Hisaishi (Джо Хісаїші). Цей композитор давно асоціюється з музикою до стрічок студії. Платівка вийшла у 2020 році на лейблі Studio Ghibli Records.</p><p>У музиці є і мелодійні оркестрові теми, і більш жваві, танцювальні номери. Серед треків «Wind of the times», «Flying Boatmen», «Dog Fight» та «Porco E Bella». Наприкінці звучать дві вокальні композиції у виконанні Tokiko Kato: «When the cherries ripen» і «Sometimes stories from the past». Слухати це найкраще не поспішаючи, сторона за стороною, від першого треку до останнього.</p><p>Це повноформатний вініл на 23 композиції, розподілені між двома сторонами. Він підійде і шанувальникам аніме та кіномузики, і тим, хто збирає саундтреки Studio Ghibli на вінілі. Перед відправленням ми перевіряємо стан платівки та обкладинки.</p><p>Треклист:<br>A1 - Wind of the times - When people can still be people<br>A2 - Mammaiuto<br>A3 - Addio !<br>A4 - Days of no return<br>A5 - Sepia Photo<br>A6 - Serbian march<br>A7 - Flying Boatmen<br>A8 - Doom<br>A9 - Porco E Bella<br>A10 - Fio-Seventeen<br>A11 - Piccolo Women<br>A12 - Friend<br>A13 - Partner Ship<br>A14 - Insanity<br>B1 - To the Adriatic Sea<br>B2 - In search of a distant era<br>B3 - Love at first sight in the wilderness<br>B4 - In Late Summer<br>B5 - Soul Lost<br>B6 - Dog Fight<br>B7 - Porco E Bella-Ending<br>B8 - Tokiko Kato – When the cherries ripen<br>B9 - Tokiko Kato – Sometimes stories from the past</p>]]></description_ua>
-    <keywords>Joe Hisaishi – Porco Rosso Soundtrack, Joe Hisaishi Porco Rosso Soundtrack, Joe Hisaishi, Porco Rosso Soundtrack, Porco Rosso Soundtrack Joe Hisaishi, Joe Hisaishi Porco Rosso Soundtrack на вінілі, Joe Hisaishi на вінілі, вініл Joe Hisaishi Porco Rosso Soundtrack, Joe Hisaishi Porco Rosso Soundtrack вініл, платівка Joe Hisaishi Porco Rosso Soundtrack, Joe Hisaishi Porco Rosso Soundtrack платівка, вінілова платівка Joe Hisaishi Porco Rosso Soundtrack, Joe Hisaishi Porco Rosso Soundtrack вінілова платівка, вініл, платівка, вінілова платівка, Джо Хісаїші, Джо Хісаїші вініл, Джо Хісаїші платівка, joe hisaishi, porco rosso soundtrack, studio ghibli records</keywords>
-    <keywords_ua>Joe Hisaishi – Porco Rosso Soundtrack, Joe Hisaishi Porco Rosso Soundtrack, Joe Hisaishi, Porco Rosso Soundtrack, Porco Rosso Soundtrack Joe Hisaishi, Joe Hisaishi Porco Rosso Soundtrack на вінілі, Joe Hisaishi на вінілі, вініл Joe Hisaishi Porco Rosso Soundtrack, Joe Hisaishi Porco Rosso Soundtrack вініл, платівка Joe Hisaishi Porco Rosso Soundtrack, Joe Hisaishi Porco Rosso Soundtrack платівка, вінілова платівка Joe Hisaishi Porco Rosso Soundtrack, Joe Hisaishi Porco Rosso Soundtrack вінілова платівка, вініл, платівка, вінілова платівка, Джо Хісаїші, Джо Хісаїші вініл, Джо Хісаїші платівка, joe hisaishi, porco rosso soundtrack, studio ghibli records</keywords_ua>
-    <param name="Виробник">Joe Hisaishi</param>
-    <param name="Лейбл">Studio Ghibli Records</param>
-    <param name="Рік видання">2020</param>
-    <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Soundtrack / Classical</param>
-    <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">1</param>
-    <param name="Упаковка">Конверт</param>
-    <dimensions>
-      <weight unit="kg">0.5</weight>
-      <width unit="cm">33.0</width>
-      <height unit="cm">3.0</height>
-      <length unit="cm">33.0</length>
-    </dimensions>
-  </offer>
-  <offer id="joe-hisaishi-my-neighbor-totoro-soundtrack-4988008086218" available="true">
-    <name>Joe Hisaishi – My Neighbor Totoro Sound Book (LP, Vinyl, Limited Edition, Reissue)</name>
-    <name_ua>Joe Hisaishi – My Neighbor Totoro Sound Book (LP, Vinyl, Limited Edition, Reissue)</name_ua>
-    <categoryId>153623236</categoryId>
-    <price>199</price>
-    <currencyId>UAH</currencyId>
-    <barcode>4988008086218</barcode>
-    <picture>https://balka-book.com/files/2023/11_13/20_42/u_files_store_21_123.jpg</picture>
-    <picture>https://balka-book.com/files/2026/03_26/12_14/u_files_store_1_2848909.png</picture>
-    <picture>https://balka-book.com/files/2023/11_13/20_42/u_files_store_21_124.jpg</picture>
-    <picture>https://balka-book.com/files/2023/11_13/20_42/u_files_store_21_125.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>My Neighbor Totoro Sound Book — музыка к анимационному фильму «Мой сосед Тоторо» композитора Joe Hisaishi. Это издание 2018 года вышло на лейбле Studio Ghibli Records. Мелодии из этого саундтрека многим знакомы с детства, а на виниле они звучат тепло и по-домашнему.</p><p>Это киномузыка со светлым сказочным настроением: мелодичная, лёгкая и немного ностальгическая. В треклисте есть «Wind Path», «Stroll», «Cat Bus» и titular-композиция «My Neighbor Totoro». Пластинку приятно слушать вечерами или подарить тому, кто любит мир Studio Ghibli.</p><p>A1 - Wind path - Acoustic Version<br>A2 - Mom<br>A3 - Village of May<br>A4 - Stroll<br>A5 - My Neighbor Totoro<br>B1 - Maigo<br>B2 - Susuwatari<br>B3 - Cat Bus<br>B4 - Small Photo<br>B5 - Wind Path</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>My Neighbor Totoro Sound Book — музика до анімаційного фільму «Мій сусід Тоторо» від композитора Joe Hisaishi. Це видання 2018 року вийшло на лейблі Studio Ghibli Records. Мелодії з цього саундтрека багатьом знайомі з дитинства, а на вінілі вони звучать тепло й по-домашньому.</p><p>Це кіномузика з легким казковим настроєм: світла, мелодійна і трохи ностальгічна. У треклисті є «Wind Path», «Stroll», «Cat Bus» і заголовна «My Neighbor Totoro». Платівку приємно слухати вечорами або подарувати тому, хто любить світ Studio Ghibli.</p><p>A1 - Wind path - Acoustic Version<br>A2 - Mom<br>A3 - Village of May<br>A4 - Stroll<br>A5 - My Neighbor Totoro<br>B1 - Maigo<br>B2 - Susuwatari<br>B3 - Cat Bus<br>B4 - Small Photo<br>B5 - Wind Path</p>]]></description_ua>
-    <keywords>Joe Hisaishi – My Neighbor Totoro Sound Book, Joe Hisaishi My Neighbor Totoro Sound Book, Joe Hisaishi, My Neighbor Totoro Sound Book, My Neighbor Totoro Sound Book Joe Hisaishi, Joe Hisaishi My Neighbor Totoro Sound Book на вінілі, Joe Hisaishi на вінілі, вініл Joe Hisaishi My Neighbor Totoro Sound Book, Joe Hisaishi My Neighbor Totoro Sound Book вініл, платівка Joe Hisaishi My Neighbor Totoro Sound Book, Joe Hisaishi My Neighbor Totoro Sound Book платівка, вінілова платівка Joe Hisaishi My Neighbor Totoro Sound Book, Joe Hisaishi My Neighbor Totoro Sound Book вінілова платівка, вініл, платівка, вінілова платівка, Джо Хісаїші, Джо Хісаїші вініл, Джо Хісаїші платівка, joe hisaishi, my neighbor totoro soundtrack, studio ghibli records</keywords>
-    <keywords_ua>Joe Hisaishi – My Neighbor Totoro Sound Book, Joe Hisaishi My Neighbor Totoro Sound Book, Joe Hisaishi, My Neighbor Totoro Sound Book, My Neighbor Totoro Sound Book Joe Hisaishi, Joe Hisaishi My Neighbor Totoro Sound Book на вінілі, Joe Hisaishi на вінілі, вініл Joe Hisaishi My Neighbor Totoro Sound Book, Joe Hisaishi My Neighbor Totoro Sound Book вініл, платівка Joe Hisaishi My Neighbor Totoro Sound Book, Joe Hisaishi My Neighbor Totoro Sound Book платівка, вінілова платівка Joe Hisaishi My Neighbor Totoro Sound Book, Joe Hisaishi My Neighbor Totoro Sound Book вінілова платівка, вініл, платівка, вінілова платівка, Джо Хісаїші, Джо Хісаїші вініл, Джо Хісаїші платівка, joe hisaishi, my neighbor totoro soundtrack, studio ghibli records</keywords_ua>
-    <param name="Виробник">Joe Hisaishi</param>
-    <param name="Лейбл">Studio Ghibli Records</param>
-    <param name="Рік видання">2018</param>
-    <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Soundtrack</param>
-    <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">1</param>
-    <param name="Упаковка">Конверт</param>
-    <param name="Особливості видання">Limited Edition</param>
-    <dimensions>
-      <weight unit="kg">0.5</weight>
-      <width unit="cm">33.0</width>
-      <height unit="cm">3.0</height>
-      <length unit="cm">33.0</length>
-    </dimensions>
-  </offer>
-  <offer id="joe-hisaishi-my-neighbor-totoro-song-collection-4988008086010" available="true">
-    <name>Joe Hisaishi – My Neighbor Totoro Song Collection (LP, Vinyl, Reissue, Repress)</name>
-    <name_ua>Joe Hisaishi – My Neighbor Totoro Song Collection (LP, Vinyl, Reissue, Repress)</name_ua>
-    <categoryId>153623236</categoryId>
-    <price>199</price>
-    <currencyId>UAH</currencyId>
-    <barcode>4988008086010</barcode>
-    <picture>https://balka-book.com/files/2023/09_02/13_27/u_files_store_21_54.jpg</picture>
-    <picture>https://balka-book.com/files/2026/02_11/10_54/u_files_store_1_2768335.png</picture>
-    <picture>https://balka-book.com/files/2023/09_02/13_27/u_files_store_21_55.jpg</picture>
-    <picture>https://balka-book.com/files/2023/09_02/13_27/u_files_store_21_56.jpg</picture>
-    <picture>https://balka-book.com/files/2026/02_11/10_54/u_files_store_1_2768337.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Музыка из одного из самых тёплых миров Studio Ghibli на большом чёрном диске. «My Neighbor Totoro Song Collection» вышла в 2020 году на Studio Ghibli Records. Автор музыки — Joe Hisaishi, композитор, чьё имя неотделимо от ghibli-кино. В сборнике 11 композиций на двух сторонах: от главной темы My Neighbor Totoro до Cat Bus, Mother и праздничной Dondoko Festival. Композиция Way Of The Wind звучит и на стороне A, и на стороне B.</p><p>Это саундтрек и киномузыка с мелодичным, светлым и очень визуальным звучанием. Каждый трек легко представить как отдельную сцену: прогулку, приключение или тихий семейный вечер. Виниловый формат добавляет этой музыке аналогового тепла и создаёт атмосферу, в которой приятно слушать пластинку целой стороной. Релиз 2020 года станет хорошим дополнением к подборке саундтреков, подарком поклоннику Ghibli или поводом снова посмотреть фильм.</p><p>A1 - My Neighbor Totoro<br>A2 - Way Of The Wind<br>A3 - Stroll<br>A4 - Maigo<br>A5 - Suwatari<br>A6 - Cat Bus<br>B1 - Mysterious song<br>B2 - Mother<br>B3 - Small Pictures<br>B4 - Dondoko Festival<br>B5 - Way Of The Wind</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Музика з одного з найтепліших світів Studio Ghibli на великому чорному диску. «My Neighbor Totoro Song Collection» вийшла у 2020 році на Studio Ghibli Records. Автор музики — Joe Hisaishi, композитор, чиє ім'я невіддільне від ghibli-кіно. У збірці 11 композицій на двох сторонах: від головної теми My Neighbor Totoro до Cat Bus, Mother та святкової Dondoko Festival. Композиція Way Of The Wind звучить і на стороні A, і на стороні B.</p><p>Це саундтрек і кіномузика з мелодійним, світлим і дуже візуальним звучанням. Кожен трек легко уявити як окрему сцену: прогулянку, пригоду чи тихий сімейний вечір. Вініловий формат додає цій музиці аналогового тепла і створює атмосферу, в якій приємно слухати платівку цілою стороною. Реліз 2020 року стане добрим доповненням до добірки саундтреків, подарунком шанувальнику Ghibli або приводом знову подивитися фільм.</p><p>A1 - My Neighbor Totoro<br>A2 - Way Of The Wind<br>A3 - Stroll<br>A4 - Maigo<br>A5 - Suwatari<br>A6 - Cat Bus<br>B1 - Mysterious song<br>B2 - Mother<br>B3 - Small Pictures<br>B4 - Dondoko Festival<br>B5 - Way Of The Wind</p>]]></description_ua>
-    <keywords>Joe Hisaishi – My Neighbor Totoro Song Collection, Joe Hisaishi My Neighbor Totoro Song Collection, Joe Hisaishi, My Neighbor Totoro Song Collection, My Neighbor Totoro Song Collection Joe Hisaishi, Joe Hisaishi My Neighbor Totoro Song Collection на вінілі, Joe Hisaishi на вінілі, вініл Joe Hisaishi My Neighbor Totoro Song Collection, Joe Hisaishi My Neighbor Totoro Song Collection вініл, платівка Joe Hisaishi My Neighbor Totoro Song Collection, Joe Hisaishi My Neighbor Totoro Song Collection платівка, вінілова платівка Joe Hisaishi My Neighbor Totoro Song Collection, Joe Hisaishi My Neighbor Totoro Song Collection вінілова платівка, вініл, платівка, вінілова платівка, Джо Хісаїші, Джо Хісаїші вініл, Джо Хісаїші платівка, joe hisaishi, my neighbor totoro song collection, studio ghibli records</keywords>
-    <keywords_ua>Joe Hisaishi – My Neighbor Totoro Song Collection, Joe Hisaishi My Neighbor Totoro Song Collection, Joe Hisaishi, My Neighbor Totoro Song Collection, My Neighbor Totoro Song Collection Joe Hisaishi, Joe Hisaishi My Neighbor Totoro Song Collection на вінілі, Joe Hisaishi на вінілі, вініл Joe Hisaishi My Neighbor Totoro Song Collection, Joe Hisaishi My Neighbor Totoro Song Collection вініл, платівка Joe Hisaishi My Neighbor Totoro Song Collection, Joe Hisaishi My Neighbor Totoro Song Collection платівка, вінілова платівка Joe Hisaishi My Neighbor Totoro Song Collection, Joe Hisaishi My Neighbor Totoro Song Collection вінілова платівка, вініл, платівка, вінілова платівка, Джо Хісаїші, Джо Хісаїші вініл, Джо Хісаїші платівка, joe hisaishi, my neighbor totoro song collection, studio ghibli records</keywords_ua>
-    <param name="Виробник">Joe Hisaishi</param>
-    <param name="Лейбл">Studio Ghibli Records</param>
-    <param name="Рік видання">2020</param>
-    <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Soundtrack</param>
-    <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">1</param>
-    <param name="Упаковка">Конверт</param>
-    <param name="Особливості видання">Record Store Day</param>
-    <dimensions>
-      <weight unit="kg">0.5</weight>
-      <width unit="cm">33.0</width>
-      <height unit="cm">3.0</height>
-      <length unit="cm">33.0</length>
-    </dimensions>
-  </offer>
-  <offer id="joe-hisaishi-howl-s-moving-castle-soundtrack-4988008088212" available="true">
-    <name>Joe Hisaishi – Howl's Moving Castle Soundtrack (2LP, Vinyl, Limited Edition, Reissue)</name>
-    <name_ua>Joe Hisaishi – Howl's Moving Castle Soundtrack (2LP, Vinyl, Limited Edition, Reissue)</name_ua>
-    <categoryId>153623236</categoryId>
-    <price>199</price>
-    <currencyId>UAH</currencyId>
-    <barcode>4988008088212</barcode>
-    <picture>https://balka-book.com/files/2024/03_20/13_44/u_files_store_21_7.jpg</picture>
-    <picture>https://balka-book.com/files/2024/03_20/13_44/u_files_store_21_8.jpg</picture>
-    <picture>https://balka-book.com/files/2024/03_20/13_44/u_files_store_21_9.jpg</picture>
-    <picture>https://balka-book.com/files/2024/03_20/13_44/u_files_store_21_10.jpg</picture>
-    <picture>https://balka-book.com/files/2024/03_20/13_44/u_files_store_21_11.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Howl's Moving Castle Soundtrack – музыка Джо Хисаиси к анимационному фильму Студии Ghibli «Ходячий замок Хаула». Это издание 2020 года вышло на лейбле Studio Ghibli Records. Здесь звучат темы, которые хорошо знают поклонники фильма: «Life's Merry-Go-Round», «Wandering Sophie», «Magic Door», «The Boy Who Ate a Star» и финальная «The Promise of the World».</p><p>Это кинематографическая музыка: лирические мелодии, сказочная атмосфера и длинные композиции, в которых оркестровые темы развиваются постепенно. Пластинка с 26 треками разделена на стороны A, B и C. Её удобно слушать целиком, от первой темы до финальной, и на виниле она звучит особенно уютно. Она подойдёт и поклонникам Studio Ghibli, и всем, кто любит саундтреки, и станет хорошим дополнением к виниловой полке.</p><p>A1 - Opening — Life’s Merry-Go-Round<br>A2 - Cheerful Light Cavalry<br>A3 - Walking In The Air<br>A4 - Tokimeki<br>A5 - Witch Of The Wasteland<br>A6 - Wandering Sophie<br>A7 - Magic Door<br>A8 - A Curse That Won't Go Away<br>A9 - Housecleaning<br>A10 - To The Star Lake<br>B1 - Quiet Thoughts<br>B2 - In The Rain<br>B3 - Vanity And Friendship<br>B4 - 90 Year Old Girl<br>B5 - Suliman's Magic Square - Return To The Castle<br>B6 - Secret Cave<br>B7 - Moving<br>B8 - Garden<br>B9 - Run!<br>B10 - It's Love<br>C1 - Family<br>C2 - Love During War<br>C3 - Escape<br>C4 - Sophie's Castle<br>C5 - The Boy Who Ate a Star<br>C6 - Ending—The Promise of the World ~ The Merry-Go-Round of Life</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Howl's Moving Castle Soundtrack – музика Джо Хісаїсі до анімаційного фільму Студії Ghibli «Мандрівний замок Хаула». Це видання 2020 року вийшло на лейблі Studio Ghibli Records. Тут звучать теми, які добре знають фанати фільму: «Life's Merry-Go-Round», «Wandering Sophie», «Magic Door», «The Boy Who Ate a Star» та фінальна «The Promise of the World».</p><p>Це кінематографічна музика: ліричні мелодії, казкова атмосфера і довгі композиції, в яких оркестрові теми розвиваються поступово. Платівка з 26 треками розділена на сторони A, B і C. Її зручно слухати цілком, від першої теми до фінальної, і на вінілі вона звучить особливо затишно. Вона підійде і шанувальникам Studio Ghibli, і всім, хто любить саундтреки, і стане гарним доповненням до вінілової полиці.</p><p>A1 - Opening — Life’s Merry-Go-Round<br>A2 - Cheerful Light Cavalry<br>A3 - Walking In The Air<br>A4 - Tokimeki<br>A5 - Witch Of The Wasteland<br>A6 - Wandering Sophie<br>A7 - Magic Door<br>A8 - A Curse That Won't Go Away<br>A9 - Housecleaning<br>A10 - To The Star Lake<br>B1 - Quiet Thoughts<br>B2 - In The Rain<br>B3 - Vanity And Friendship<br>B4 - 90 Year Old Girl<br>B5 - Suliman's Magic Square - Return To The Castle<br>B6 - Secret Cave<br>B7 - Moving<br>B8 - Garden<br>B9 - Run!<br>B10 - It's Love<br>C1 - Family<br>C2 - Love During War<br>C3 - Escape<br>C4 - Sophie's Castle<br>C5 - The Boy Who Ate a Star<br>C6 - Ending—The Promise of the World ~ The Merry-Go-Round of Life</p>]]></description_ua>
-    <keywords>Joe Hisaishi – Howl's Moving Castle Soundtrack, Joe Hisaishi Howl's Moving Castle Soundtrack, Joe Hisaishi, Howl's Moving Castle Soundtrack, Howl's Moving Castle Soundtrack Joe Hisaishi, Joe Hisaishi Howl's Moving Castle Soundtrack на вінілі, Joe Hisaishi на вінілі, вініл Joe Hisaishi Howl's Moving Castle Soundtrack, Joe Hisaishi Howl's Moving Castle Soundtrack вініл, платівка Joe Hisaishi Howl's Moving Castle Soundtrack, Joe Hisaishi Howl's Moving Castle Soundtrack платівка, вінілова платівка Joe Hisaishi Howl's Moving Castle Soundtrack, Joe Hisaishi Howl's Moving Castle Soundtrack вінілова платівка, вініл, платівка, вінілова платівка, Джо Хісаїсі, Джо Хісаїсі вініл, Джо Хісаїсі платівка, joe hisaishi, howl's moving castle soundtrack, studio ghibli records</keywords>
-    <keywords_ua>Joe Hisaishi – Howl's Moving Castle Soundtrack, Joe Hisaishi Howl's Moving Castle Soundtrack, Joe Hisaishi, Howl's Moving Castle Soundtrack, Howl's Moving Castle Soundtrack Joe Hisaishi, Joe Hisaishi Howl's Moving Castle Soundtrack на вінілі, Joe Hisaishi на вінілі, вініл Joe Hisaishi Howl's Moving Castle Soundtrack, Joe Hisaishi Howl's Moving Castle Soundtrack вініл, платівка Joe Hisaishi Howl's Moving Castle Soundtrack, Joe Hisaishi Howl's Moving Castle Soundtrack платівка, вінілова платівка Joe Hisaishi Howl's Moving Castle Soundtrack, Joe Hisaishi Howl's Moving Castle Soundtrack вінілова платівка, вініл, платівка, вінілова платівка, Джо Хісаїсі, Джо Хісаїсі вініл, Джо Хісаїсі платівка, joe hisaishi, howl's moving castle soundtrack, studio ghibli records</keywords_ua>
-    <param name="Виробник">Joe Hisaishi</param>
-    <param name="Лейбл">Studio Ghibli Records</param>
-    <param name="Рік видання">2020</param>
-    <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Soundtrack</param>
-    <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">2</param>
-    <param name="Упаковка">Конверт</param>
-    <param name="Особливості видання">Single Sided</param>
-    <dimensions>
-      <weight unit="kg">0.5</weight>
-      <width unit="cm">33.0</width>
-      <height unit="cm">3.0</height>
-      <length unit="cm">33.0</length>
-    </dimensions>
-  </offer>
-  <offer id="joe-hisaishi-spirited-away-4988008088014" available="true">
-    <name>Joe Hisaishi – Spirited Away (2LP, Vinyl, Gatefold)</name>
-    <name_ua>Joe Hisaishi – Spirited Away (2LP, Vinyl, Gatefold)</name_ua>
-    <categoryId>153623236</categoryId>
-    <price>199</price>
-    <currencyId>UAH</currencyId>
-    <barcode>4988008088014</barcode>
-    <picture>https://balka-book.com/files/2025/07_04/11_38/u_files_store_68_13.jpg</picture>
-    <picture>https://balka-book.com/files/2025/07_04/11_38/u_files_store_68_14.jpg</picture>
-    <picture>https://balka-book.com/files/2025/07_04/11_38/u_files_store_68_15.jpg</picture>
-    <picture>https://balka-book.com/files/2025/07_04/11_38/u_files_store_68_16.jpg</picture>
-    <picture>https://balka-book.com/files/2025/07_04/11_38/u_files_store_68_17.jpg</picture>
-    <picture>https://balka-book.com/files/2025/07_04/11_38/u_files_store_68_18.jpg</picture>
-    <picture>https://balka-book.com/files/2025/07_04/11_38/u_files_store_68_19.jpg</picture>
-    <picture>https://balka-book.com/files/2025/07_04/11_38/u_files_store_68_20.jpg</picture>
-    <picture>https://balka-book.com/files/2025/07_04/11_38/u_files_store_68_21.jpg</picture>
-    <picture>https://balka-book.com/files/2025/07_04/11_38/u_files_store_68_22.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Spirited Away – саундтрек к анимационному фильму Studio Ghibli, написанный композитором Джо Хисаиси. Это издание 2020 года вышло на лейбле Studio Ghibli Records. Музыка здесь сама ведёт через историю: от летней меланхолии в «That Summer» до света и надежды в финальной «Always, No Matter How Many Times».</p><p>Пластинка сочетает кинематографичную оркестровость, камерные мелодии и атмосферные, местами абстрактные звуковые сцены. В треклисте есть и загадочные «The Gods» и «No-Face», и напряжённая «Yubaba's Madness», и лиричные «The River That Day» и «Once Again». Три стороны музыки хорошо слушать от начала до конца, дома, вечером и не спеша. Виниловый формат добавляет этой музыке тепла и глубины звучания.</p><p>A1 - That Summer<br>A2 - The Road<br>A3 - The Empty Restaurant<br>A4 - Night Comes<br>A5 - The Dragon Boy<br>A6 - The Boiler Bug<br>A7 - The Gods<br>A8 - Yubaba<br>B1 - Morning at the Bathhouse<br>B2 - The River That Day<br>B3 - Work Is Tough<br>B4 - The Rotten God<br>B5 - A Thousand Courages<br>B6 - The Bottomless Pit<br>B7 - No-Face<br>C1 - The Sixth Station<br>C2 - Yubaba's Madness<br>C3 - The House at the Bottom of the Swamp<br>C4 - Once Again<br>C5 - The Day of Return<br>C6 - Always, No Matter How Many Times</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Spirited Away – саундтрек до анімаційного фільму Studio Ghibli, написаний композитором Джо Хісаїсі. Це видання 2020 року вийшло на лейблі Studio Ghibli Records. Музика тут сама веде крізь історію: від літньої меланхолії в «That Summer» до світла й надії у фінальній «Always, No Matter How Many Times».</p><p>Платівка поєднує кінематографічну оркестровість, камерні мелодії та атмосферні, місцями абстрактні звукові сцени. У треклисті є і загадкові «The Gods» та «No-Face», і напружена «Yubaba's Madness», і ліричні «The River That Day» та «Once Again». Три сторони музики добре слухати від початку до кінця, вдома, увечері та без поспіху. Вініловий формат додає цій музиці теплоти й глибини звучання.</p><p>A1 - That Summer<br>A2 - The Road<br>A3 - The Empty Restaurant<br>A4 - Night Comes<br>A5 - The Dragon Boy<br>A6 - The Boiler Bug<br>A7 - The Gods<br>A8 - Yubaba<br>B1 - Morning at the Bathhouse<br>B2 - The River That Day<br>B3 - Work Is Tough<br>B4 - The Rotten God<br>B5 - A Thousand Courages<br>B6 - The Bottomless Pit<br>B7 - No-Face<br>C1 - The Sixth Station<br>C2 - Yubaba's Madness<br>C3 - The House at the Bottom of the Swamp<br>C4 - Once Again<br>C5 - The Day of Return<br>C6 - Always, No Matter How Many Times</p>]]></description_ua>
-    <keywords>Joe Hisaishi – Spirited Away, Joe Hisaishi Spirited Away, Joe Hisaishi, Spirited Away, Spirited Away Joe Hisaishi, Joe Hisaishi Spirited Away на вінілі, Joe Hisaishi на вінілі, вініл Joe Hisaishi Spirited Away, Joe Hisaishi Spirited Away вініл, платівка Joe Hisaishi Spirited Away, Joe Hisaishi Spirited Away платівка, вінілова платівка Joe Hisaishi Spirited Away, Joe Hisaishi Spirited Away вінілова платівка, вініл, платівка, вінілова платівка, Джо Хісаїсі, Джо Хісаїсі вініл, Джо Хісаїсі платівка, joe hisaishi, spirited away, studio ghibli records</keywords>
-    <keywords_ua>Joe Hisaishi – Spirited Away, Joe Hisaishi Spirited Away, Joe Hisaishi, Spirited Away, Spirited Away Joe Hisaishi, Joe Hisaishi Spirited Away на вінілі, Joe Hisaishi на вінілі, вініл Joe Hisaishi Spirited Away, Joe Hisaishi Spirited Away вініл, платівка Joe Hisaishi Spirited Away, Joe Hisaishi Spirited Away платівка, вінілова платівка Joe Hisaishi Spirited Away, Joe Hisaishi Spirited Away вінілова платівка, вініл, платівка, вінілова платівка, Джо Хісаїсі, Джо Хісаїсі вініл, Джо Хісаїсі платівка, joe hisaishi, spirited away, studio ghibli records</keywords_ua>
-    <param name="Виробник">Joe Hisaishi</param>
-    <param name="Лейбл">Studio Ghibli Records</param>
-    <param name="Рік видання">2020</param>
-    <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Soundtrack</param>
-    <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">2</param>
-    <param name="Упаковка">Конверт</param>
-    <dimensions>
-      <weight unit="kg">0.5</weight>
-      <width unit="cm">33.0</width>
-      <height unit="cm">3.0</height>
-      <length unit="cm">33.0</length>
-    </dimensions>
-  </offer>
-  <offer id="paradise-lost-one-second-198029463316" available="true">
-    <name>Paradise Lost – One Second (2LP, Vinyl, Reissue, Remastered)</name>
-    <name_ua>Paradise Lost – One Second (2LP, Vinyl, Reissue, Remastered)</name_ua>
-    <categoryId>153227710</categoryId>
-    <price>199</price>
-    <currencyId>UAH</currencyId>
-    <barcode>198029463316</barcode>
-    <picture>https://balka-book.com/files/2025/12_19/10_51/u_files_store_21_10.jpg</picture>
-    <picture>https://balka-book.com/files/2025/12_19/10_51/u_files_store_21_11.jpg</picture>
-    <picture>https://balka-book.com/files/2025/12_19/10_51/u_files_store_21_12.jpg</picture>
-    <picture>https://balka-book.com/files/2025/12_19/10_51/u_files_store_21_13.jpg</picture>
-    <picture>https://balka-book.com/files/2025/12_19/10_51/u_files_store_21_14.jpg</picture>
-    <picture>https://balka-book.com/files/2025/12_19/10_51/u_files_store_21_15.jpg</picture>
-    <picture>https://balka-book.com/files/2025/12_19/10_51/u_files_store_21_16.jpg</picture>
-    <picture>https://balka-book.com/files/2025/12_19/10_51/u_files_store_21_17.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Paradise Lost – One Second: 12 треков на виниле, выпущенных лейблом Music For Nations в 2025 году. Заглавная композиция открывает пластинку, а дальше идут «Say Just Words», «Lydia», «Mercy», «The Sufferer», «Disappear» и другие. Альбом разложен на четыре стороны (A–D).</p><p>Это музыка на стыке готик-рока и готик-метала: мрачные мелодии, густая атмосфера и та меланхоличная драма, за которую Paradise Lost любят поклонники жанра. Такой материал лучше всего слушать именно на виниле, тихим вечером и не спеша.</p><p>Издание на виниле дарит полноценный ритуал прослушивания: достать пластинку, положить на проигрыватель, перевернуть сторону. Это хороший выбор и для тех, кто собирает готик-рок и метал, и для тех, кто хочет добавить Paradise Lost на свою виниловую полку.</p><p>Треклист:<br>A1 - One Second<br>A2 - Say Just Words<br>A3 - Lydia<br>B1 - Mercy<br>B2 - Soul Courageous<br>B3 - Another Day<br>C1 - The Sufferer<br>C2 - This Cold Life<br>C3 - Blood Of Another<br>D1 - Disappear<br>D2 - Sane<br>D3 - Take Me Down</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Paradise Lost – One Second: 12 треків на вінілі, виданих лейблом Music For Nations у 2025 році. Заголовна композиція відкриває платівку, а далі йдуть «Say Just Words», «Lydia», «Mercy», «The Sufferer», «Disappear» та інші. Альбом розкладено на чотири сторони (A–D).</p><p>Це музика на межі готик-року та готик-металу: похмурі мелодії, густа атмосфера й ту меланхолійну драму, за яку Paradise Lost люблять шанувальники жанру. Такий матеріал найкраще слухати саме з вінілу, в тихий вечір і не поспішаючи.</p><p>Видання на вінілі дає повноцінний ритуал слухання: дістати платівку, покласти на програвач, перевернути сторону. Це хороший вибір і для тих, хто збирає готичний рок та метал, і для тих, хто хоче додати Paradise Lost до своєї вінілової полиці.</p><p>Треклист:<br>A1 - One Second<br>A2 - Say Just Words<br>A3 - Lydia<br>B1 - Mercy<br>B2 - Soul Courageous<br>B3 - Another Day<br>C1 - The Sufferer<br>C2 - This Cold Life<br>C3 - Blood Of Another<br>D1 - Disappear<br>D2 - Sane<br>D3 - Take Me Down</p>]]></description_ua>
-    <keywords>Paradise Lost – One Second, Paradise Lost One Second, Paradise Lost, One Second, One Second Paradise Lost, Paradise Lost One Second на вінілі, Paradise Lost на вінілі, вініл Paradise Lost One Second, Paradise Lost One Second вініл, платівка Paradise Lost One Second, Paradise Lost One Second платівка, вінілова платівка Paradise Lost One Second, Paradise Lost One Second вінілова платівка, вініл, платівка, вінілова платівка, Парадайс Лост, Парадайс Лост вініл, Парадайс Лост платівка, paradise lost, one second, music for nations</keywords>
-    <keywords_ua>Paradise Lost – One Second, Paradise Lost One Second, Paradise Lost, One Second, One Second Paradise Lost, Paradise Lost One Second на вінілі, Paradise Lost на вінілі, вініл Paradise Lost One Second, Paradise Lost One Second вініл, платівка Paradise Lost One Second, Paradise Lost One Second платівка, вінілова платівка Paradise Lost One Second, Paradise Lost One Second вінілова платівка, вініл, платівка, вінілова платівка, Парадайс Лост, Парадайс Лост вініл, Парадайс Лост платівка, paradise lost, one second, music for nations</keywords_ua>
-    <param name="Виробник">Paradise Lost</param>
-    <param name="Лейбл">Music For Nations</param>
-    <param name="Рік видання">2025</param>
-    <param name="Носій інформації">Вінілова платівка</param>
+    <param name="Носій інформації">CD</param>
     <param name="Жанр">Rock</param>
     <param name="Стан">Новий</param>
     <param name="К-сть носіїв">2</param>
-    <param name="Упаковка">Конверт</param>
+    <param name="Упаковка">Jewel Case</param>
     <dimensions>
       <weight unit="kg">0.5</weight>
       <width unit="cm">33.0</width>
@@ -311,97 +137,29 @@
       <length unit="cm">33.0</length>
     </dimensions>
   </offer>
-  <offer id="paradise-lost-draconian-times-25th-anniversary-edition-194398146317" available="true">
-    <name>Paradise Lost – Draconian Times (25th Anniversary Edition) (2LP, Blue Translucent Vinyl, Gatefold, Reissue, Remastered)</name>
-    <name_ua>Paradise Lost – Draconian Times (25th Anniversary Edition) (2LP, Blue Translucent Vinyl, Gatefold, Reissue, Remastered)</name_ua>
-    <categoryId>153227710</categoryId>
+  <offer id="jungle-volcano-5056167177494" available="true">
+    <name>Jungle – Volcano (CD)</name>
+    <name_ua>Jungle – Volcano (CD)</name_ua>
+    <categoryId>157932651</categoryId>
     <price>199</price>
     <currencyId>UAH</currencyId>
-    <barcode>194398146317</barcode>
-    <picture>https://balka-book.com/files/2023/07_26/13_37/u_files_store_21_11.jpg</picture>
-    <picture>https://balka-book.com/files/2023/07_26/13_37/u_files_store_21_12.jpg</picture>
-    <picture>https://balka-book.com/files/2023/07_26/13_37/u_files_store_21_13.jpg</picture>
-    <picture>https://balka-book.com/files/2023/07_26/13_37/u_files_store_21_14.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Draconian Times от Paradise Lost в юбилейном издании к 25-летию. Пластинку выпустил лейбл Sony Music в 2020 году. Четыре стороны винила (A, B, C, D) содержат 12 треков, и все они в ремастированной версии 2011 года.</p><p>Paradise Lost работают в направлениях doom metal и gothic metal. Это тяжёлые гитарные риффы, мрачная атмосфера и меланхоличная мелодика. Такой альбом лучше слушать целиком, от начала до конца, с первой стороны до четвёртой.</p><p>Ремастеринг 2011 года даёт более чистое и объёмное звучание, а большой формат винила добавляет прослушиванию ощущение живого ритуала: достать диск, поставить иглу, перевернуть сторону. Хороший выбор для поклонников готического и дум-метала, ценящих звук на виниле.</p><p>Треклист:<br>A1 - Enchantment (2011 Remastered)<br>A2 - Hallowed Land (2011 Remastered)<br>A3 - The Last Time (2011 Remastered)<br>B1 - Forever Failure (2011 Remastered)<br>B2 - Once Solemn (2011 Remastered)<br>B3 - Shadowkings (2011 Remastered)<br>C1 - Elusive Cure (2011 Remastered)<br>C2 - Yearn For Change (2011 Remastered)<br>C3 - Shades Of God (2011 Remastered)<br>D1 - Hands Of Reason (2011 Remastered)<br>D2 - I See Your Face (2011 Remastered)<br>D3 - Jaded (2011 Remastered)</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Draconian Times від Paradise Lost у ювілейному виданні до 25-річчя. Платівку випустив лейбл Sony Music у 2020 році. Чотири сторони вінілу (A, B, C, D) містять 12 треків, і всі вони в ремастеризованій версії 2011 року.</p><p>Paradise Lost працюють у напрямках doom metal і gothic metal. Це важкі гітарні рифи, похмура атмосфера та меланхолійна мелодика. Такий альбом краще слухати цілком, від початку до кінця, з першої сторони до четвертої.</p><p>Ремастеринг 2011 року дає чистіше й об'ємніше звучання, а великий формат вінілу додає прослуховуванню відчуття живого ритуалу: дістати диск, поставити голку, перевернути сторону. Добрий вибір для шанувальників готичного та дум-металу, які цінують звук на вінілі.</p><p>Треклист:<br>A1 - Enchantment (2011 Remastered)<br>A2 - Hallowed Land (2011 Remastered)<br>A3 - The Last Time (2011 Remastered)<br>B1 - Forever Failure (2011 Remastered)<br>B2 - Once Solemn (2011 Remastered)<br>B3 - Shadowkings (2011 Remastered)<br>C1 - Elusive Cure (2011 Remastered)<br>C2 - Yearn For Change (2011 Remastered)<br>C3 - Shades Of God (2011 Remastered)<br>D1 - Hands Of Reason (2011 Remastered)<br>D2 - I See Your Face (2011 Remastered)<br>D3 - Jaded (2011 Remastered)</p>]]></description_ua>
-    <keywords>Paradise Lost – Draconian Times (25th Anniversary Edition), Paradise Lost Draconian Times (25th Anniversary Edition), Paradise Lost, Draconian Times (25th Anniversary Edition), Draconian Times (25th Anniversary Edition) Paradise Lost, Paradise Lost Draconian Times (25th Anniversary Edition) на вінілі, Paradise Lost на вінілі, вініл Paradise Lost Draconian Times (25th Anniversary Edition), Paradise Lost Draconian Times (25th Anniversary Edition) вініл, платівка Paradise Lost Draconian Times (25th Anniversary Edition), Paradise Lost Draconian Times (25th Anniversary Edition) платівка, вінілова платівка Paradise Lost Draconian Times (25th Anniversary Edition), Paradise Lost Draconian Times (25th Anniversary Edition) вінілова платівка, вініл, платівка, вінілова платівка, Парадайз Лост, Парадайз Лост вініл, Парадайз Лост платівка, paradise lost, draconian times (25th anniversary edition), sony music</keywords>
-    <keywords_ua>Paradise Lost – Draconian Times (25th Anniversary Edition), Paradise Lost Draconian Times (25th Anniversary Edition), Paradise Lost, Draconian Times (25th Anniversary Edition), Draconian Times (25th Anniversary Edition) Paradise Lost, Paradise Lost Draconian Times (25th Anniversary Edition) на вінілі, Paradise Lost на вінілі, вініл Paradise Lost Draconian Times (25th Anniversary Edition), Paradise Lost Draconian Times (25th Anniversary Edition) вініл, платівка Paradise Lost Draconian Times (25th Anniversary Edition), Paradise Lost Draconian Times (25th Anniversary Edition) платівка, вінілова платівка Paradise Lost Draconian Times (25th Anniversary Edition), Paradise Lost Draconian Times (25th Anniversary Edition) вінілова платівка, вініл, платівка, вінілова платівка, Парадайз Лост, Парадайз Лост вініл, Парадайз Лост платівка, paradise lost, draconian times (25th anniversary edition), sony music</keywords_ua>
-    <param name="Виробник">Paradise Lost</param>
-    <param name="Лейбл">Sony Music</param>
-    <param name="Рік видання">2020</param>
-    <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Rock</param>
+    <barcode>5056167177494</barcode>
+    <picture>https://balka-book.com/files/2024/10_28/17_23/u_files_store_21_6.jpg</picture>
+    <picture>https://balka-book.com/files/2024/10_28/17_23/u_files_store_21_7.jpg</picture>
+    <picture>https://balka-book.com/files/2024/10_28/17_23/u_files_store_21_8.jpg</picture>
+    <picture>https://balka-book.com/files/2024/10_28/17_23/u_files_store_21_9.jpg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Volcano от Jungle — релиз 2023 года на лейбле Caiola Records, вышедший на компакт-диске. Это хороший повод добавить на полку свежий альбом современного исполнителя в классическом физическом формате, с которым музыка звучит особенно: вы ставите диск, нажимаете Play и погружаетесь в альбом от начала до конца.</p><p>По жанровой классификации альбом объединяет электронику, фанк и соул, а также оттенки современного R&B и неосоула. Это музыка для тех, кто любит гибкие ритмы, тёплые вокальные линии и танцевальное настроение с глубоким, обволакивающим звучанием.</p><p>CD — это чистое цифровое звучание без лишних наслоений, удобство в использовании и тактильное удовольствие от работы с носителем. Диск подойдёт и для домашнего прослушивания, и для автомобильной магнитолы, и для пополнения вашей коллекции современных изданий.</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Volcano від Jungle — реліз 2023 року на лейблі Caiola Records, який вийшов на компакт-диску. Це добра нагода додати до полиці свіжий альбом сучасного виконавця у класичному фізичному форматі, з яким музика звучить по-особливому: ви ставите диск, натискаєте Play і занурюєтеся в альбом від початку до кінця.</p><p>За жанровою класифікацією альбом поєднує електроніку, фанк і соул, а також відтінки сучасного R&B та неосоулу. Це музика для тих, хто любить гнучкі ритми, теплі вокальні лінії та танцювальний настрій із глибоким, обволікаючим звучанням.</p><p>CD — це чисте цифрове звучання без зайвих нашарувань, зручність у використанні та тактильне задоволення від роботи з носієм. Диск підійде і для домашнього прослуховування, і для автомобільної магнітоли, і для поповнення вашої колекції сучасних видань.</p>]]></description_ua>
+    <keywords>Jungle – Volcano, Jungle Volcano, Jungle, Volcano, Volcano Jungle, Jungle Volcano на cd, Jungle на cd, cd Jungle Volcano, Jungle Volcano cd, диск Jungle Volcano, Jungle Volcano диск, компакт-диск Jungle Volcano, Jungle Volcano компакт-диск, cd, диск, компакт-диск, Джангл, Джангл cd, Джангл диск, jungle, volcano, caiola records</keywords>
+    <keywords_ua>Jungle – Volcano, Jungle Volcano, Jungle, Volcano, Volcano Jungle, Jungle Volcano на cd, Jungle на cd, cd Jungle Volcano, Jungle Volcano cd, диск Jungle Volcano, Jungle Volcano диск, компакт-диск Jungle Volcano, Jungle Volcano компакт-диск, cd, диск, компакт-диск, Джангл, Джангл cd, Джангл диск, jungle, volcano, caiola records</keywords_ua>
+    <param name="Виробник">Jungle</param>
+    <param name="Лейбл">Caiola Records</param>
+    <param name="Рік видання">2023</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Electronic / Funk / Soul</param>
     <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">2</param>
-    <param name="Упаковка">Конверт</param>
-    <param name="Особливості видання">Ювілейне видання до 25-річчя, ремастеринг 2011 року</param>
-    <dimensions>
-      <weight unit="kg">0.5</weight>
-      <width unit="cm">33.0</width>
-      <height unit="cm">3.0</height>
-      <length unit="cm">33.0</length>
-    </dimensions>
-  </offer>
-  <offer id="4419202" available="true">
-    <name>Bonobo – The North Borders (2LP, Vinyl)</name>
-    <name_ua>Bonobo – The North Borders (2LP, Vinyl)</name_ua>
-    <categoryId>153256936</categoryId>
-    <price>199</price>
-    <currencyId>UAH</currencyId>
-    <barcode>5021392806167</barcode>
-    <picture>https://i.discogs.com/WRt64enMwnagh0Ktlby_IvB9z2cTiwZa-PjWs8DIvGA/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTky/MDItMTY2NjU3ODE3/Ni0xMDg1LmpwZWc.jpeg</picture>
-    <picture>https://i.discogs.com/2DAgNu44IBaywEm3uZhyAfP58e405C8TowByXJQgoIA/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTky/MDItMTY2NjU3ODE3/Ny02Mjk2LmpwZWc.jpeg</picture>
-    <picture>https://i.discogs.com/2FE4m9WOm4LvicY-NlVmgf2VoHGLh_NWxBHnDhkZ2vE/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTky/MDItMTcyMzAxNTY3/Ni0zNjg0LmpwZWc.jpeg</picture>
-    <picture>https://i.discogs.com/fEprIhwff2K5s176jFtMJWxBgPAq4SlML2509CflXvQ/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTky/MDItMTcyMzAxNTY3/Ni04MjM0LmpwZWc.jpeg</picture>
-    <picture>https://i.discogs.com/xHSPjSOFQt9Z44EifPEr8MHnhIjFfp9n_VI5fR_APRA/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTky/MDItMTcyMzAxNTY3/Ni0yNjgzLmpwZWc.jpeg</picture>
-    <picture>https://i.discogs.com/7IWC8zvWRapojoWiWr94gOLh0PXuhs_AFVsvEhPwFjA/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTky/MDItMTcyMzAxNTY3/Ni00MDIwLmpwZWc.jpeg</picture>
-    <picture>https://i.discogs.com/nE-ychgDmlWjXghA9Ze3vYWwugtmSQelME20DRCWiHA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTky/MDItMTM2NTYyMDQ4/My00MzY2LmpwZWc.jpeg</picture>
-    <picture>https://i.discogs.com/DmKEoTQv48n88QR3Hy-AmDijyO2x_zq-OM9UjImyu3U/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTky/MDItMTM2NTYyMDU1/NS02ODkxLmpwZWc.jpeg</picture>
-    <picture>https://i.discogs.com/3z73oDwRNu-zJrBCDztOKas5e0yjZ7XDEVDRepXAmDQ/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTky/MDItMTM2NTYyMDYy/Mi0xNDUzLmpwZWc.jpeg</picture>
-    <picture>https://i.discogs.com/mHzTME1FgfAZvFU8OF6kZqMaaymKZShzv-looaP_6NI/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTky/MDItMTM2NTYyMDY2/Ny0yMjg1LmpwZWc.jpeg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>The North Borders - релиз Bonobo, который в 2013 году в Великобритании выпустил лейбл Ninja Tune. Автор и продюсер - Simon Green. Это электронная музыка на стыке downtempo, bass music и соула. В треклисте 13 композиций с темпом от 88 до 135 BPM, так что здесь есть и плавные, медитативные моменты, и более энергичные, танцевальные. Всё размещено на четырёх сторонах пластинки (A-D).</p><p>Над изданием работали: мастеринг - Kevin Metcalfe, креативная режиссура, обложка и дизайн - Leif Podhajsky. Дополнительная инженерия записана в Klearlight Studio, Dallas, Texas. Согласно описанию издания, в комплекте печатные внутренние конверты и небольшая наклейка с кодом для бесплатной загрузки. Пластинка изготовлена в ЕС (Made in EU).</p><p>Треклист:<br>A1 - First Fires<br>A2 - Emkay<br>A3 - Don't Wait<br>B1 - Cirrus<br>B2 - Heaven For The Sinner<br>B3 - Towers<br>C1 - Jets<br>C2 - Antenna<br>C3 - Know You<br>C4 - Ten Tigers<br>D1 - Sapphire<br>D2 - Transits<br>D3 - Pieces</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>The North Borders - реліз Bonobo, який у 2013 році у Великій Британії випустив лейбл Ninja Tune. Автор і продюсер - Simon Green. Це електронна музика на стику downtempo, bass music і соулу. У треклисті 13 композицій із темпом від 88 до 135 BPM, тож тут є і плавні, медитативні моменти, і більш енергійні, танцювальні. Усе розкладено на чотирьох сторонах платівки (A-D).</p><p>Над виданням працювали: мастерінг - Kevin Metcalfe, креативна режисура, обкладинка й дизайн - Leif Podhajsky. Додаткова інженерія записана в Klearlight Studio, Dallas, Texas. За описом видання, у комплекті друковані внутрішні конверти та невелика наклейка з кодом на безкоштовне завантаження. Платівка виготовлена в ЄС (Made in EU).</p><p>Треклист:<br>A1 - First Fires<br>A2 - Emkay<br>A3 - Don't Wait<br>B1 - Cirrus<br>B2 - Heaven For The Sinner<br>B3 - Towers<br>C1 - Jets<br>C2 - Antenna<br>C3 - Know You<br>C4 - Ten Tigers<br>D1 - Sapphire<br>D2 - Transits<br>D3 - Pieces</p>]]></description_ua>
-    <keywords>Bonobo – The North Borders, Bonobo The North Borders, Bonobo, The North Borders, The North Borders Bonobo, Bonobo The North Borders на вінілі, Bonobo на вінілі, вініл Bonobo The North Borders, Bonobo The North Borders вініл, платівка Bonobo The North Borders, Bonobo The North Borders платівка, вінілова платівка Bonobo The North Borders, Bonobo The North Borders вінілова платівка, вініл, платівка, вінілова платівка, Бонобо, Бонобо вініл, Бонобо платівка, bonobo, the north borders, ninja tune, Electronic, Downtempo, Bass Music, Soul</keywords>
-    <keywords_ua>Bonobo – The North Borders, Bonobo The North Borders, Bonobo, The North Borders, The North Borders Bonobo, Bonobo The North Borders на вінілі, Bonobo на вінілі, вініл Bonobo The North Borders, Bonobo The North Borders вініл, платівка Bonobo The North Borders, Bonobo The North Borders платівка, вінілова платівка Bonobo The North Borders, Bonobo The North Borders вінілова платівка, вініл, платівка, вінілова платівка, Бонобо, Бонобо вініл, Бонобо платівка, bonobo, the north borders, ninja tune, Electronic, Downtempo, Bass Music, Soul</keywords_ua>
-    <param name="Виробник">Bonobo</param>
-    <param name="Лейбл">Ninja Tune</param>
-    <param name="Рік видання">2013</param>
-    <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Electronic</param>
-    <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">2</param>
-    <param name="Упаковка">Конверт</param>
-    <param name="Особливості видання">Друковані внутрішні конверти та наклейка з кодом на безкоштовне завантаження; виготовлено в ЄС</param>
-    <dimensions>
-      <weight unit="kg">0.5</weight>
-      <width unit="cm">33.0</width>
-      <height unit="cm">3.0</height>
-      <length unit="cm">33.0</length>
-    </dimensions>
-  </offer>
-  <offer id="bonobo-black-sands-5054429212341" available="true">
-    <name>Bonobo – Black Sands (2LP, Vinyl, Reissue)</name>
-    <name_ua>Bonobo – Black Sands (2LP, Vinyl, Reissue)</name_ua>
-    <categoryId>153256936</categoryId>
-    <price>199</price>
-    <currencyId>UAH</currencyId>
-    <barcode>5054429212341</barcode>
-    <picture>https://balka-book.com/files/2026/10_13/10_51/u_files_store_89_8.jpg</picture>
-    <picture>https://balka-book.com/files/2026/10_13/10_51/u_files_store_89_9.jpg</picture>
-    <picture>https://balka-book.com/files/2026/10_13/10_51/u_files_store_89_10.jpg</picture>
-    <picture>https://balka-book.com/files/2026/10_13/10_51/u_files_store_89_11.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>Black Sands – релиз Bonobo на легендарном лейбле Ninja Tune, представленный на виниле в 2026 году. Двенадцать треков разложены на четыре стороны (A–D): от короткого вступления Prelude до финальной композиции Black Sands. Такое разделение даёт альбому время «выдохнуть» и хорошо подходит для неспешного прослушивания от начала до конца.</p><p>В звучании соединяются электроника, даунтемпо и эмбиент, а в жанровых отметках релиза есть ещё и джаз. Это музыка для вечернего прослушивания дома, для работы или для долгих поездок. Виниловый формат добавляет ей тепла, а большой конверт и сами пластинки превращают прослушивание в маленький ритуал. Подойдёт и тем, кто уже знает Bonobo, и тем, кто только открывает для себя этот стиль.</p><p>A1 - Prelude<br>A2 - Kiara<br>A3 - Kong<br>A4 - Eyesdown<br>B1 - El Toro<br>B2 - We Could Forever<br>B3 - 1009<br>C1 - All In Forms<br>C2 - The Keeper<br>C3 - Stay The Same<br>D1 - Animals<br>D2 - Black Sands</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>Black Sands – реліз Bonobo на легендарному лейблі Ninja Tune, представлений на вінілі 2026 року. Дванадцять треків розкладено на чотири сторони (A–D): від короткого вступу Prelude до фінальної композиції Black Sands. Такий поділ дає альбому час «видихнути» й добре підходить для неквапливого прослуховування від початку до кінця.</p><p>У звучанні поєднуються електроніка, даунтемпо та амбієнт, а в жанрових відмітках релізу є ще й джаз. Це музика для вечірнього прослуховування вдома, для роботи чи для довгих поїздок. Вініловий формат додає їй тепла, а великий конверт і платівки робають слухання схожим на маленький ритуал. Підійде і тим, хто вже знає Bonobo, і тим, хто тільки відкриває для себе цей стиль.</p><p>A1 - Prelude<br>A2 - Kiara<br>A3 - Kong<br>A4 - Eyesdown<br>B1 - El Toro<br>B2 - We Could Forever<br>B3 - 1009<br>C1 - All In Forms<br>C2 - The Keeper<br>C3 - Stay The Same<br>D1 - Animals<br>D2 - Black Sands</p>]]></description_ua>
-    <keywords>Bonobo – Black Sands, Bonobo Black Sands, Bonobo, Black Sands, Black Sands Bonobo, Bonobo Black Sands на вінілі, Bonobo на вінілі, вініл Bonobo Black Sands, Bonobo Black Sands вініл, платівка Bonobo Black Sands, Bonobo Black Sands платівка, вінілова платівка Bonobo Black Sands, Bonobo Black Sands вінілова платівка, вініл, платівка, вінілова платівка, Бонобо, Бонобо вініл, Бонобо платівка, bonobo, black sands, ninja tune</keywords>
-    <keywords_ua>Bonobo – Black Sands, Bonobo Black Sands, Bonobo, Black Sands, Black Sands Bonobo, Bonobo Black Sands на вінілі, Bonobo на вінілі, вініл Bonobo Black Sands, Bonobo Black Sands вініл, платівка Bonobo Black Sands, Bonobo Black Sands платівка, вінілова платівка Bonobo Black Sands, Bonobo Black Sands вінілова платівка, вініл, платівка, вінілова платівка, Бонобо, Бонобо вініл, Бонобо платівка, bonobo, black sands, ninja tune</keywords_ua>
-    <param name="Виробник">Bonobo</param>
-    <param name="Лейбл">Ninja Tune</param>
-    <param name="Рік видання">2026</param>
-    <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Electronic / Downtempo / Ambient / Jazz</param>
-    <param name="Стан">Новий</param>
-    <param name="К-сть носіїв">2</param>
-    <param name="Упаковка">Конверт</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Jewel Case</param>
     <dimensions>
       <weight unit="kg">0.5</weight>
       <width unit="cm">33.0</width>
