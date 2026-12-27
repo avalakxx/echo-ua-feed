@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 14:01">
+<yml_catalog date="2026-12-27 22:11">
 <shop>
 <name>Echo UA</name>
 <company>Echo UA</company>
@@ -25,27 +25,32 @@
   <category id="152705266" parentId="152935935">Taras Bulba Entertainment</category>
 </categories>
 <offers>
-  <offer id="21105487" available="true">
-    <name>Скрябін – Добряк (LP, Vinyl)</name>
-    <name_ua>Скрябін – Добряк (LP, Vinyl)</name_ua>
-    <categoryId>150907628</categoryId>
+  <offer id="27723717" available="true">
+    <name>KRUTЬ – Live With Chamber Orchestra (CD)</name>
+    <name_ua>KRUTЬ – Live With Chamber Orchestra (CD)</name_ua>
+    <categoryId>152705267</categoryId>
     <price>199</price>
     <currencyId>UAH</currencyId>
-    <barcode>4820011003618</barcode>
-    <picture>https://i.discogs.com/eulvlMn0bE4XUklWzomraMuOs-k57PIFxbeSHS_hoi8/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTA1/NDg3LTE2Mzc3NjU4/ODQtNDgwMi5qcGVn.jpeg</picture>
-    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/skryabin-dobryak_back.jpg</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>«Добряк» – альбом группы «Скрябін», изданный на виниле лейблом Moon Records в 2014 году. Музыка и тексты принадлежат Андрею Кузьменко.</p><p>В десяти песнях сочетаются поп-рок и синти-поп. Среди них «Добряк», «Руїна», «Донт Воррі», «Буковель», «То Є Львів» и «Лист До Друга».</p><p>Ремастеринг выполнил Tipash. Пластинка позволяет послушать альбом по сторонам, от заглавной песни до финального трека.</p><p>Треклист:<br>A1 - Добряк<br>A2 - Руїна<br>A3 - Донт Воррі<br>A4 - Остання Сигарета<br>A5 - Буковель<br>B1 - Чекаю Ночі<br>B2 - Дівчина З Кафешки На Метро «Либідська»<br>B3 - То Є Львів<br>B4 - Місто<br>B5 - Лист До Друга</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>«Добряк» – альбом гурту «Скрябін», виданий на вінілі лейблом Moon Records у 2014 році. Музика і тексти належать Андрію Кузьменку.</p><p>У десяти піснях поєднуються поп-рок і синт-поп. Серед них «Добряк», «Руїна», «Донт Воррі», «Буковель», «То Є Львів» та «Лист До Друга».</p><p>Ремастеринг виконав Tipash. Платівка дає змогу послухати альбом по сторонах, від заголовної пісні до фінального листа.</p><p>Треклист:<br>A1 - Добряк<br>A2 - Руїна<br>A3 - Донт Воррі<br>A4 - Остання Сигарета<br>A5 - Буковель<br>B1 - Чекаю Ночі<br>B2 - Дівчина З Кафешки На Метро «Либідська»<br>B3 - То Є Львів<br>B4 - Місто<br>B5 - Лист До Друга</p>]]></description_ua>
-    <keywords>Скрябін – Добряк, Скрябін Добряк, Скрябін, Добряк, Добряк Скрябін, Скрябін Добряк на вінілі, Скрябін на вінілі, вініл Скрябін Добряк, Скрябін Добряк вініл, платівка Скрябін Добряк, Скрябін Добряк платівка, вінілова платівка Скрябін Добряк, Скрябін Добряк вінілова платівка, вініл, платівка, вінілова платівка, скрябін, добряк, moon records, Electronic, Rock, Pop, Synth-pop, Pop Rock</keywords>
-    <keywords_ua>Скрябін – Добряк, Скрябін Добряк, Скрябін, Добряк, Добряк Скрябін, Скрябін Добряк на вінілі, Скрябін на вінілі, вініл Скрябін Добряк, Скрябін Добряк вініл, платівка Скрябін Добряк, Скрябін Добряк платівка, вінілова платівка Скрябін Добряк, Скрябін Добряк вінілова платівка, вініл, платівка, вінілова платівка, скрябін, добряк, moon records, Electronic, Rock, Pop, Synth-pop, Pop Rock</keywords_ua>
-    <param name="Виробник">Скрябін</param>
-    <param name="Лейбл">Moon Records</param>
-    <param name="Рік видання">2014</param>
-    <param name="Носій інформації">Вінілова платівка</param>
-    <param name="Жанр">Rock</param>
+    <barcode>2000988911839</barcode>
+    <picture>https://i.discogs.com/mqiCauLnUwjx_zTHLGVGNidYxXDPmAB9teafGlvpLJ4/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzIz/NzE3LTE2ODk3OTA5/NjctMTM2MC5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/-nNPeITboHd3apvUg9uqgF1W98vzAH0dSzOl0hs8nmk/rs:fit/g:sm/q:90/h:544/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzIz/NzE3LTE2ODk3OTA5/NzItOTc3Mi5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/AD2cQR1FfNry6Q3x-4zDAs2CsaKByYtTKxg-X-t1Smw/rs:fit/g:sm/q:90/h:534/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzIz/NzE3LTE2ODk3OTA5/NzgtODE0Mi5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/KnXqKvl_qX6EygZ1XVrgGgIM2h7hizNkFolvnisaDHk/rs:fit/g:sm/q:90/h:533/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzIz/NzE3LTE2ODk3OTA5/ODMtOTg1NS5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/ZwdoRCzPZZx1q6ZdZI8bl-vK_uBUdjiCz6Ws242hbmM/rs:fit/g:sm/q:90/h:273/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzIz/NzE3LTE2ODk3OTA5/OTAtNDE3OC5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/XWf_xuLTaDDZzn5IMysktvHKV0gYR5AgOUV7hk6bwwY/rs:fit/g:sm/q:90/h:561/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzIz/NzE3LTE2ODk3OTA5/OTUtOTIxOS5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/d1jRpZ8Jq_K8YwMF5M_VYEiv_akHfinuHWtT1NmtBo0/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzIz/NzE3LTE2ODk3OTEw/MDEtMzQzOS5qcGVn.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>KRUTЬ — сценическое имя певицы и бандуристки Марины Круть. Этот концертный альбом записан вживую вместе с Академическим камерным оркестром Хмельницкой филармонии, поэтому бандура и голос звучат в щедром оркестровом обрамлении.</p><p>По настроению это нежный и выразительный поп с инди-оттенком: лиричные песни на украинском соседствуют с англоязычными Last Night, Fly и Hallelujah, а струнные добавляют им простора и тепла.</p><p>Издание 2023 года оформлено как digisleeve в картонном слипкейсе.</p><p>Треклист:<br>1 - Intro<br>2 - Все Як Ти Любиш<br>3 - Чуєш<br>4 - Я Піду За Тобою<br>5 - Ключі<br>6 - Last Night<br>7 - Чи ти мій сон<br>8 - Коріння<br>9 - Давно В Тобі Живу<br>10 - Fly<br>11 - Hallelujah<br>12 - Ти Краще Що Було У Мене В Житті<br>13 - Поки Ніхто Не Бачить<br>14 - Я Дивлюся В Твої Перелякані Очі<br>15 - Мантри</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>KRUTЬ — сценічне ім'я співачки та бандуристки Марини Круть. Цей концертний альбом записано наживо разом з Академічним камерним оркестром Хмельницької філармонії, тож бандура й голос звучать у щедрому оркестровому обрамленні.</p><p>За настроєм це ніжний і виразний поп з інді-відтінком: ліричні пісні українською чергуються з англомовними Last Night, Fly та Hallelujah, а струнні додають їм простору й тепла.</p><p>Видання 2023 року оформлене як digisleeve у картонному слипкейсі.</p><p>Треклист:<br>1 - Intro<br>2 - Все Як Ти Любиш<br>3 - Чуєш<br>4 - Я Піду За Тобою<br>5 - Ключі<br>6 - Last Night<br>7 - Чи ти мій сон<br>8 - Коріння<br>9 - Давно В Тобі Живу<br>10 - Fly<br>11 - Hallelujah<br>12 - Ти Краще Що Було У Мене В Житті<br>13 - Поки Ніхто Не Бачить<br>14 - Я Дивлюся В Твої Перелякані Очі<br>15 - Мантри</p>]]></description_ua>
+    <keywords>KRUTЬ – Live With Chamber Orchestra, KRUTЬ Live With Chamber Orchestra, KRUTЬ, Live With Chamber Orchestra, Live With Chamber Orchestra KRUTЬ, KRUTЬ Live With Chamber Orchestra на cd, KRUTЬ на cd, cd KRUTЬ Live With Chamber Orchestra, KRUTЬ Live With Chamber Orchestra cd, диск KRUTЬ Live With Chamber Orchestra, KRUTЬ Live With Chamber Orchestra диск, компакт-диск KRUTЬ Live With Chamber Orchestra, KRUTЬ Live With Chamber Orchestra компакт-диск, cd, диск, компакт-диск, Круть, Круть cd, Круть диск, krutь, live with chamber orchestra, self-released, Pop, Indie Pop</keywords>
+    <keywords_ua>KRUTЬ – Live With Chamber Orchestra, KRUTЬ Live With Chamber Orchestra, KRUTЬ, Live With Chamber Orchestra, Live With Chamber Orchestra KRUTЬ, KRUTЬ Live With Chamber Orchestra на cd, KRUTЬ на cd, cd KRUTЬ Live With Chamber Orchestra, KRUTЬ Live With Chamber Orchestra cd, диск KRUTЬ Live With Chamber Orchestra, KRUTЬ Live With Chamber Orchestra диск, компакт-диск KRUTЬ Live With Chamber Orchestra, KRUTЬ Live With Chamber Orchestra компакт-диск, cd, диск, компакт-диск, Круть, Круть cd, Круть диск, krutь, live with chamber orchestra, self-released, Pop, Indie Pop</keywords_ua>
+    <param name="Виробник">KRUTЬ</param>
+    <param name="Лейбл">Self-released</param>
+    <param name="Рік видання">2023</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Pop</param>
     <param name="Стан">Новий</param>
     <param name="К-сть носіїв">1</param>
-    <param name="Упаковка">Конверт</param>
+    <param name="Упаковка">Digisleeve</param>
     <dimensions>
       <weight unit="kg">0.5</weight>
       <width unit="cm">33.0</width>
@@ -53,28 +58,636 @@
       <length unit="cm">33.0</length>
     </dimensions>
   </offer>
-  <offer id="брати-гадюкіни-made-in-ukraine" available="true">
-    <name>Брати Гадюкіни – Made In Ukraine (LP, Vinyl)</name>
-    <name_ua>Брати Гадюкіни – Made In Ukraine (LP, Vinyl)</name_ua>
-    <categoryId>150907628</categoryId>
+  <offer id="9986052" available="true">
+    <name>ДахаБраха – На Межі (CD)</name>
+    <name_ua>ДахаБраха – На Межі (CD)</name_ua>
+    <categoryId>152705267</categoryId>
     <price>199</price>
     <currencyId>UAH</currencyId>
-    <barcode>4820011002314</barcode>
-    <picture>https://balka-book.com/files/2023/08_03/15_17/u_files_store_21_7.jpg</picture>
-    <picture>https://balka-book.com/files/2023/08_03/15_17/u_files_store_21_8.jpg</picture>
-    <picture>https://balka-book.com/files/2025/10_28/15_13/u_files_store_1_2516592.png</picture>
-    <description><![CDATA[<p><b>Фирменная виниловая пластинка (Vinyl)</b></p><p>«Made In Ukraine» – пластинка группы «Брати Гадюкіни», изданная лейблом Moon Records в 2019 году. Слова и музыку написал Игорь Мельничук.</p><p>Одиннадцать треков, среди которых «Злидні», «Грай!», «Чічка-Марічка», «Вниз по Черемошу», «Жаба» и заглавная «Made in Ukraine».</p><p>Саунд-продюсеры записи – Евдоким Решетько и Павел Крахмалёв. Художественное оформление создал Алексей Сай.</p><p>Треклист:<br>A1 - Злидні<br>A2 - Грай!<br>A3 - День народження<br>A4 - Чічка-Марічка<br>A5 - Пилип з конопель<br>B1 - Вниз по Черемошу<br>B2 - Рік шлюбу<br>B3 - Без тіні<br>B4 - Жаба<br>B5 - Чорна горівка<br>B6 - Made in Ukraine</p>]]></description>
-    <description_ua><![CDATA[<p><b>Фірмова вінілова платівка (Vinyl)</b></p><p>«Made In Ukraine» – платівка гурту «Брати Гадюкіни», видана лейблом Moon Records у 2019 році. Слова і музику написав Ігор Мельничук.</p><p>Одинадцять треків, серед яких «Злидні», «Грай!», «Чічка-Марічка», «Вниз по Черемошу», «Жаба» та заголовна «Made in Ukraine».</p><p>Саунд-продюсери запису – Євдоким Решетько та Павло Крахмальов. Художнє оформлення створив Олексій Сай.</p><p>Треклист:<br>A1 - Злидні<br>A2 - Грай!<br>A3 - День народження<br>A4 - Чічка-Марічка<br>A5 - Пилип з конопель<br>B1 - Вниз по Черемошу<br>B2 - Рік шлюбу<br>B3 - Без тіні<br>B4 - Жаба<br>B5 - Чорна горівка<br>B6 - Made in Ukraine</p>]]></description_ua>
-    <keywords>Брати Гадюкіни – Made In Ukraine, Брати Гадюкіни Made In Ukraine, Брати Гадюкіни, Made In Ukraine, Made In Ukraine Брати Гадюкіни, Брати Гадюкіни Made In Ukraine на вінілі, Брати Гадюкіни на вінілі, вініл Брати Гадюкіни Made In Ukraine, Брати Гадюкіни Made In Ukraine вініл, платівка Брати Гадюкіни Made In Ukraine, Брати Гадюкіни Made In Ukraine платівка, вінілова платівка Брати Гадюкіни Made In Ukraine, Брати Гадюкіни Made In Ukraine вінілова платівка, вініл, платівка, вінілова платівка, брати гадюкіни, made in ukraine, moon records</keywords>
-    <keywords_ua>Брати Гадюкіни – Made In Ukraine, Брати Гадюкіни Made In Ukraine, Брати Гадюкіни, Made In Ukraine, Made In Ukraine Брати Гадюкіни, Брати Гадюкіни Made In Ukraine на вінілі, Брати Гадюкіни на вінілі, вініл Брати Гадюкіни Made In Ukraine, Брати Гадюкіни Made In Ukraine вініл, платівка Брати Гадюкіни Made In Ukraine, Брати Гадюкіни Made In Ukraine платівка, вінілова платівка Брати Гадюкіни Made In Ukraine, Брати Гадюкіни Made In Ukraine вінілова платівка, вініл, платівка, вінілова платівка, брати гадюкіни, made in ukraine, moon records</keywords_ua>
-    <param name="Виробник">Брати Гадюкіни</param>
-    <param name="Лейбл">Moon Records</param>
-    <param name="Рік видання">2019</param>
-    <param name="Носій інформації">Вінілова платівка</param>
+    <barcode>2000988911075</barcode>
+    <picture>https://i.discogs.com/bE18nvIghdqAHw10j1mecHEeJiOXqwlLasTbRd3m3m4/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5ODYw/NTItMTQ4OTc3Mzk3/Ny0zMjMxLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/9PKXb9PexAlQlFkLo4ll46sT7eDbXCL40nLF--oshpU/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5ODYw/NTItMTQ4OTc3NDAz/NS04MDc5LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/iQ0IoCtQK-eKrXa2Z0ThmAejoK--TKMMmb_jfDT0G_8/rs:fit/g:sm/q:90/h:548/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5ODYw/NTItMTQ4OTc3NDAx/Ny02NTEzLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/6zB1kMdvKuOMqlPEs5Z4DLcUS7EtTN7Z248rMJdov7E/rs:fit/g:sm/q:90/h:542/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5ODYw/NTItMTQ4OTc3NDA0/Ni00MDMxLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/Is0tGi1mHC0NFY_S2woWV0zzcmllv6xtREFSUbYJfM0/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5ODYw/NTItMTQ4OTc3NDAx/OS02MTY3LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/OMqMjbX6jyzwQT5l5Jr6UUM4wOSX7VHVDwaU0MESQT8/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5ODYw/NTItMTQ4OTc3NDAy/Ni0zOTU1LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/Rx1zGJRNuJZSiD3_DKAURzDzFvvKtJaDOyoC8yKj3o8/rs:fit/g:sm/q:90/h:549/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5ODYw/NTItMTQ4OTc3NDAy/OC01Mzc4LmpwZWc.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Семь композиций, в которых народная песня звучит по-современному: квартет ДахаБраха берет за основу украинский фольклор и разворачивает его в собственной манере, с ритмом, многоголосием и сильным эмоциональным зарядом.</p><p>Альбом «На Межі» записан в киевской студии Гута Records, общая продолжительность — 56:42. Протяженные композиции позволяют погрузиться в атмосферу и слушать альбом как цельную историю от «Ой За Лісочком» до «Дівки-Марусечки».</p><p>Издание 2009 года в дигипаке.</p><p>Треклист:<br>1 - Ой За Лісочком<br>2 - Над Дунаєм<br>3 - Весна<br>4 - Вальс<br>5 - Ванюша<br>6 - Заїнька<br>7 - Дівка-Марусечка</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Сім композицій, у яких народна пісня звучить по-сучасному: квартет ДахаБраха бере за основу український фольклор і розгортає його у власній манері, з ритмом, багатоголоссям та сильним емоційним зарядом.</p><p>Альбом «На Межі» записано у київській студії Гута Records, загальна тривалість — 56:42. Довгі композиції дають змогу поринути в атмосферу й слухати альбом як цілісну історію від «Ой За Лісочком» до «Дівки-Марусечки».</p><p>Видання 2009 року в дигіпаку.</p><p>Треклист:<br>1 - Ой За Лісочком<br>2 - Над Дунаєм<br>3 - Весна<br>4 - Вальс<br>5 - Ванюша<br>6 - Заїнька<br>7 - Дівка-Марусечка</p>]]></description_ua>
+    <keywords>ДахаБраха – На Межі, ДахаБраха На Межі, ДахаБраха, На Межі, На Межі ДахаБраха, ДахаБраха На Межі на cd, ДахаБраха на cd, cd ДахаБраха На Межі, ДахаБраха На Межі cd, диск ДахаБраха На Межі, ДахаБраха На Межі диск, компакт-диск ДахаБраха На Межі, ДахаБраха На Межі компакт-диск, cd, диск, компакт-диск, дахабраха, на межі, self-released, Folk, World, &amp; Country, Folk</keywords>
+    <keywords_ua>ДахаБраха – На Межі, ДахаБраха На Межі, ДахаБраха, На Межі, На Межі ДахаБраха, ДахаБраха На Межі на cd, ДахаБраха на cd, cd ДахаБраха На Межі, ДахаБраха На Межі cd, диск ДахаБраха На Межі, ДахаБраха На Межі диск, компакт-диск ДахаБраха На Межі, ДахаБраха На Межі компакт-диск, cd, диск, компакт-диск, дахабраха, на межі, self-released, Folk, World, &amp; Country, Folk</keywords_ua>
+    <param name="Виробник">ДахаБраха</param>
+    <param name="Лейбл">Self-released</param>
+    <param name="Рік видання">2009</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Folk</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Digipak</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="31751981" available="true">
+    <name>Sex Blender – Naïve Core (CD, Limited Edition)</name>
+    <name_ua>Sex Blender – Naïve Core (CD, Limited Edition)</name_ua>
+    <categoryId>152939595</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>2000988983416</barcode>
+    <picture>https://i.discogs.com/L7OlqIcApHLv3i_Hs55FB91xQFSG8cgMSb1gi9WJfoo/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzUx/OTgxLTE3MzI0MDYz/ODQtMTc3MC5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/LHI0_vXfaRJ8nazt-RJ0ZHylpSm16QdadFQqTVbHzxI/rs:fit/g:sm/q:90/h:504/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzUx/OTgxLTE3MzI0MDYz/ODQtMTM1Mi5qcGVn.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Психоделия и краутрок с пульсирующим ритмом — так можно описать настроение альбома Naïve Core группы Sex Blender, вышедшего в 2024 году на лейбле Smolder Brains Records.</p><p>Семь треков складываются в насыщенное путешествие: его открывает и завершает двухчастная Flaming Banana, а между ними — гипнотические повторы, гитарные волны и экспериментальный драйв.</p><p>Это лимитированное издание на компакт-диске.</p><p>Треклист:<br>1 - Flaming Banana Pt.1<br>2 - Naïve Core<br>3 - Mojohead<br>4 - Lost Identity Blues<br>5 - Organoïd<br>6 - Superďakuju!<br>7 - Flaming Banana Pt.2</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Психоделія та краутрок із пульсуючим ритмом — саме так можна окреслити настрій альбому Naïve Core гурту Sex Blender, що вийшов у 2024 році на лейблі Smolder Brains Records.</p><p>Сім треків складаються в насичену подорож: її відкриває і завершує двочастинна Flaming Banana, а між ними — гіпнотичні повтори, гітарні хвилі та експериментальний драйв.</p><p>Це лімітоване видання на компакт-диску.</p><p>Треклист:<br>1 - Flaming Banana Pt.1<br>2 - Naïve Core<br>3 - Mojohead<br>4 - Lost Identity Blues<br>5 - Organoïd<br>6 - Superďakuju!<br>7 - Flaming Banana Pt.2</p>]]></description_ua>
+    <keywords>Sex Blender – Naïve Core, Sex Blender Naïve Core, Sex Blender, Naïve Core, Naïve Core Sex Blender, Sex Blender Naïve Core на cd, Sex Blender на cd, cd Sex Blender Naïve Core, Sex Blender Naïve Core cd, диск Sex Blender Naïve Core, Sex Blender Naïve Core диск, компакт-диск Sex Blender Naïve Core, Sex Blender Naïve Core компакт-диск, cd, диск, компакт-диск, Секс Блендер, Секс Блендер cd, Секс Блендер диск, sex blender, naïve core, smolder brains records, Rock, Psychedelic Rock, Krautrock</keywords>
+    <keywords_ua>Sex Blender – Naïve Core, Sex Blender Naïve Core, Sex Blender, Naïve Core, Naïve Core Sex Blender, Sex Blender Naïve Core на cd, Sex Blender на cd, cd Sex Blender Naïve Core, Sex Blender Naïve Core cd, диск Sex Blender Naïve Core, Sex Blender Naïve Core диск, компакт-диск Sex Blender Naïve Core, Sex Blender Naïve Core компакт-диск, cd, диск, компакт-диск, Секс Блендер, Секс Блендер cd, Секс Блендер диск, sex blender, naïve core, smolder brains records, Rock, Psychedelic Rock, Krautrock</keywords_ua>
+    <param name="Виробник">Sex Blender</param>
+    <param name="Лейбл">Smolder Brains Records</param>
+    <param name="Рік видання">2024</param>
+    <param name="Носій інформації">CD</param>
     <param name="Жанр">Rock</param>
     <param name="Стан">Новий</param>
     <param name="К-сть носіїв">1</param>
-    <param name="Упаковка">Конверт</param>
+    <param name="Упаковка">Jewel Case</param>
+    <param name="Особливості видання">Лімітоване видання</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="14420437" available="true">
+    <name>Бумбокс – Таємний Код: Рубікон (CD)</name>
+    <name_ua>Бумбокс – Таємний Код: Рубікон (CD)</name_ua>
+    <categoryId>152936579</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>4820011581420</barcode>
+    <picture>https://i.discogs.com/wKeQtYTrSWgtFcHqfnL9VVzl6Ra9-TZVSPFqD1OlRGM/rs:fit/g:sm/q:90/h:544/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDIw/NDM3LTE1NzQxNzc4/ODEtNDc5NS5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/Ck3bb7a3hUazWH9cm34a_Po0x0qL820-QtgLzhSbUfI/rs:fit/g:sm/q:90/h:517/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDIw/NDM3LTE1NzQxNzc4/ODEtMTY0MC5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/fZ_tfiUil22lTtduUiwY5k-LFq7cHrDTpiUCJ2trIBQ/rs:fit/g:sm/q:90/h:542/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDIw/NDM3LTE1NzQxNzc4/ODEtMzA3NS5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/ocdiYu06ajJrzWlqZlkoj5FB-7Y21FTxWNJ3SX_hMQc/rs:fit/g:sm/q:90/h:512/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDIw/NDM3LTE1NzQxNzc4/ODEtOTUyMi5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/7SzoPwgA9Xhzzk74w9P86ALlxMpbGYr2GcHP0vXzI6Q/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDIw/NDM3LTE1NzQxNzc4/ODEtMTE1OC5qcGVn.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>«Таємний Код: Рубікон» представлен как первая часть альбома «Таємний код». Здесь семь песен, а компанию группе Бумбокс составили гости: The Gitas, Крихітка и Тина Кароль.</p><p>Звучание тяготеет к альтернативному року: живые гитары, плотная ритм-секция и узнаваемый вокал Андрея Хлывнюка, рядом с которым другие голоса добавляют песням новые краски.</p><p>Релиз Moon Records 2019 года в дигипаке.</p><p>Треклист:<br>1 - Тримай Мене (feat. The Gitas)<br>2 - Ангела (feat. Крихітка)<br>3 - Дрантя<br>4 - Безодня (feat. Тіна Кароль)<br>5 - ДШ<br>6 - Твій На 100%<br>7 - Побачимось</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>«Таємний Код: Рубікон» представлений як перша частина альбому «Таємний код». Тут сім пісень, а компанію гурту Бумбокс склали гості: The Gitas, Крихітка та Тіна Кароль.</p><p>Звучання тяжіє до альтернативного року: живі гітари, щільна ритм-секція та впізнаваний вокал Андрія Хливнюка, поруч із яким інші голоси додають пісням нових барв.</p><p>Реліз Moon Records 2019 року в дигіпаку.</p><p>Треклист:<br>1 - Тримай Мене (feat. The Gitas)<br>2 - Ангела (feat. Крихітка)<br>3 - Дрантя<br>4 - Безодня (feat. Тіна Кароль)<br>5 - ДШ<br>6 - Твій На 100%<br>7 - Побачимось</p>]]></description_ua>
+    <keywords>Бумбокс – Таємний Код: Рубікон, Бумбокс Таємний Код: Рубікон, Бумбокс, Таємний Код: Рубікон, Таємний Код: Рубікон Бумбокс, Бумбокс Таємний Код: Рубікон на cd, Бумбокс на cd, cd Бумбокс Таємний Код: Рубікон, Бумбокс Таємний Код: Рубікон cd, диск Бумбокс Таємний Код: Рубікон, Бумбокс Таємний Код: Рубікон диск, компакт-диск Бумбокс Таємний Код: Рубікон, Бумбокс Таємний Код: Рубікон компакт-диск, cd, диск, компакт-диск, бумбокс, таємний код: рубікон, moon records, Rock, Alternative Rock</keywords>
+    <keywords_ua>Бумбокс – Таємний Код: Рубікон, Бумбокс Таємний Код: Рубікон, Бумбокс, Таємний Код: Рубікон, Таємний Код: Рубікон Бумбокс, Бумбокс Таємний Код: Рубікон на cd, Бумбокс на cd, cd Бумбокс Таємний Код: Рубікон, Бумбокс Таємний Код: Рубікон cd, диск Бумбокс Таємний Код: Рубікон, Бумбокс Таємний Код: Рубікон диск, компакт-диск Бумбокс Таємний Код: Рубікон, Бумбокс Таємний Код: Рубікон компакт-диск, cd, диск, компакт-диск, бумбокс, таємний код: рубікон, moon records, Rock, Alternative Rock</keywords_ua>
+    <param name="Виробник">Бумбокс</param>
+    <param name="Лейбл">Moon Records</param>
+    <param name="Рік видання">2019</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Digipak</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="2048217" available="true">
+    <name>Бумбокс – Тримай (CD)</name>
+    <name_ua>Бумбокс – Тримай (CD)</name_ua>
+    <categoryId>152936579</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>2000988910955</barcode>
+    <picture>https://i.discogs.com/tXUEtN0_BI9Vibo-032OqIk8FAv1srBikVQz4R5YIPw/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDgy/MTctMTQ3OTI4ODcz/Ny03NDY4LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/245FrfP0UgdxpINr1AbqwQ1FaH7bdenJzbSBompwijE/rs:fit/g:sm/q:90/h:467/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDgy/MTctMTQ3OTI4ODc0/Mi00MjEyLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/oQOEilGiySWtIcNz7Th_3JZvyxseT4GL9g-T-dpPg0Q/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDgy/MTctMTQ3OTI4ODc0/MC01OTM1LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/JYB2k7UWLli7HMhRmKx5ZicjQiQPxLRXCWV3ZVzg89Y/rs:fit/g:sm/q:90/h:304/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDgy/MTctMTQ3OTI4ODc0/Mi04MjMwLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/tdI10cFIciaAG2JsVSbItAAK37ChOOi8z3rJstMdwGg/rs:fit/g:sm/q:90/h:305/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDgy/MTctMTQ3OTI4ODc0/My0xNzY5LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/8X01ukgtJrfKGgjfSXK_ASvzjvgQkgSxaNqkgCXs_rA/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDgy/MTctMTQ3OTI4ODcz/Ni0zNTM2LmpwZWc.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Макси-сингл группы Бумбокс, посвященный двум песням — «Тримай» и «Та4то». Восемь треков показывают, как по-разному может звучать один и тот же материал.</p><p>Помимо основных версий, здесь есть прочтения «Боса» и «За Туманом», ремиксы от DJ Tapolsky & Redco и Tonique Le DeeJay, а в финале — две инструментальные версии с пометкой El Menos. В музыке группы переплетаются хип-хоп, регги и легко узнаваемая мелодичность.</p><p>CD 2007 года от Moon Records в jewel case с буклетом на 4 страницы.</p><p>Треклист:<br>1 - Тримай<br>2 - Та4то<br>3 - Тримай (Версія «Боса»)<br>4 - Та4то (Версія «За Туманом»)<br>5 - Та4то (Версія DJ Tapolsky & Redco)<br>6 - Та4то (Версія Tonique Le DeeJay)<br>7 - Тримай (-) (El Menos)<br>8 - Та4то (-) (El Menos)</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Максі-сингл Бумбокса, присвячений двом пісням — «Тримай» і «Та4то». Вісім треків показують, як по-різному може звучати той самий матеріал.</p><p>Окрім основних версій, тут є прочитання «Боса» та «За Туманом», ремікси від DJ Tapolsky & Redco і Tonique Le DeeJay, а наприкінці — дві інструментальні версії з позначкою El Menos. У музиці гурту переплітаються хіп-хоп, реггі та мелодійність, яку легко впізнати.</p><p>CD 2007 року від Moon Records у jewel case з буклетом на 4 сторінки.</p><p>Треклист:<br>1 - Тримай<br>2 - Та4то<br>3 - Тримай (Версія «Боса»)<br>4 - Та4то (Версія «За Туманом»)<br>5 - Та4то (Версія DJ Tapolsky & Redco)<br>6 - Та4то (Версія Tonique Le DeeJay)<br>7 - Тримай (-) (El Menos)<br>8 - Та4то (-) (El Menos)</p>]]></description_ua>
+    <keywords>Бумбокс – Тримай, Бумбокс Тримай, Бумбокс, Тримай, Тримай Бумбокс, Бумбокс Тримай на cd, Бумбокс на cd, cd Бумбокс Тримай, Бумбокс Тримай cd, диск Бумбокс Тримай, Бумбокс Тримай диск, компакт-диск Бумбокс Тримай, Бумбокс Тримай компакт-диск, cd, диск, компакт-диск, бумбокс, тримай, moon records, Hip Hop, Reggae</keywords>
+    <keywords_ua>Бумбокс – Тримай, Бумбокс Тримай, Бумбокс, Тримай, Тримай Бумбокс, Бумбокс Тримай на cd, Бумбокс на cd, cd Бумбокс Тримай, Бумбокс Тримай cd, диск Бумбокс Тримай, Бумбокс Тримай диск, компакт-диск Бумбокс Тримай, Бумбокс Тримай компакт-диск, cd, диск, компакт-диск, бумбокс, тримай, moon records, Hip Hop, Reggae</keywords_ua>
+    <param name="Виробник">Бумбокс</param>
+    <param name="Лейбл">Moon Records</param>
+    <param name="Рік видання">2007</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Hip Hop</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Jewel Case</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="1636161" available="true">
+    <name>Бумбокс – Меломанія (CD, Reissue)</name>
+    <name_ua>Бумбокс – Меломанія (CD, Reissue)</name_ua>
+    <categoryId>152936579</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>2000988910962</barcode>
+    <picture>https://i.discogs.com/zEwHjTZX0HfFRik7GL4zpHyl7n2-At3d1cqBZCSt-s0/rs:fit/g:sm/q:90/h:536/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzYx/NjEtMTQ3OTY0NzU2/Mi05NDAxLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/VI4ps6L6jqU5LaNAN1mqMG0C_R5FK6smyNMPfnL5ClA/rs:fit/g:sm/q:90/h:572/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzYx/NjEtMTQ3OTY0NzQ5/NS02ODUxLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/Tx0qheTT6Ulz6CyoaIlOCAlvFlXayhFNTJ9wYULeeT0/rs:fit/g:sm/q:90/h:464/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzYx/NjEtMTQ3OTY0NzUw/Mi01MzIwLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/NlwRrTc2GvlsmjQYqUsAcdk3rkukIt6deDygSQ6-iUw/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzYx/NjEtMTQ3OTY0NzUw/OS01MDQwLmpwZWc.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Что получится, если смешать фанк, соул и речитатив? Ответ дает «Меломанія» группы Бумбокс — непринужденная и мелодичная. Это переиздание 2007 года с 13 аудиотреками.</p><p>Треки 12 и 13 — «Date With Another Ten» и «Пісня Для Китайського Льотчика» — бонусы, которые ранее не издавались. Также на диске есть три видеоклипа: «Супер-Пупер», «E-mail» и «Бобік».</p><p>Оформление: внешний слипкейс и буклет на 24 страницы.</p><p>Треклист:<br>1 - Бета-Каротин<br>2 - День<br>3 - Діагноз<br>4 - E-mail<br>5 - Гайки З Ямайки<br>6 - Почути<br>7 - Рожеві Сиропи<br>8 - Супер-Пупер<br>9 - Одна<br>10 - Бобік<br>11 - Зима<br>12 - Date With Another Ten<br>13 - Пісня Для Китайського Льотчика</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Легкий грув, фанк, соул і реп-речитатив — «Меломанія» Бумбокса звучить невимушено й мелодійно. Це перевидання 2007 року з 13 аудіотреками.</p><p>Треки 12 та 13 — «Date With Another Ten» і «Пісня Для Китайського Льотчика» — бонуси, що раніше не видавалися. Також на диску є три відеокліпи: «Супер-Пупер», «E-mail» та «Бобік».</p><p>Оформлення: зовнішній слипкейс і буклет на 24 сторінки.</p><p>Треклист:<br>1 - Бета-Каротин<br>2 - День<br>3 - Діагноз<br>4 - E-mail<br>5 - Гайки З Ямайки<br>6 - Почути<br>7 - Рожеві Сиропи<br>8 - Супер-Пупер<br>9 - Одна<br>10 - Бобік<br>11 - Зима<br>12 - Date With Another Ten<br>13 - Пісня Для Китайського Льотчика</p>]]></description_ua>
+    <keywords>Бумбокс – Меломанія, Бумбокс Меломанія, Бумбокс, Меломанія, Меломанія Бумбокс, Бумбокс Меломанія на cd, Бумбокс на cd, cd Бумбокс Меломанія, Бумбокс Меломанія cd, диск Бумбокс Меломанія, Бумбокс Меломанія диск, компакт-диск Бумбокс Меломанія, Бумбокс Меломанія компакт-диск, cd, диск, компакт-диск, бумбокс, меломанія, moon records, Hip Hop, Funk / Soul, RnB/Swing, Pop Rap</keywords>
+    <keywords_ua>Бумбокс – Меломанія, Бумбокс Меломанія, Бумбокс, Меломанія, Меломанія Бумбокс, Бумбокс Меломанія на cd, Бумбокс на cd, cd Бумбокс Меломанія, Бумбокс Меломанія cd, диск Бумбокс Меломанія, Бумбокс Меломанія диск, компакт-диск Бумбокс Меломанія, Бумбокс Меломанія компакт-диск, cd, диск, компакт-диск, бумбокс, меломанія, moon records, Hip Hop, Funk / Soul, RnB/Swing, Pop Rap</keywords_ua>
+    <param name="Виробник">Бумбокс</param>
+    <param name="Лейбл">Moon Records</param>
+    <param name="Рік видання">2007</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Hip Hop</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Jewel Case</param>
+    <param name="Особливості видання">Перевидання з 2 бонус-треками та 3 відеокліпами, слипкейс, буклет 24 сторінки</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="2179345" available="true">
+    <name>Океан Ельзи – Dolce Vita (CD)</name>
+    <name_ua>Океан Ельзи – Dolce Vita (CD)</name_ua>
+    <categoryId>152936579</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>4820011469322</barcode>
+    <picture>https://i.discogs.com/l__YLbG6kfI7zsRjZrUcCWg5mNV7SJj7Dfh2lEGCE6E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzkz/NDUtMTM3NTQzNTQy/Ni02NjcxLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/-nWSpfm5a8zDsfr6iLqRWafPoideGG-RYyrj0xq4UwE/rs:fit/g:sm/q:90/h:461/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzkz/NDUtMTM3NTQzNTQ5/MC03MDA2LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/II4515OO-7JGh0XyHv9-NKOuf5YKXSF7skyuTKR0QXI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzkz/NDUtMTM3NTQzNTQ5/OC03Nzk1LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/eC1MQ_eYjJrXEUwnwXmcw-1VofbHrL7J8RXBbuSI-UQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzkz/NDUtMTM3NTQzNTQ0/MS02OTAxLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/TGtZlY6su2oJHDSERdWWZKJ_Mfc1ebS8fRDq71SFbn8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzkz/NDUtMTM3NTQzNTQ0/OS0zNTE4LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/Wasyg1F3w4t5q6iz3UzrZF4huB-wpSrdMR5ZbPqC4TU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzkz/NDUtMTM3NTQzNTQ3/Ni05OTg1LmpwZWc.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Энергичный рок и лирика идут рядом на альбоме «Dolce Vita» группы Океан Ельзи, где на первом плане — голос и тексты Святослава Вакарчука.</p><p>Основная программа состоит из тринадцати песен, среди которых «Небо Над Дніпром», «На Лінії Вогню» и заглавная «Dolce Vita». Четырнадцатым, бонусным треком звучит народная песня «Ой, Чий Там Кінь Стоїть».</p><p>Издание Moon Records 2010 года в jewel case с буклетом на 8 страниц.</p><p>Треклист:<br>1 - Онлайн<br>2 - Небо Над Дніпром<br>3 - Надя<br>4 - Я Так Хочу...<br>5 - На Лінії Вогню<br>6 - Більше Для Нас<br>7 - Ордени<br>8 - З Тобою<br>9 - Ще Один День<br>10 - Королева<br>11 - 18 Хвилин<br>12 - Компас<br>13 - Dolce Vita<br>14 - Ой, Чий Там Кінь Стоїть</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>На «Dolce Vita» гурт Океан Ельзи поєднує енергійний рок із ліричними піснями, де на першому плані — голос і тексти Святослава Вакарчука.</p><p>Основна програма складається з тринадцяти пісень, серед яких «Небо Над Дніпром», «На Лінії Вогню» та заголовна «Dolce Vita». Чотирнадцятим, бонусним треком звучить народна пісня «Ой, Чий Там Кінь Стоїть».</p><p>Видання Moon Records 2010 року в jewel case з буклетом на 8 сторінок.</p><p>Треклист:<br>1 - Онлайн<br>2 - Небо Над Дніпром<br>3 - Надя<br>4 - Я Так Хочу...<br>5 - На Лінії Вогню<br>6 - Більше Для Нас<br>7 - Ордени<br>8 - З Тобою<br>9 - Ще Один День<br>10 - Королева<br>11 - 18 Хвилин<br>12 - Компас<br>13 - Dolce Vita<br>14 - Ой, Чий Там Кінь Стоїть</p>]]></description_ua>
+    <keywords>Океан Ельзи – Dolce Vita, Океан Ельзи Dolce Vita, Океан Ельзи, Dolce Vita, Dolce Vita Океан Ельзи, Океан Ельзи Dolce Vita на cd, Океан Ельзи на cd, cd Океан Ельзи Dolce Vita, Океан Ельзи Dolce Vita cd, диск Океан Ельзи Dolce Vita, Океан Ельзи Dolce Vita диск, компакт-диск Океан Ельзи Dolce Vita, Океан Ельзи Dolce Vita компакт-диск, cd, диск, компакт-диск, океан ельзи, dolce vita, moon records, Rock</keywords>
+    <keywords_ua>Океан Ельзи – Dolce Vita, Океан Ельзи Dolce Vita, Океан Ельзи, Dolce Vita, Dolce Vita Океан Ельзи, Океан Ельзи Dolce Vita на cd, Океан Ельзи на cd, cd Океан Ельзи Dolce Vita, Океан Ельзи Dolce Vita cd, диск Океан Ельзи Dolce Vita, Океан Ельзи Dolce Vita диск, компакт-диск Океан Ельзи Dolce Vita, Океан Ельзи Dolce Vita компакт-диск, cd, диск, компакт-диск, океан ельзи, dolce vita, moon records, Rock</keywords_ua>
+    <param name="Виробник">Океан Ельзи</param>
+    <param name="Лейбл">Moon Records</param>
+    <param name="Рік видання">2010</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Jewel Case</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="1634778" available="true">
+    <name>Океан Ельзи – 1221 (CD)</name>
+    <name_ua>Океан Ельзи – 1221 (CD)</name_ua>
+    <categoryId>152936579</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>2000988910986</barcode>
+    <picture>https://i.discogs.com/JEGABpSp6nKspkchNjUUbgkZgJy_u8Nn3a02Z9GulV4/rs:fit/g:sm/q:90/h:523/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzQ3/NzgtMTYwMTMwMTYx/MS04NTczLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/IbaEe6SOFbC3ByuEsta6FGxwck-41a8JOwl2VS9jkCw/rs:fit/g:sm/q:90/h:526/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzQ3/NzgtMTYwMTMwMTY0/MC01NjA1LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/hdTO9o7S8T4zSwhFY8es71kqZCv2h0QkXETHttKMSQM/rs:fit/g:sm/q:90/h:513/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzQ3/NzgtMTI0OTI0NDIw/Ni5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/DUi6IdlT4lXoM7T2Ee1P13wEYZ6N2ID1eDn8WN_B19Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzQ3/NzgtMTM2OTgzNDEw/NC0yODM3LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/MDzpu9bOcQ3UsnyF-vjpm0H7___fghH6TKZzz1ZU_Xc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzQ3/NzgtMTQyOTAyOTY3/OC0xODQ4LmpwZWc.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Хотите пройти по разным периодам творчества группы Океан Ельзи за одно прослушивание? Сборник «1221» вмещает двадцать одну песню.</p><p>В него вошли записи из релизов «Будинок зі скла», «Там, де нас нема», «Янанебібув», «Модель», «Суперсиметрія», «Gloria» и других. Поп-рок с выразительными мелодиями, баллады и драйвовые номера здесь естественно сменяют друг друга.</p><p>Издание 2006 года: jewel case в слипкейсе и буклет на 8 страниц.</p><p>Треклист:<br>1 - Long Time Ago<br>2 - Вона Підійшла До Вікна<br>3 - Там, Де Нас Нема<br>4 - Поїзд «Чужа Любов»<br>5 - Йду На Дно<br>6 - Янанебібув<br>7 - Той День<br>8 - Відпусти<br>9 - Ото Була Весна<br>10 - Вставай<br>11 - Друг (Ч.1)<br>12 - Друг (Ч.2)<br>13 - Вулиця<br>14 - 911 (Тихий Океан)<br>15 - Майже Весна<br>16 - Холодно<br>17 - Дівчина З Іншого Життя<br>18 - Без Бою<br>19 - Відчуваю (Версія-2)<br>20 - Вище Неба<br>21 - Не Питай</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Двадцять одна пісня на одному диску: «1221» — це збірка Океану Ельзи, що проводить слухача різними періодами творчості гурту.</p><p>До неї увійшли записи з релізів «Будинок зі скла», «Там, де нас нема», «Янанебібув», «Модель», «Суперсиметрія», «Gloria» та інших. Поп-рок із виразними мелодіями, балади й драйвові номери тут природно змінюють одне одного.</p><p>Видання 2006 року: jewel case у слипкейсі та буклет на 8 сторінок.</p><p>Треклист:<br>1 - Long Time Ago<br>2 - Вона Підійшла До Вікна<br>3 - Там, Де Нас Нема<br>4 - Поїзд «Чужа Любов»<br>5 - Йду На Дно<br>6 - Янанебібув<br>7 - Той День<br>8 - Відпусти<br>9 - Ото Була Весна<br>10 - Вставай<br>11 - Друг (Ч.1)<br>12 - Друг (Ч.2)<br>13 - Вулиця<br>14 - 911 (Тихий Океан)<br>15 - Майже Весна<br>16 - Холодно<br>17 - Дівчина З Іншого Життя<br>18 - Без Бою<br>19 - Відчуваю (Версія-2)<br>20 - Вище Неба<br>21 - Не Питай</p>]]></description_ua>
+    <keywords>Океан Ельзи – 1221, Океан Ельзи 1221, Океан Ельзи, 1221, 1221 Океан Ельзи, Океан Ельзи 1221 на cd, Океан Ельзи на cd, cd Океан Ельзи 1221, Океан Ельзи 1221 cd, диск Океан Ельзи 1221, Океан Ельзи 1221 диск, компакт-диск Океан Ельзи 1221, Океан Ельзи 1221 компакт-диск, cd, диск, компакт-диск, океан ельзи, moon records, Rock, Pop Rock, Indie Rock</keywords>
+    <keywords_ua>Океан Ельзи – 1221, Океан Ельзи 1221, Океан Ельзи, 1221, 1221 Океан Ельзи, Океан Ельзи 1221 на cd, Океан Ельзи на cd, cd Океан Ельзи 1221, Океан Ельзи 1221 cd, диск Океан Ельзи 1221, Океан Ельзи 1221 диск, компакт-диск Океан Ельзи 1221, Океан Ельзи 1221 компакт-диск, cd, диск, компакт-диск, океан ельзи, moon records, Rock, Pop Rock, Indie Rock</keywords_ua>
+    <param name="Виробник">Океан Ельзи</param>
+    <param name="Лейбл">Moon Records</param>
+    <param name="Рік видання">2006</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Jewel Case</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="2072458" available="true">
+    <name>Скрябін – Моя Еволюція (CD)</name>
+    <name_ua>Скрябін – Моя Еволюція (CD)</name_ua>
+    <categoryId>152936579</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>4820011460725</barcode>
+    <picture>https://i.discogs.com/T92jfZSzOZbZujvyfyMLJxd0h3TDbYXVxBJDHJVH7i0/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzI0/NTgtMTI3ODY3NzE5/My5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/DcUtz_LCrwXvbB5tOFEuT8-x-_aM4z0pNuC7do9jvT4/rs:fit/g:sm/q:90/h:471/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzI0/NTgtMTc1NzY5NjE5/NS00NzMzLnBuZw.jpeg</picture>
+    <picture>https://i.discogs.com/AT2DYvj31gl5alSPGCxIEmNdvYrOU6EpPfsx4YDafA0/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzI0/NTgtMTI3ODY3NzE4/NS5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/3--fqLtMR2AwglwHIzg3uMryraRgxMyqZapu0a_AH8g/rs:fit/g:sm/q:90/h:298/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzI0/NTgtMTc1NzY5NjM0/Ni0xNTYzLnBuZw.jpeg</picture>
+    <picture>https://i.discogs.com/Mno-SszYtOclrmhEMo5igK154Vtili7XnHtXu4szow8/rs:fit/g:sm/q:90/h:298/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzI0/NTgtMTc1NzY5NjI2/Mi01NzUyLnBuZw.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Кузьма, он же Андрей Кузьменко, — лидер группы Скрябін и автор текстов альбома «Моя Еволюція», выпущенного в 2009 году.</p><p>Это поп-рок с прямой манерой разговора со слушателем: среди одиннадцати треков есть и острое слово («Дура Цензура»), и теплая лирика («Тепла Зима»).</p><p>Компакт-диск выпущен лейблом Moon Records.</p><p>Треклист:<br>1 - Інтро<br>2 - Кинули<br>3 - Пусти Мене<br>4 - Дура Цензура<br>5 - Тепла Зима<br>6 - Випускний<br>7 - Вазелін<br>8 - Еволюція<br>9 - Якби Я Знав<br>10 - Квінти<br>11 - Я Не Тримаю Зла</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Альбом «Моя Еволюція» 2009 року — це одинадцять треків гурту Скрябін під проводом Андрія Кузьменка, відомого як Кузьма. Саме він є автором текстів.</p><p>Поп-рок із прямою манерою розмови зі слухачем: від «Інтро» до «Я Не Тримаю Зла» тут чути і гостре слово («Дура Цензура»), і теплу лірику («Тепла Зима»).</p><p>Компакт-диск випущений лейблом Moon Records.</p><p>Треклист:<br>1 - Інтро<br>2 - Кинули<br>3 - Пусти Мене<br>4 - Дура Цензура<br>5 - Тепла Зима<br>6 - Випускний<br>7 - Вазелін<br>8 - Еволюція<br>9 - Якби Я Знав<br>10 - Квінти<br>11 - Я Не Тримаю Зла</p>]]></description_ua>
+    <keywords>Скрябін – Моя Еволюція, Скрябін Моя Еволюція, Скрябін, Моя Еволюція, Моя Еволюція Скрябін, Скрябін Моя Еволюція на cd, Скрябін на cd, cd Скрябін Моя Еволюція, Скрябін Моя Еволюція cd, диск Скрябін Моя Еволюція, Скрябін Моя Еволюція диск, компакт-диск Скрябін Моя Еволюція, Скрябін Моя Еволюція компакт-диск, cd, диск, компакт-диск, скрябін, моя еволюція, moon records, Rock, Pop Rock</keywords>
+    <keywords_ua>Скрябін – Моя Еволюція, Скрябін Моя Еволюція, Скрябін, Моя Еволюція, Моя Еволюція Скрябін, Скрябін Моя Еволюція на cd, Скрябін на cd, cd Скрябін Моя Еволюція, Скрябін Моя Еволюція cd, диск Скрябін Моя Еволюція, Скрябін Моя Еволюція диск, компакт-диск Скрябін Моя Еволюція, Скрябін Моя Еволюція компакт-диск, cd, диск, компакт-диск, скрябін, моя еволюція, moon records, Rock, Pop Rock</keywords_ua>
+    <param name="Виробник">Скрябін</param>
+    <param name="Лейбл">Moon Records</param>
+    <param name="Рік видання">2009</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Jewel Case</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="1898997" available="true">
+    <name>Скрябін – Гламур (CD)</name>
+    <name_ua>Скрябін – Гламур (CD)</name_ua>
+    <categoryId>152936579</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>2000988910931</barcode>
+    <picture>https://i.discogs.com/tjWSRULOnDW9z7-FpWieXgT3kPk9LBB8Lq5qfIIYZUA/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTg5/OTctMTQ3ODc5NjQw/MC03Mzk1LmpwZWc.jpeg</picture>
+    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/skryabin-glamur_back.jpg</picture>
+    <picture>https://i.discogs.com/5wKRyMlF79fMA3ibrS7LZEw5jkT6xeipd4o8UdNXmXE/rs:fit/g:sm/q:90/h:468/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTg5/OTctMTQ3ODc5NjM5/My01MjY5LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/KVbUJweELNpd6aMaTZggFTrCXoWY7HHIQryykaBVMU0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTg5/OTctMTQ3ODc5NjM5/OC05ODQ0LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/7DEl-S7nf77bqIXN5PvH_MRbN8-TpOZp5gEvaNWRpFE/rs:fit/g:sm/q:90/h:300/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTg5/OTctMTQ3ODc5NjM5/MC0xNjkxLmpwZWc.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Диск, который можно не только слушать, но и смотреть: «Гламур» группы Скрябін 2006 года — это Enhanced CD с видеоклипами «Падай» и «Кольорова».</p><p>Тринадцать аудиотреков включают заглавную песню, «Шампанські Очі», «Італодіско (Шкільна Любов)», а также радиоверсию и танцевальный ремикс «Падай». Ироничный и мелодичный поп-рок команды Андрея Кузьменко звучит бодро и узнаваемо.</p><p>Диск дополняют слипкейс и буклет на 24 страницы.</p><p>Треклист:<br>1 - Інтро<br>2 - Кольорова<br>3 - Падай<br>4 - Гламур<br>5 - Шампанські Очі<br>6 - Ще Одна Пісня Про Любов<br>7 - Нам Казали<br>8 - Італодіско (Шкільна Любов)<br>9 - Півроку Зима<br>10 - Зірка Кіно<br>11 - З Новим Роком І Рождеством<br>12 - Падай (Радіо Версія)<br>13 - Падай (Танцювальний Ремікс)</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Іронія, мелодійність і поп-роковий драйв — візитівка альбому «Гламур», який гурт Скрябін на чолі з Андрієм Кузьменком видав у 2006 році.</p><p>Тринадцять аудіотреків охоплюють заголовну пісню, «Шампанські Очі», «Італодіско (Шкільна Любов)», а також радіоверсію та танцювальний ремікс «Падай». Це Enhanced CD: крім музики, на ньому є відеокліпи «Падай» і «Кольорова».</p><p>Диск доповнюють слипкейс і буклет на 24 сторінки.</p><p>Треклист:<br>1 - Інтро<br>2 - Кольорова<br>3 - Падай<br>4 - Гламур<br>5 - Шампанські Очі<br>6 - Ще Одна Пісня Про Любов<br>7 - Нам Казали<br>8 - Італодіско (Шкільна Любов)<br>9 - Півроку Зима<br>10 - Зірка Кіно<br>11 - З Новим Роком І Рождеством<br>12 - Падай (Радіо Версія)<br>13 - Падай (Танцювальний Ремікс)</p>]]></description_ua>
+    <keywords>Скрябін – Гламур, Скрябін Гламур, Скрябін, Гламур, Гламур Скрябін, Скрябін Гламур на cd, Скрябін на cd, cd Скрябін Гламур, Скрябін Гламур cd, диск Скрябін Гламур, Скрябін Гламур диск, компакт-диск Скрябін Гламур, Скрябін Гламур компакт-диск, cd, диск, компакт-диск, скрябін, гламур, moon records, Rock, Pop, Pop Rock</keywords>
+    <keywords_ua>Скрябін – Гламур, Скрябін Гламур, Скрябін, Гламур, Гламур Скрябін, Скрябін Гламур на cd, Скрябін на cd, cd Скрябін Гламур, Скрябін Гламур cd, диск Скрябін Гламур, Скрябін Гламур диск, компакт-диск Скрябін Гламур, Скрябін Гламур компакт-диск, cd, диск, компакт-диск, скрябін, гламур, moon records, Rock, Pop, Pop Rock</keywords_ua>
+    <param name="Виробник">Скрябін</param>
+    <param name="Лейбл">Moon Records</param>
+    <param name="Рік видання">2006</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Jewel Case</param>
+    <param name="Особливості видання">Enhanced CD з 2 відеокліпами, слипкейс, буклет 24 сторінки</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="9371401" available="true">
+    <name>Скрябін – Скрябінос Muchachos (CD)</name>
+    <name_ua>Скрябін – Скрябінос Muchachos (CD)</name_ua>
+    <categoryId>152936579</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>2000988911204</barcode>
+    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/skryabinos-muchachos_front.jpg</picture>
+    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/skryabinos-muchachos_back.jpg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Знакомые песни группы Скрябін отправляются в латиноамериканское путешествие: на «Скрябінос Muchachos» собраны десять ремиксов в латинских ритмах.</p><p>Сальса, дансон, бразильские мотивы, босса и кумбия меняют привычный характер композиций, а духовые, флейта и перкуссия добавляют им танцевального настроения. Есть здесь и клубный микс, и латино-роковое прочтение.</p><p>Релиз Moon Records 2007 года в стандартном jewel case.</p><p>Треклист:<br>1 - Спи Собі Сама - Salsita Mix (Сальсіта)<br>2 - Я Сховаю Тебе - Danzon Mix (Дансон)<br>3 - Мовчати - Modinha Mix (Модинья)<br>4 - Давай З Тобою Займатися Любов’ю - Real World Mix<br>5 - Падай - Sambinha Mix (Самбинья)<br>6 - Танець Пінгвіна - Miami Club Mix<br>7 - Птахи - Bossa Mix<br>8 - Червоні Колготки - Latina Rock Mix<br>9 - Гламур - Santana Mix<br>10 - Не Даєш - Cumbia Mix</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>А як звучать пісні Скрябіна під латиноамериканським сонцем? Відповідь — «Скрябінос Muchachos»: десять реміксів на пісні гурту в латинських ритмах.</p><p>Сальса, дансон, бразильські мотиви, боса та кумбія змінюють звичний характер композицій, а духові, флейта й перкусія додають їм танцювального настрою. Є тут і клубний мікс, і латино-рокове прочитання.</p><p>Реліз Moon Records 2007 року в стандартному jewel case.</p><p>Треклист:<br>1 - Спи Собі Сама - Salsita Mix (Сальсіта)<br>2 - Я Сховаю Тебе - Danzon Mix (Дансон)<br>3 - Мовчати - Modinha Mix (Модинья)<br>4 - Давай З Тобою Займатися Любов’ю - Real World Mix<br>5 - Падай - Sambinha Mix (Самбинья)<br>6 - Танець Пінгвіна - Miami Club Mix<br>7 - Птахи - Bossa Mix<br>8 - Червоні Колготки - Latina Rock Mix<br>9 - Гламур - Santana Mix<br>10 - Не Даєш - Cumbia Mix</p>]]></description_ua>
+    <keywords>Скрябін – Скрябінос Muchachos, Скрябін Скрябінос Muchachos, Скрябін, Скрябінос Muchachos, Скрябінос Muchachos Скрябін, Скрябін Скрябінос Muchachos на cd, Скрябін на cd, cd Скрябін Скрябінос Muchachos, Скрябін Скрябінос Muchachos cd, диск Скрябін Скрябінос Muchachos, Скрябін Скрябінос Muchachos диск, компакт-диск Скрябін Скрябінос Muchachos, Скрябін Скрябінос Muchachos компакт-диск, cd, диск, компакт-диск, скрябін, скрябінос muchachos, moon records, Latin, Salsa, Danzon, Samba, Bossanova, Cumbia</keywords>
+    <keywords_ua>Скрябін – Скрябінос Muchachos, Скрябін Скрябінос Muchachos, Скрябін, Скрябінос Muchachos, Скрябінос Muchachos Скрябін, Скрябін Скрябінос Muchachos на cd, Скрябін на cd, cd Скрябін Скрябінос Muchachos, Скрябін Скрябінос Muchachos cd, диск Скрябін Скрябінос Muchachos, Скрябін Скрябінос Muchachos диск, компакт-диск Скрябін Скрябінос Muchachos, Скрябін Скрябінос Muchachos компакт-диск, cd, диск, компакт-диск, скрябін, скрябінос muchachos, moon records, Latin, Salsa, Danzon, Samba, Bossanova, Cumbia</keywords_ua>
+    <param name="Виробник">Скрябін</param>
+    <param name="Лейбл">Moon Records</param>
+    <param name="Рік видання">2007</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Latin</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Jewel Case</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="2467708" available="true">
+    <name>Скрябін – Modna Країnа (CD, Reissue)</name>
+    <name_ua>Скрябін – Modna Країnа (CD, Reissue)</name_ua>
+    <categoryId>152936579</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>4820011480228</barcode>
+    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/skryabin-modna-krayina_front.jpg</picture>
+    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/skryabin-modna-krayina_back.jpg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>«Modna Країnа» – альбом группы «Скрябін», впервые вышедший в 2000 году. Это переиздание Moon Records 2010 года, на диске собрано 12 треков. Вокал, часть аранжировок, запись и сведение – Андрей Кузьменко.</p><p>Музыка держится на стыке поп-рока и рока: в программе есть «Модна Країна», «Люди Чекають», «Зламані Крила», инструментальная версия «Як Музика» и другие композиции.</p><p>Диск упакован в digipak из четырёх панелей.</p><p>Треклист:<br>1 - Нема Дурних<br>2 - Бультер'єр<br>3 - Цукор<br>4 - Неділя Понеділок<br>5 - Джапан ТіВі<br>6 - Модна Країна<br>7 - Чорнобиль Форева<br>8 - Люди Чекають<br>9 - Зламані Крила<br>10 - Як Музика (Інструментал)<br>11 - Буль Мікс<br>12 - Реклама</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>«Modna Країnа» – альбом гурту «Скрябін», уперше виданий у 2000 році. Це перевидання Moon Records 2010 року, у якому на диску зібрано 12 треків. Вокал, частина аранжувань, запис і зведення – Андрій Кузьменко.</p><p>Музика тримається на перетині поп-року та року: у програмі є «Модна Країна», «Люди Чекають», «Зламані Крила», інструментальна версія «Як Музика» та інші композиції.</p><p>Диск запаковано в digipak на чотири панелі.</p><p>Треклист:<br>1 - Нема Дурних<br>2 - Бультер'єр<br>3 - Цукор<br>4 - Неділя Понеділок<br>5 - Джапан ТіВі<br>6 - Модна Країна<br>7 - Чорнобиль Форева<br>8 - Люди Чекають<br>9 - Зламані Крила<br>10 - Як Музика (Інструментал)<br>11 - Буль Мікс<br>12 - Реклама</p>]]></description_ua>
+    <keywords>Скрябін – Modna Країnа, Скрябін Modna Країnа, Скрябін, Modna Країnа, Modna Країnа Скрябін, Скрябін Modna Країnа на cd, Скрябін на cd, cd Скрябін Modna Країnа, Скрябін Modna Країnа cd, диск Скрябін Modna Країnа, Скрябін Modna Країnа диск, компакт-диск Скрябін Modna Країnа, Скрябін Modna Країnа компакт-диск, cd, диск, компакт-диск, скрябін, modna країnа, moon records, Rock, Pop, Pop Rock</keywords>
+    <keywords_ua>Скрябін – Modna Країnа, Скрябін Modna Країnа, Скрябін, Modna Країnа, Modna Країnа Скрябін, Скрябін Modna Країnа на cd, Скрябін на cd, cd Скрябін Modna Країnа, Скрябін Modna Країnа cd, диск Скрябін Modna Країnа, Скрябін Modna Країnа диск, компакт-диск Скрябін Modna Країnа, Скрябін Modna Країnа компакт-диск, cd, диск, компакт-диск, скрябін, modna країnа, moon records, Rock, Pop, Pop Rock</keywords_ua>
+    <param name="Виробник">Скрябін</param>
+    <param name="Лейбл">Moon Records</param>
+    <param name="Рік видання">2010</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Digipak</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="2467703" available="true">
+    <name>Скрябін – Технофайт 1999 (CD, Reissue)</name>
+    <name_ua>Скрябін – Технофайт 1999 (CD, Reissue)</name_ua>
+    <categoryId>152936579</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>4820011480129</barcode>
+    <picture>https://i.discogs.com/OIcd7P9YfuivzsyRZjrUCZPN1ms66P_UYosRGg9gJXo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Njc3/MDMtMTcyMTMzNjE2/OS03MTE3LmpwZWc.jpeg</picture>
+    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/skryabin-tehnofayt-1999_back.jpg</picture>
+    <picture>https://i.discogs.com/Oz9N32uCI7Ku2LwsdBbInSKbRDY5chHkuyKBaPpbe_M/rs:fit/g:sm/q:90/h:262/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Njc3/MDMtMTcyNTcwOTIz/My05NDIxLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/VDqfW-erMEZVF55rMclvw8zHefFXSY5nvS1PhY0vX8M/rs:fit/g:sm/q:90/h:274/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Njc3/MDMtMTcyNTcwOTIz/OC01NDQ0LmpwZWc.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Для тех, кто любит электронную сторону группы «Скрябін», – альбом «Технофайт 1999». Оригинал вышел в 1999 году, а это переиздание Moon Records 2010 года.</p><p>Десять треков в духе синти-попа, среди них «То Мій Голос», «Ненормальне Літо», «Технофайт» и «Оля». В записи в качестве гостя участвовала «Нічлава».</p><p>Издание оформлено как digipak.</p><p>Треклист:<br>1 - То Мій Голос<br>2 - Ненормальне Літо<br>3 - Бреши Мені Вголос<br>4 - Море (Най Цілий Світ Пропаде)<br>5 - Мав Свій Сон<br>6 - Технофайт<br>7 - Плани<br>8 - Примітивні<br>9 - Оля<br>10 - Фільм (Скоро Буде)</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Гурт «Скрябін» на чолі з Андрієм Кузьменком записав «Технофайт 1999» наприкінці дев’яностих: альбом вийшов у 1999 році, а тут представлене його перевидання 2010 року від Moon Records.</p><p>Це електронне звучання в дусі синт-попу з десятьма треками, серед яких «То Мій Голос», «Ненормальне Літо», «Технофайт» і «Оля». Гостею запису стала «Нічлава».</p><p>Видання оформлене як digipak.</p><p>Треклист:<br>1 - То Мій Голос<br>2 - Ненормальне Літо<br>3 - Бреши Мені Вголос<br>4 - Море (Най Цілий Світ Пропаде)<br>5 - Мав Свій Сон<br>6 - Технофайт<br>7 - Плани<br>8 - Примітивні<br>9 - Оля<br>10 - Фільм (Скоро Буде)</p>]]></description_ua>
+    <keywords>Скрябін – Технофайт 1999, Скрябін Технофайт 1999, Скрябін, Технофайт 1999, Технофайт 1999 Скрябін, Скрябін Технофайт 1999 на cd, Скрябін на cd, cd Скрябін Технофайт 1999, Скрябін Технофайт 1999 cd, диск Скрябін Технофайт 1999, Скрябін Технофайт 1999 диск, компакт-диск Скрябін Технофайт 1999, Скрябін Технофайт 1999 компакт-диск, cd, диск, компакт-диск, скрябін, технофайт 1999, moon records, Electronic, Synth-pop</keywords>
+    <keywords_ua>Скрябін – Технофайт 1999, Скрябін Технофайт 1999, Скрябін, Технофайт 1999, Технофайт 1999 Скрябін, Скрябін Технофайт 1999 на cd, Скрябін на cd, cd Скрябін Технофайт 1999, Скрябін Технофайт 1999 cd, диск Скрябін Технофайт 1999, Скрябін Технофайт 1999 диск, компакт-диск Скрябін Технофайт 1999, Скрябін Технофайт 1999 компакт-диск, cd, диск, компакт-диск, скрябін, технофайт 1999, moon records, Electronic, Synth-pop</keywords_ua>
+    <param name="Виробник">Скрябін</param>
+    <param name="Лейбл">Moon Records</param>
+    <param name="Рік видання">2010</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Electronic</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Digipak</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="2467710" available="true">
+    <name>Скрябін – Стриптиз + (CD, Reissue)</name>
+    <name_ua>Скрябін – Стриптиз + (CD, Reissue)</name_ua>
+    <categoryId>152936579</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>4820011480327</barcode>
+    <picture>https://i.discogs.com/Rdr-7zcE9mPEAerNeCdaDU2vvKmfcAG9XBSR1BN157Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Njc3/MTAtMTcyMTMzNjY4/NC02MTA5LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/4S_yZ5yE7VQ9ekLxES70_2HSRTiSKqGvPa59BdbsXc0/rs:fit/g:sm/q:90/h:542/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Njc3/MTAtMTczNTgzNTg5/NS05MDcxLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/rrOC1kKfmaV3ypBwKB_zAb42lc5xR9LhI-sIa41aKMo/rs:fit/g:sm/q:90/h:548/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Njc3/MTAtMTczNTgzNTg5/NS04MjEwLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/ll84h8Q2rs_duEZYKqHwMF8zuUoUJ2lvNZZUe2DN3Mo/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Njc3/MTAtMTczNTgzNTg5/NS0zMjMxLmpwZWc.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Восемнадцать треков – столько вмещает «Стриптиз +» группы «Скрябін». Впервые альбом появился в 2002 году, перед вами переиздание Moon Records 2010 года.</p><p>Синти-поп и электроника соединяются здесь с характерной для группы манерой: от «Стриптиз» и «Два Озера, Повні Сліз» до «Мій Брудний Космос», «Старий Стриптиз» и финального «Соло».</p><p>Диск поставляется в digipak.</p><p>Треклист:<br>1 - Стриптиз<br>2 - Я Не Буду Там<br>3 - Два Озера, Повні Сліз<br>4 - Ліг Спати, І Вмер<br>5 - Негри Люблять Молоко (Радіо)<br>6 - Медор<br>7 - Коридори-Нори<br>8 - Мій Брудний Космос<br>9 - Світ Без Очей<br>10 - Театр<br>11 - Китайські Чіпси<br>12 - В Ліжку Спав<br>13 - Старий Стриптиз<br>14 - Я Твій Пасажир<br>15 - Очі, Шо Міняли Колір<br>16 - Негри Люблять Молоко<br>17 - Вам З Неба Не Видно<br>18 - Соло</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Вісімнадцять треків – саме стільки вміщує «Стриптиз +» гурту «Скрябін». Альбом уперше з’явився у 2002 році, а це перевидання Moon Records 2010 року.</p><p>Синт-поп і електроніка тут поєднуються з характерною для гурту манерою: від «Стриптиз» і «Два Озера, Повні Сліз» до «Мій Брудний Космос», «Старий Стриптиз» і фінального «Соло».</p><p>Диск постачається в digipak.</p><p>Треклист:<br>1 - Стриптиз<br>2 - Я Не Буду Там<br>3 - Два Озера, Повні Сліз<br>4 - Ліг Спати, І Вмер<br>5 - Негри Люблять Молоко (Радіо)<br>6 - Медор<br>7 - Коридори-Нори<br>8 - Мій Брудний Космос<br>9 - Світ Без Очей<br>10 - Театр<br>11 - Китайські Чіпси<br>12 - В Ліжку Спав<br>13 - Старий Стриптиз<br>14 - Я Твій Пасажир<br>15 - Очі, Шо Міняли Колір<br>16 - Негри Люблять Молоко<br>17 - Вам З Неба Не Видно<br>18 - Соло</p>]]></description_ua>
+    <keywords>Скрябін – Стриптиз +, Скрябін Стриптиз +, Скрябін, Стриптиз +, Стриптиз + Скрябін, Скрябін Стриптиз + на cd, Скрябін на cd, cd Скрябін Стриптиз +, Скрябін Стриптиз + cd, диск Скрябін Стриптиз +, Скрябін Стриптиз + диск, компакт-диск Скрябін Стриптиз +, Скрябін Стриптиз + компакт-диск, cd, диск, компакт-диск, скрябін, стриптиз +, moon records, Electronic, Synth-pop</keywords>
+    <keywords_ua>Скрябін – Стриптиз +, Скрябін Стриптиз +, Скрябін, Стриптиз +, Стриптиз + Скрябін, Скрябін Стриптиз + на cd, Скрябін на cd, cd Скрябін Стриптиз +, Скрябін Стриптиз + cd, диск Скрябін Стриптиз +, Скрябін Стриптиз + диск, компакт-диск Скрябін Стриптиз +, Скрябін Стриптиз + компакт-диск, cd, диск, компакт-диск, скрябін, стриптиз +, moon records, Electronic, Synth-pop</keywords_ua>
+    <param name="Виробник">Скрябін</param>
+    <param name="Лейбл">Moon Records</param>
+    <param name="Рік видання">2010</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Electronic</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Digipak</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="2467700" available="true">
+    <name>Скрябін – Птахи Повернулись (CD, Reissue)</name>
+    <name_ua>Скрябін – Птахи Повернулись (CD, Reissue)</name_ua>
+    <categoryId>152936579</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>4820011480020</barcode>
+    <picture>https://i.discogs.com/J7QaDvID31B9eiW_KrCfqAJoApF9VsidPDWNWhHOZms/rs:fit/g:sm/q:90/h:543/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Njc3/MDAtMTU2NzU5ODg2/Ni0zMDk4LmpwZWc.jpeg</picture>
+    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/skryabin-ptahy-povernulys_back.jpg</picture>
+    <picture>https://i.discogs.com/YGosq2nsGWZlr7ybILbvNraDJc8X_yuxTzKC9Gd2xGU/rs:fit/g:sm/q:90/h:261/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Njc3/MDAtMTU2NzU5ODg2/Ni04NTAzLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/oPutSlmUilp-Sdi_EtuUltjAVU1snfZVqJXd4ATcSUw/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Njc3/MDAtMTU2NzU5ODY3/MC02NzI5LmpwZWc.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>«Птахи Повернулись» возвращает слушателя в 1999 год, когда группа «Скрябін» выпустила этот альбом. Нынешнее издание – переиздание Moon Records 2010 года.</p><p>Клавишные, сэмплы и программирование создают электронную основу с поп-мелодикой. Среди девяти треков – «Змучений», «Чим Пахне?», «Мудрий, Бо Німий», а также миксовые версии «Птахи (Molotov Mix)» и «Змучений (France Mix)».</p><p>Упаковка – digipak из четырёх панелей.</p><p>Треклист:<br>1 - Змучений<br>2 - Чим Пахне?<br>3 - L'amour Attack<br>4 - Птахи (Les Osion)<br>5 - Мудрий, Бо Німий<br>6 - Наприклад / Наше Місто<br>7 - Плани<br>8 - Птахи (Molotov Mix)<br>9 - Змучений (France Mix)</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>«Птахи Повернулись» повертає слухача в 1999 рік, коли гурт «Скрябін» випустив цей альбом. Нинішнє видання – перевидання Moon Records 2010 року.</p><p>Клавішні, семпли та програмування створюють електронну основу з поп-мелодикою. Серед дев’яти треків – «Змучений», «Чим Пахне?», «Мудрий, Бо Німий», а також міксові версії «Птахи (Molotov Mix)» і «Змучений (France Mix)».</p><p>Упаковка – digipak на чотири панелі.</p><p>Треклист:<br>1 - Змучений<br>2 - Чим Пахне?<br>3 - L'amour Attack<br>4 - Птахи (Les Osion)<br>5 - Мудрий, Бо Німий<br>6 - Наприклад / Наше Місто<br>7 - Плани<br>8 - Птахи (Molotov Mix)<br>9 - Змучений (France Mix)</p>]]></description_ua>
+    <keywords>Скрябін – Птахи Повернулись, Скрябін Птахи Повернулись, Скрябін, Птахи Повернулись, Птахи Повернулись Скрябін, Скрябін Птахи Повернулись на cd, Скрябін на cd, cd Скрябін Птахи Повернулись, Скрябін Птахи Повернулись cd, диск Скрябін Птахи Повернулись, Скрябін Птахи Повернулись диск, компакт-диск Скрябін Птахи Повернулись, Скрябін Птахи Повернулись компакт-диск, cd, диск, компакт-диск, скрябін, птахи повернулись, moon records, Electronic, Pop, Synth-pop</keywords>
+    <keywords_ua>Скрябін – Птахи Повернулись, Скрябін Птахи Повернулись, Скрябін, Птахи Повернулись, Птахи Повернулись Скрябін, Скрябін Птахи Повернулись на cd, Скрябін на cd, cd Скрябін Птахи Повернулись, Скрябін Птахи Повернулись cd, диск Скрябін Птахи Повернулись, Скрябін Птахи Повернулись диск, компакт-диск Скрябін Птахи Повернулись, Скрябін Птахи Повернулись компакт-диск, cd, диск, компакт-диск, скрябін, птахи повернулись, moon records, Electronic, Pop, Synth-pop</keywords_ua>
+    <param name="Виробник">Скрябін</param>
+    <param name="Лейбл">Moon Records</param>
+    <param name="Рік видання">2010</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Electronic</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Digipak</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="1784449" available="true">
+    <name>Мандри – Русалки (CD)</name>
+    <name_ua>Мандри – Русалки (CD)</name_ua>
+    <categoryId>152939595</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/mandry-rusalky_front.jpg</picture>
+    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/mandry-rusalky_back.jpg</picture>
+    <picture>https://i.discogs.com/v0K16kJWBqE4FDEiXmtcn1xnYnFuw0jwold-rJbQ-L0/rs:fit/g:sm/q:90/h:559/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODQ0/NDktMTI0MzExNzkw/Ny5qcGVn.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Макси-сингл «Русалки» – это пять треков от группы «Мандри», выпущенные Караван CD в 2000 году.</p><p>Фолк-рок с живыми инструментами: гитара и голос Фомы, аккордеон и клавишные, бас, ударные, перкуссия и альт. Музыку и слова написал Фома, аранжировки сделали сами «Мандри».</p><p>Компактная программа, в которой есть и «Легенда Про Іванка Та Одарку», и «Перекотиполе», и заглавная композиция.</p><p>Треклист:<br>1 - Легенда Про Іванка Та Одарку<br>2 - Хай Не Буде Тобі Сумно<br>3 - Перекотиполе<br>4 - Русалки<br>5 - Крила</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>«Русалки» – максі-сингл гурту «Мандри», виданий Караван CD у 2000 році. На диску п’ять треків.</p><p>Фолк-рок із живими інструментами: гітара й голос Фоми, акордеон і клавішні, бас, ударні, перкусія та альт. Музику і слова написав Фома, аранжування зробили самі «Мандри».</p><p>Компактна програма, у якій є і «Легенда Про Іванка Та Одарку», і «Перекотиполе», і заголовна композиція.</p><p>Треклист:<br>1 - Легенда Про Іванка Та Одарку<br>2 - Хай Не Буде Тобі Сумно<br>3 - Перекотиполе<br>4 - Русалки<br>5 - Крила</p>]]></description_ua>
+    <keywords>Мандри – Русалки, Мандри Русалки, Мандри, Русалки, Русалки Мандри, Мандри Русалки на cd, Мандри на cd, cd Мандри Русалки, Мандри Русалки cd, диск Мандри Русалки, Мандри Русалки диск, компакт-диск Мандри Русалки, Мандри Русалки компакт-диск, cd, диск, компакт-диск, мандри, русалки, караван cd, Rock, Folk Rock</keywords>
+    <keywords_ua>Мандри – Русалки, Мандри Русалки, Мандри, Русалки, Русалки Мандри, Мандри Русалки на cd, Мандри на cd, cd Мандри Русалки, Мандри Русалки cd, диск Мандри Русалки, Мандри Русалки диск, компакт-диск Мандри Русалки, Мандри Русалки компакт-диск, cd, диск, компакт-диск, мандри, русалки, караван cd, Rock, Folk Rock</keywords_ua>
+    <param name="Виробник">Мандри</param>
+    <param name="Лейбл">Караван CD</param>
+    <param name="Рік видання">2000</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Jewel Case</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="4826981" available="true">
+    <name>Древо, Отава, Володар, Дике Поле, Гуртоправці – Зберімося, роде… ч. 2 (CD)</name>
+    <name_ua>Древо, Отава, Володар, Дике Поле, Гуртоправці – Зберімося, роде… ч. 2 (CD)</name_ua>
+    <categoryId>152939595</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>2000988914397</barcode>
+    <picture>https://i.discogs.com/LgOW3199CHaD990S-ekveEz8kmNgoxbWpHr7qLpusV4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MjY5/ODEtMTM3NzY5MTQ3/My00MjUyLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/YFGxpEJf-CiahRKAJFm4gYHS9oGxy33_BTHmq6Ghv7M/rs:fit/g:sm/q:90/h:508/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MjY5/ODEtMTM3NzY5MTQy/Ny0xMzcyLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/1TDr1AsEpHWm-wWLyDvOLSqXJObgtul_IdiPo2RVNJE/rs:fit/g:sm/q:90/h:512/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MjY5/ODEtMTM3NzY5MTQ5/OS01NDAwLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/Toa9dbM7-WgGXXRWltPF8nfL4MxYdn9AJXrwU4o3z8g/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MjY5/ODEtMTM3NzY5MTQ2/Mi01MTEyLmpwZWc.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>«Зберімося, роде… ч. 2» – этническая музыка украинцев в исполнении профессиональных музыкантов. На диске поют и играют пять коллективов: «Древо», «Отава», «Володар», «Дике Поле» и «Гуртоправці».</p><p>27 произведений показывают разные грани народной традиции: баллады, колядки, веснянки, купальские и свадебные песни. Названия треков сохранены в диалектном написании.</p><p>Идея и составление – Ирина Клименко. Записи сделаны в 2000–2002 годах, общее время звучания – 68:38.</p><p>Треклист:<br>1 - Ой Свириде-Свиридочку<br>2 - Ой з-за гори місяць світить<br>3 - Там у світі над землею<br>4 - Ой знаю-знаю<br>5 - Ой давно я давно у батька була<br>6 - Ой у полі грушка<br>7 - Ой у полі криниченька<br>8 - Ой Масляна-Масляна<br>9 - Я в неділю народився<br>10 - Ой рябая курка<br>11 - Ходила Тетяна по ярмарку<br>12 - Ой у полі билина стояла<br>13 - У місті журина<br>14 - Да орав милий йувосені<br>15 - Служила Настя в пана<br>16 - Покочу я тарєлочку<br>17 - Ой сухий дубе<br>18 - Що купався Іван<br>19 - Ой на Йвана на Купайлого<br>20 - Косарі косять<br>21 - Синє йозеро розлєгаєтса<br>22 - Що я в батька да на йодході<br>23 - Ой паля-паля-палямі<br>24 - Чого, святкове, забавілісь<br>25 - Копав-копав криниченьку<br>26 - Краков'як з приспівками<br>27 - Зберімося, роде</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>«Зберімося, роде… ч. 2» – це етнічна музика українців у виконанні професійних музикантів. На диску співають і грають п’ять гуртів: «Древо», «Отава», «Володар», «Дике Поле» та «Гуртоправці».</p><p>27 творів охоплюють різні сторони народної традиції: балади, колядки, веснянки, купальські та весільні пісні. Назви треків збережено в діалектному написанні.</p><p>Ідея та упорядкування – Ірина Клименко. Записи зроблені у 2000–2002 роках, загальний час звучання – 68:38.</p><p>Треклист:<br>1 - Ой Свириде-Свиридочку<br>2 - Ой з-за гори місяць світить<br>3 - Там у світі над землею<br>4 - Ой знаю-знаю<br>5 - Ой давно я давно у батька була<br>6 - Ой у полі грушка<br>7 - Ой у полі криниченька<br>8 - Ой Масляна-Масляна<br>9 - Я в неділю народився<br>10 - Ой рябая курка<br>11 - Ходила Тетяна по ярмарку<br>12 - Ой у полі билина стояла<br>13 - У місті журина<br>14 - Да орав милий йувосені<br>15 - Служила Настя в пана<br>16 - Покочу я тарєлочку<br>17 - Ой сухий дубе<br>18 - Що купався Іван<br>19 - Ой на Йвана на Купайлого<br>20 - Косарі косять<br>21 - Синє йозеро розлєгаєтса<br>22 - Що я в батька да на йодході<br>23 - Ой паля-паля-палямі<br>24 - Чого, святкове, забавілісь<br>25 - Копав-копав криниченьку<br>26 - Краков'як з приспівками<br>27 - Зберімося, роде</p>]]></description_ua>
+    <keywords>Древо, Отава, Володар, Дике Поле, Гуртоправці – Зберімося, роде… ч. 2, Древо, Отава, Володар, Дике Поле, Гуртоправці Зберімося, роде… ч. 2, Древо, Отава, Володар, Дике Поле, Гуртоправці, Зберімося, роде… ч. 2, Зберімося, роде… ч. 2 Древо, Отава, Володар, Дике Поле, Гуртоправці, Древо, Отава, Володар, Дике Поле, Гуртоправці Зберімося, роде… ч. 2 на cd, Древо, Отава, Володар, Дике Поле, Гуртоправці на cd, cd Древо, Отава, Володар, Дике Поле, Гуртоправці Зберімося, роде… ч. 2, Древо, Отава, Володар, Дике Поле, Гуртоправці Зберімося, роде… ч. 2 cd, диск Древо, Отава, Володар, Дике Поле, Гуртоправці Зберімося, роде… ч. 2, Древо, Отава, Володар, Дике Поле, Гуртоправці Зберімося, роде… ч. 2 диск, компакт-диск Древо, Отава, Володар, Дике Поле, Гуртоправці Зберімося, роде… ч. 2, Древо, Отава, Володар, Дике Поле, Гуртоправці Зберімося, роде… ч. 2 компакт-диск, cd, диск, компакт-диск, древо, отава, володар, дике поле, гуртоправці, зберімося, роде… ч. 2, оберіг xxi, Folk, World, &amp; Country, Folk</keywords>
+    <keywords_ua>Древо, Отава, Володар, Дике Поле, Гуртоправці – Зберімося, роде… ч. 2, Древо, Отава, Володар, Дике Поле, Гуртоправці Зберімося, роде… ч. 2, Древо, Отава, Володар, Дике Поле, Гуртоправці, Зберімося, роде… ч. 2, Зберімося, роде… ч. 2 Древо, Отава, Володар, Дике Поле, Гуртоправці, Древо, Отава, Володар, Дике Поле, Гуртоправці Зберімося, роде… ч. 2 на cd, Древо, Отава, Володар, Дике Поле, Гуртоправці на cd, cd Древо, Отава, Володар, Дике Поле, Гуртоправці Зберімося, роде… ч. 2, Древо, Отава, Володар, Дике Поле, Гуртоправці Зберімося, роде… ч. 2 cd, диск Древо, Отава, Володар, Дике Поле, Гуртоправці Зберімося, роде… ч. 2, Древо, Отава, Володар, Дике Поле, Гуртоправці Зберімося, роде… ч. 2 диск, компакт-диск Древо, Отава, Володар, Дике Поле, Гуртоправці Зберімося, роде… ч. 2, Древо, Отава, Володар, Дике Поле, Гуртоправці Зберімося, роде… ч. 2 компакт-диск, cd, диск, компакт-диск, древо, отава, володар, дике поле, гуртоправці, зберімося, роде… ч. 2, оберіг xxi, Folk, World, &amp; Country, Folk</keywords_ua>
+    <param name="Виробник">Древо, Отава, Володар, Дике Поле, Гуртоправці</param>
+    <param name="Лейбл">Оберіг XXI</param>
+    <param name="Рік видання">2005</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Folk</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Jewel Case</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="хрещатий-яр-musik-aus-der-ukraine" available="true">
+    <name>Хрещатий Яр – Musik Aus Der Ukraine (CD)</name>
+    <name_ua>Хрещатий Яр – Musik Aus Der Ukraine (CD)</name_ua>
+    <categoryId>152939595</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/khreshchatyi-yar-musik-aus-der-ukraine_front.jpg</picture>
+    <picture>https://raw.githubusercontent.com/avalakxx/echo-ua-feed/main/covers/khreshchatyi-yar-musik-aus-der-ukraine_back.jpg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Что звучит на диске «Musik Aus Der Ukraine» («Музыка из Украины»)? Песни и инструментальные соло в исполнении киевского фольклорного ансамбля «Хрещатий Яр». Издание 2003 года выпущено лейблом Оберіг XXI.</p><p>В программе 20 номеров, и среди инструментов – сопилка, цимбалы, окарина, скрипка и другие.</p><p>Карпатские, гуцульские и лемковские мотивы, чардаш и казачья походная складываются в красочную подборку продолжительностью 61:09.</p><p>Треклист:<br>1 - Карпатські лісоруби<br>2 - Ой, зійди, зійди<br>3 - Дунаєчку, Дунаю<br>4 - Гуцульські мелодії<br>5 - Сидить дівча<br>6 - Ой там на точку<br>7 - Лемківські коломийки<br>8 - Народні мелодії (соло на окарині)<br>9 - Ой на горі та сухий дубик<br>10 - Народні мелодії (соло на сопілці)<br>11 - Народні мелодії (соло на цимбалах)<br>12 - Співаночки<br>13 - Висока лісочка<br>14 - Старий гуцул<br>15 - Віночок українських танцювальних мелодій<br>16 - А мій чоловік<br>17 - Ворожка<br>18 - Чардаш<br>19 - Віє вітер<br>20 - Козацька похідна</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Київський фольклорний ансамбль «Хрещатий Яр» представляє «Musik Aus Der Ukraine», тобто «Музика з України». Диск 2003 року видано лейблом Оберіг XXI.</p><p>У програмі 20 номерів: пісні чергуються з інструментальними соло. Звучать сопілка, цимбали, окарина, скрипка та інші народні інструменти.</p><p>Карпатські, гуцульські та лемківські мотиви, чардаш і козацька похідна складаються в барвисту добірку тривалістю 61:09.</p><p>Треклист:<br>1 - Карпатські лісоруби<br>2 - Ой, зійди, зійди<br>3 - Дунаєчку, Дунаю<br>4 - Гуцульські мелодії<br>5 - Сидить дівча<br>6 - Ой там на точку<br>7 - Лемківські коломийки<br>8 - Народні мелодії (соло на окарині)<br>9 - Ой на горі та сухий дубик<br>10 - Народні мелодії (соло на сопілці)<br>11 - Народні мелодії (соло на цимбалах)<br>12 - Співаночки<br>13 - Висока лісочка<br>14 - Старий гуцул<br>15 - Віночок українських танцювальних мелодій<br>16 - А мій чоловік<br>17 - Ворожка<br>18 - Чардаш<br>19 - Віє вітер<br>20 - Козацька похідна</p>]]></description_ua>
+    <keywords>Хрещатий Яр – Musik Aus Der Ukraine, Хрещатий Яр Musik Aus Der Ukraine, Хрещатий Яр, Musik Aus Der Ukraine, Musik Aus Der Ukraine Хрещатий Яр, Хрещатий Яр Musik Aus Der Ukraine на cd, Хрещатий Яр на cd, cd Хрещатий Яр Musik Aus Der Ukraine, Хрещатий Яр Musik Aus Der Ukraine cd, диск Хрещатий Яр Musik Aus Der Ukraine, Хрещатий Яр Musik Aus Der Ukraine диск, компакт-диск Хрещатий Яр Musik Aus Der Ukraine, Хрещатий Яр Musik Aus Der Ukraine компакт-диск, cd, диск, компакт-диск, хрещатий яр, musik aus der ukraine, оберіг xxi, Folk, Ukrainian Folk</keywords>
+    <keywords_ua>Хрещатий Яр – Musik Aus Der Ukraine, Хрещатий Яр Musik Aus Der Ukraine, Хрещатий Яр, Musik Aus Der Ukraine, Musik Aus Der Ukraine Хрещатий Яр, Хрещатий Яр Musik Aus Der Ukraine на cd, Хрещатий Яр на cd, cd Хрещатий Яр Musik Aus Der Ukraine, Хрещатий Яр Musik Aus Der Ukraine cd, диск Хрещатий Яр Musik Aus Der Ukraine, Хрещатий Яр Musik Aus Der Ukraine диск, компакт-диск Хрещатий Яр Musik Aus Der Ukraine, Хрещатий Яр Musik Aus Der Ukraine компакт-диск, cd, диск, компакт-диск, хрещатий яр, musik aus der ukraine, оберіг xxi, Folk, Ukrainian Folk</keywords_ua>
+    <param name="Виробник">Хрещатий Яр</param>
+    <param name="Лейбл">Оберіг XXI</param>
+    <param name="Рік видання">2003</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Folk</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Jewel Case</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="23282234" available="true">
+    <name>Various – Українські Народні Жартівливі Пісні (CD)</name>
+    <name_ua>Various – Українські Народні Жартівливі Пісні (CD)</name_ua>
+    <categoryId>152705266</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>2000988911693</barcode>
+    <picture>https://i.discogs.com/QBXZzbtwAsmw6Z4-IlHJNjtCvol_r3XXhk6EMa4Oezo/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjgy/MjM0LTE2NTMwNDQy/MDItNTEzOS5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/HqxHkAWzg2JsHGmHTopwESLsSCNJYKuqX3uR4KqeHao/rs:fit/g:sm/q:90/h:465/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjgy/MjM0LTE2NTMwNDQy/MDMtMzA0MC5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/uV90SB_KkWE66ZUkNd68q7xkeHE6OuHp1Mp8_VWK9Oc/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjgy/MjM0LTE2NTMwNDQy/MDMtNzIyMi5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/uMwxJuF1rJ-V59zSR1tIbszGPYz9Em9CEZ_wKZpSTXk/rs:fit/g:sm/q:90/h:550/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjgy/MjM0LTE2NTMwNDQy/MDItMjIwMS5qcGVn.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>28 шуточных народных песен в одном сборнике – «Українські Народні Жартівливі Пісні» поднимают настроение с первых треков.</p><p>Среди исполнителей – М. Стефюк, В. Есипок, Т. Дук, Я. Гнатюк, М. Миколайчук, трио бандуристок НРКУ и Черкасский народный хор.</p><p>Диск выпущен Taras Bulba Entertainment в 2005 году по лицензии Национальной радиокомпании Украины.</p><p>Треклист:<br>1 - Ти до мене не ходи<br>2 - І шумить, і гудє<br>3 - Вийди, Грицю, на вулицю<br>4 - Ой під вишнею<br>5 - Як посіяв мужик та й у полі ячмінь<br>6 - На тарелі дрібний сир<br>7 - Був собі журавель<br>8 - Ой червоний бурячок<br>9 - І вчора в куми<br>10 - А хто бачив, а хто чув<br>11 - Била мене мати<br>12 - Ой устану я в понеділок<br>13 - Казав мені батько<br>14 - Ой продала дівчина курку<br>15 - Задумав дідочок, задумав жениться<br>16 - Із сиром пироги<br>17 - Ой, я, молода, на базар ходила<br>18 - Дівка в сінях стояла<br>19 - Коли б мені зранку<br>20 - Журавель<br>21 - Кину кужіль<br>22 - Господарочка<br>23 - Гандзя<br>24 - Дівчино, рибчино<br>25 - Добрий вечор, сусідонько<br>26 - З того часу, як женився<br>27 - А хто бачив, а хто чув<br>28 - Підманула, підвела</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Гарний настрій у народному стилі: збірка «Українські Народні Жартівливі Пісні» містить 28 веселих пісень.</p><p>Серед виконавців – М. Стефюк, В. Єсипок, Т. Дук, Я. Гнатюк, М. Миколайчук, тріо бандуристок НРКУ та Черкаський народний хор.</p><p>Диск випущено Taras Bulba Entertainment у 2005 році за ліцензією Національної радіокомпанії України.</p><p>Треклист:<br>1 - Ти до мене не ходи<br>2 - І шумить, і гудє<br>3 - Вийди, Грицю, на вулицю<br>4 - Ой під вишнею<br>5 - Як посіяв мужик та й у полі ячмінь<br>6 - На тарелі дрібний сир<br>7 - Був собі журавель<br>8 - Ой червоний бурячок<br>9 - І вчора в куми<br>10 - А хто бачив, а хто чув<br>11 - Била мене мати<br>12 - Ой устану я в понеділок<br>13 - Казав мені батько<br>14 - Ой продала дівчина курку<br>15 - Задумав дідочок, задумав жениться<br>16 - Із сиром пироги<br>17 - Ой, я, молода, на базар ходила<br>18 - Дівка в сінях стояла<br>19 - Коли б мені зранку<br>20 - Журавель<br>21 - Кину кужіль<br>22 - Господарочка<br>23 - Гандзя<br>24 - Дівчино, рибчино<br>25 - Добрий вечор, сусідонько<br>26 - З того часу, як женився<br>27 - А хто бачив, а хто чув<br>28 - Підманула, підвела</p>]]></description_ua>
+    <keywords>Various – Українські Народні Жартівливі Пісні, Various Українські Народні Жартівливі Пісні, Various, Українські Народні Жартівливі Пісні, Українські Народні Жартівливі Пісні Various, Various Українські Народні Жартівливі Пісні на cd, Various на cd, cd Various Українські Народні Жартівливі Пісні, Various Українські Народні Жартівливі Пісні cd, диск Various Українські Народні Жартівливі Пісні, Various Українські Народні Жартівливі Пісні диск, компакт-диск Various Українські Народні Жартівливі Пісні, Various Українські Народні Жартівливі Пісні компакт-диск, cd, диск, компакт-диск, various, українські народні жартівливі пісні, taras bulba entertainment, Folk, World, &amp; Country</keywords>
+    <keywords_ua>Various – Українські Народні Жартівливі Пісні, Various Українські Народні Жартівливі Пісні, Various, Українські Народні Жартівливі Пісні, Українські Народні Жартівливі Пісні Various, Various Українські Народні Жартівливі Пісні на cd, Various на cd, cd Various Українські Народні Жартівливі Пісні, Various Українські Народні Жартівливі Пісні cd, диск Various Українські Народні Жартівливі Пісні, Various Українські Народні Жартівливі Пісні диск, компакт-диск Various Українські Народні Жартівливі Пісні, Various Українські Народні Жартівливі Пісні компакт-диск, cd, диск, компакт-диск, various, українські народні жартівливі пісні, taras bulba entertainment, Folk, World, &amp; Country</keywords_ua>
+    <param name="Виробник">Various</param>
+    <param name="Лейбл">Taras Bulba Entertainment</param>
+    <param name="Рік видання">2005</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Folk</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Jewel Case</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="1789873" available="true">
+    <name>Воплі Відоплясова – Ладо (CD)</name>
+    <name_ua>Воплі Відоплясова – Ладо (CD)</name_ua>
+    <categoryId>152939595</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>2000988987667</barcode>
+    <picture>https://i.discogs.com/zlM7lBTEE2o8cfM1Zjs_Bp1lzuL6wK_kRyf43dvF3H8/rs:fit/g:sm/q:90/h:553/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODk4/NzMtMTczMjcwNzEz/Ni02NjIzLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/4B-iOHqiMIHGeBOLpoAxeLQ6HaDYn3xCZRG0OX0w6Bg/rs:fit/g:sm/q:90/h:523/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODk4/NzMtMTI5OTk1Mzk5/My5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/-GwYZTw-JMenun5YS-mAG0XWnjIuRnMmPsni9oVbnc0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODk4/NzMtMTI5OTc5Mzc4/NC5qcGVn.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Шесть аудиотреков и видео на «Ладо» – таково наполнение макси-сингла группы «Воплі Відоплясова», выпущенного лейблом «Країна Мрій» в 2009 году.</p><p>Помимо заглавной песни и её радиоверсии здесь звучат «Лети, Моя Мила Сестро», «Марш Січових Стрільців», «Alain Delon» и «Голубка».</p><p>Фолк-рок с гитарами, баяном, гуслями, скрипкой и виолончелью, а на первом плане – голос Олега Скрипки. Упаковка – digipak.</p><p>Треклист:<br>1 - Ладо<br>2 - Лети, Моя Мила Сестро<br>3 - Марш Січових Стрільців<br>4 - Alain Delon<br>5 - Голубка<br>6 - Ладо (Радіо Версія)</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Максі-сингл «Ладо» гурту «Воплі Відоплясова» вийшов у 2009 році на лейблі «Країна Мрій».</p><p>На диску шість аудіотреків, серед яких «Лети, Моя Мила Сестро», «Марш Січових Стрільців», «Голубка» та радіоверсія заголовної пісні. Крім того, тут є відео на «Ладо».</p><p>Фолк-рок із гітарами, баяном, гуслями, скрипкою та віолончеллю, а попереду – голос Олега Скрипки. Упаковка – digipak.</p><p>Треклист:<br>1 - Ладо<br>2 - Лети, Моя Мила Сестро<br>3 - Марш Січових Стрільців<br>4 - Alain Delon<br>5 - Голубка<br>6 - Ладо (Радіо Версія)</p>]]></description_ua>
+    <keywords>Воплі Відоплясова – Ладо, Воплі Відоплясова Ладо, Воплі Відоплясова, Ладо, Ладо Воплі Відоплясова, Воплі Відоплясова Ладо на cd, Воплі Відоплясова на cd, cd Воплі Відоплясова Ладо, Воплі Відоплясова Ладо cd, диск Воплі Відоплясова Ладо, Воплі Відоплясова Ладо диск, компакт-диск Воплі Відоплясова Ладо, Воплі Відоплясова Ладо компакт-диск, cd, диск, компакт-диск, воплі відоплясова, ладо, країна мрій, Rock, Folk Rock, Soft Rock</keywords>
+    <keywords_ua>Воплі Відоплясова – Ладо, Воплі Відоплясова Ладо, Воплі Відоплясова, Ладо, Ладо Воплі Відоплясова, Воплі Відоплясова Ладо на cd, Воплі Відоплясова на cd, cd Воплі Відоплясова Ладо, Воплі Відоплясова Ладо cd, диск Воплі Відоплясова Ладо, Воплі Відоплясова Ладо диск, компакт-диск Воплі Відоплясова Ладо, Воплі Відоплясова Ладо компакт-диск, cd, диск, компакт-диск, воплі відоплясова, ладо, країна мрій, Rock, Folk Rock, Soft Rock</keywords_ua>
+    <param name="Виробник">Воплі Відоплясова</param>
+    <param name="Лейбл">Країна Мрій</param>
+    <param name="Рік видання">2009</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Digipak</param>
+    <param name="Особливості видання">Максі-сингл із відео, digipak</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="5081166" available="true">
+    <name>Воплі Відоплясова – Чудовий Світ (CD)</name>
+    <name_ua>Воплі Відоплясова – Чудовий Світ (CD)</name_ua>
+    <categoryId>152939595</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>2000988987681</barcode>
+    <picture>https://i.discogs.com/GXXrmm5hQqHp8RZaNrpDOYEqgTYfmQ_zV0DHR3oHYAI/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwODEx/NjYtMTQ3MTM2NzU3/NS0zNjM1LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/c3pXXmq_yyK3H4CwDlTPeJ7Z64Ym4qHaJH8KuXCfT0g/rs:fit/g:sm/q:90/h:536/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwODEx/NjYtMTQ3MTM2NzU3/Ni03MzcxLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/I1coS9zstqFI-mvSOV50St72h005_ewkfML9aQ2h7jQ/rs:fit/g:sm/q:90/h:541/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwODEx/NjYtMTQ3MTM2NzU3/OC00MTg1LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/X3-ANW6O79cJtUm7iEKDILOVedImVadHtlmwBV4vKhQ/rs:fit/g:sm/q:90/h:521/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwODEx/NjYtMTQ3MTM2NzU3/My0zNjIxLmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/SWRDNHpFfkQF2E4H8ph-6uHykopceeS64jLZA2YFvgU/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwODEx/NjYtMTQ3MTM2NzU3/My04NzA5LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/CqHMlQ7IwFv72pZF6WHC1LdhKnrvuUoUtiF2VIm33sM/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwODEx/NjYtMTQ3MTM2NzU3/NC02OTE4LmpwZWc.jpeg</picture>
+    <picture>https://i.discogs.com/21PKSBHXYSOGjXBqDUVOhXva0bzlS9uvQ6uvDz_97qI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwODEx/NjYtMTQ3MTM2NzU3/NC04MzMxLmpwZWc.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Двенадцать песен и узнаваемая энергия группы «Воплі Відоплясова» – альбом «Чудовий Світ» 2013 года от лейбла «Країна Мрій».</p><p>Фолк-рок представлен треками «Мана», «Талалай», «Щедрик», «Ладо», «Січові Стрільці», «Дібрівонька» и другими. Олег Скрипка здесь поёт и играет на электрической и акустической гитарах.</p><p>Диск оформлен в digipak.</p><p>Треклист:<br>1 - Мана<br>2 - Чудовий Світ<br>3 - Талалай<br>4 - Щедрик<br>5 - Ладо<br>6 - Диво<br>7 - Відпустка<br>8 - Понеділок<br>9 - Примари<br>10 - Чіо Чіо Сан<br>11 - Січові Стрільці<br>12 - Дібрівонька</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>«Чудовий Світ» – альбом гурту «Воплі Відоплясова» 2013 року, виданий «Країною Мрій».</p><p>Дванадцять пісень у стилі фолк-рок: «Мана», «Талалай», «Щедрик», «Ладо», «Січові Стрільці», «Дібрівонька» та інші. Олег Скрипка тут співає та грає на електричній і акустичній гітарах.</p><p>Диск оформлено в digipak.</p><p>Треклист:<br>1 - Мана<br>2 - Чудовий Світ<br>3 - Талалай<br>4 - Щедрик<br>5 - Ладо<br>6 - Диво<br>7 - Відпустка<br>8 - Понеділок<br>9 - Примари<br>10 - Чіо Чіо Сан<br>11 - Січові Стрільці<br>12 - Дібрівонька</p>]]></description_ua>
+    <keywords>Воплі Відоплясова – Чудовий Світ, Воплі Відоплясова Чудовий Світ, Воплі Відоплясова, Чудовий Світ, Чудовий Світ Воплі Відоплясова, Воплі Відоплясова Чудовий Світ на cd, Воплі Відоплясова на cd, cd Воплі Відоплясова Чудовий Світ, Воплі Відоплясова Чудовий Світ cd, диск Воплі Відоплясова Чудовий Світ, Воплі Відоплясова Чудовий Світ диск, компакт-диск Воплі Відоплясова Чудовий Світ, Воплі Відоплясова Чудовий Світ компакт-диск, cd, диск, компакт-диск, воплі відоплясова, чудовий світ, країна мрій, Rock, Folk Rock</keywords>
+    <keywords_ua>Воплі Відоплясова – Чудовий Світ, Воплі Відоплясова Чудовий Світ, Воплі Відоплясова, Чудовий Світ, Чудовий Світ Воплі Відоплясова, Воплі Відоплясова Чудовий Світ на cd, Воплі Відоплясова на cd, cd Воплі Відоплясова Чудовий Світ, Воплі Відоплясова Чудовий Світ cd, диск Воплі Відоплясова Чудовий Світ, Воплі Відоплясова Чудовий Світ диск, компакт-диск Воплі Відоплясова Чудовий Світ, Воплі Відоплясова Чудовий Світ компакт-диск, cd, диск, компакт-диск, воплі відоплясова, чудовий світ, країна мрій, Rock, Folk Rock</keywords_ua>
+    <param name="Виробник">Воплі Відоплясова</param>
+    <param name="Лейбл">Країна Мрій</param>
+    <param name="Рік видання">2013</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Rock</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Digipak</param>
+    <dimensions>
+      <weight unit="kg">0.5</weight>
+      <width unit="cm">33.0</width>
+      <height unit="cm">3.0</height>
+      <length unit="cm">33.0</length>
+    </dimensions>
+  </offer>
+  <offer id="23281112" available="true">
+    <name>Олександр Береговський – Самоспів. Найкращі українські народні пісні (CD)</name>
+    <name_ua>Олександр Береговський – Самоспів. Найкращі українські народні пісні (CD)</name_ua>
+    <categoryId>152705266</categoryId>
+    <price>199</price>
+    <currencyId>UAH</currencyId>
+    <barcode>2000988911723</barcode>
+    <picture>https://i.discogs.com/L1nBez_1YIsL46mjTDTzMqMUl1UHTdrER7wio77_a44/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjgx/MTEyLTE2NTMwNDUz/NzgtODY5OS5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/RqFx-twH7Qec8hwLcCXk3ppJMMPFFgjJSCAnK4cBboc/rs:fit/g:sm/q:90/h:462/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjgx/MTEyLTE2NTMwNDUz/NzktNjQ1OS5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/N-T-tzqFCpO7PUN4LWUBofNyzR86YcF8WTg6iwXdc4Q/rs:fit/g:sm/q:90/h:552/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjgx/MTEyLTE2NTMwNDUz/NzgtODg0OS5qcGVn.jpeg</picture>
+    <picture>https://i.discogs.com/Ryl_t2BmAnjVoORZJ1hhOUYGPvO-BVHnKEtaK8V-roI/rs:fit/g:sm/q:90/h:463/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjgx/MTEyLTE2NTMwNDUz/NzgtODQ0Ni5qcGVn.jpeg</picture>
+    <description><![CDATA[<p><b>Фирменный CD (CD)</b></p><p>Хочется спеть самим? Это караоке-диск: на нём записано музыкальное сопровождение, то есть инструментальные фонограммы, к 18 известным украинским народным песням.</p><p>Среди мелодий – «Ніч Яка Місячна, Зоряна, Ясная», «Цвіте Терен», «Розпрягайте, Хлопці, Коней», «Ти Ж Мене Підманула» и другие.</p><p>Продюсер – Александр Береговский. Издание Taras Bulba Entertainment 2006 года, общее время звучания – 69:54.</p><p>Треклист:<br>1 - Ніч Яка Місячна, Зоряна, Ясная<br>2 - Чом Ти Не Прийшов?<br>3 - Заспіваймо Пісню Веселеньку<br>4 - Ой, У Вишневому Садочку<br>5 - Ой, Чий То Кінь Стоїть<br>6 - Дивлюсь Я На Небо<br>7 - Цвіте Терен<br>8 - Ой, Під Вишнею<br>9 - Била Мене Мати Березовим Прутом<br>10 - Тече Вода Каламутна<br>11 - Ой, Хмелю Ж Мій, Хмелю<br>12 - Розпрягайте, Хлопці, Коней<br>13 - Ой, Марічко, Чичері<br>14 - Ти Ж Мене Підманула<br>15 - Їхав Козак За Дунай<br>16 - По Садочку Ходжу<br>17 - Їхали Козаки Із Дону Додому<br>18 - Ой, Кум До Куми Залицявся</p>]]></description>
+    <description_ua><![CDATA[<p><b>Фірмовий CD (CD)</b></p><p>Це караоке-диск: на ньому записано музичний супровід, тобто інструментальні фонограми, до 18 відомих українських народних пісень. Вмикайте та співайте самі.</p><p>Серед мелодій – «Ніч Яка Місячна, Зоряна, Ясная», «Цвіте Терен», «Розпрягайте, Хлопці, Коней», «Ти Ж Мене Підманула» та інші.</p><p>Продюсер – Олександр Береговський. Видання Taras Bulba Entertainment 2006 року, загальний час звучання – 69:54.</p><p>Треклист:<br>1 - Ніч Яка Місячна, Зоряна, Ясная<br>2 - Чом Ти Не Прийшов?<br>3 - Заспіваймо Пісню Веселеньку<br>4 - Ой, У Вишневому Садочку<br>5 - Ой, Чий То Кінь Стоїть<br>6 - Дивлюсь Я На Небо<br>7 - Цвіте Терен<br>8 - Ой, Під Вишнею<br>9 - Била Мене Мати Березовим Прутом<br>10 - Тече Вода Каламутна<br>11 - Ой, Хмелю Ж Мій, Хмелю<br>12 - Розпрягайте, Хлопці, Коней<br>13 - Ой, Марічко, Чичері<br>14 - Ти Ж Мене Підманула<br>15 - Їхав Козак За Дунай<br>16 - По Садочку Ходжу<br>17 - Їхали Козаки Із Дону Додому<br>18 - Ой, Кум До Куми Залицявся</p>]]></description_ua>
+    <keywords>Олександр Береговський – Самоспів. Найкращі українські народні пісні, Олександр Береговський Самоспів. Найкращі українські народні пісні, Олександр Береговський, Самоспів. Найкращі українські народні пісні, Самоспів. Найкращі українські народні пісні Олександр Береговський, Олександр Береговський Самоспів. Найкращі українські народні пісні на cd, Олександр Береговський на cd, cd Олександр Береговський Самоспів. Найкращі українські народні пісні, Олександр Береговський Самоспів. Найкращі українські народні пісні cd, диск Олександр Береговський Самоспів. Найкращі українські народні пісні, Олександр Береговський Самоспів. Найкращі українські народні пісні диск, компакт-диск Олександр Береговський Самоспів. Найкращі українські народні пісні, Олександр Береговський Самоспів. Найкращі українські народні пісні компакт-диск, cd, диск, компакт-диск, олександр береговський, самоспів. найкращі українські народні пісні, taras bulba entertainment, Folk, World, &amp; Country, Folk</keywords>
+    <keywords_ua>Олександр Береговський – Самоспів. Найкращі українські народні пісні, Олександр Береговський Самоспів. Найкращі українські народні пісні, Олександр Береговський, Самоспів. Найкращі українські народні пісні, Самоспів. Найкращі українські народні пісні Олександр Береговський, Олександр Береговський Самоспів. Найкращі українські народні пісні на cd, Олександр Береговський на cd, cd Олександр Береговський Самоспів. Найкращі українські народні пісні, Олександр Береговський Самоспів. Найкращі українські народні пісні cd, диск Олександр Береговський Самоспів. Найкращі українські народні пісні, Олександр Береговський Самоспів. Найкращі українські народні пісні диск, компакт-диск Олександр Береговський Самоспів. Найкращі українські народні пісні, Олександр Береговський Самоспів. Найкращі українські народні пісні компакт-диск, cd, диск, компакт-диск, олександр береговський, самоспів. найкращі українські народні пісні, taras bulba entertainment, Folk, World, &amp; Country, Folk</keywords_ua>
+    <param name="Виробник">Олександр Береговський</param>
+    <param name="Лейбл">Taras Bulba Entertainment</param>
+    <param name="Рік видання">2006</param>
+    <param name="Носій інформації">CD</param>
+    <param name="Жанр">Folk</param>
+    <param name="Стан">Новий</param>
+    <param name="К-сть носіїв">1</param>
+    <param name="Упаковка">Jewel Case</param>
+    <param name="Особливості видання">Караоке: інструментальні фонограми для співу</param>
     <dimensions>
       <weight unit="kg">0.5</weight>
       <width unit="cm">33.0</width>
